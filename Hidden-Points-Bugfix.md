@@ -1,4 +1,3 @@
-# Hidden Points Bugfix
 _(Original guide by 1337Rooster)_
 Source: [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Fix_the_Hidden_Points_bug_in_Sonic_1)
 
