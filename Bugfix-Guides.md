@@ -1,0 +1,1 @@
+This page will contain a list of bugfix guides for you to apply to your disassembly of Sonic 1. These do not address fixes to bugs that come as a result of mods made to Sonic 1, only to bugs contained within the original game. Bugs as a result of mods will be addressed in the mod guides.
