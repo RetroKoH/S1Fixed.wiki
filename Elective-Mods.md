@@ -1,0 +1,1 @@
+This page will contain a list of guides for you to apply any of the various elective mods to your disassembly of Sonic 1. All aspects of elective mods within S1Fixed are denoted by their variable name(s), though the guides will serve as a roadmap for applying them directly to a clean disassembly of Sonic 1.
