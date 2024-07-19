@@ -1,0 +1,1 @@
+This page will contain a list of tutorials for beginners to learn how to start working with M68K ASM to use the S1Fixed disassembly, or even start hacking vanilla Sonic 1, or other games in general. Basic computer science concepts will be covered here as well.
