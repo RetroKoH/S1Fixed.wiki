@@ -1,5 +1,5 @@
-_(Original guide by 1337Rooster)_
-Source: [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Fix_the_Hidden_Points_bug_in_Sonic_1)
+_(Original guide by 1337Rooster)_  
+Source: [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Fix_the_Hidden_Points_bug_in_Sonic_1)  
 Commit: [https://github.com/RetroKoH/S1Fixed/commit/ec55813262163e0eac681b63cf48d461834846d4](ec55813)
 
 You may not have noticed this, but Sonic 1 has a minor bug related to the hidden points earned by jumping after the signpost. There are three types of flags: '100', '1000', and '10000'. The issue is with the fact that the '100' flag only awards 10 points, instead of 100. Here is a brief illustration _(Images courtesy of Sonic Retro)_:
