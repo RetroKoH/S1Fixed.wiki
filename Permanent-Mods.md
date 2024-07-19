@@ -1,1 +1,5 @@
 This page will contain a list of guides for you to apply any of the various permanent mods to your disassembly of Sonic 1. Unlike elective mods which are toggleable, and relatively simplistic in nature, these mods are usually more complex and require both a greater amount of explanation, as well as a greater amount of skill and understanding by the user to apply to their own disassembly. Due to this, such guides will take a greater amount of time to complete.
+
+* [128x128 Chunks System](https://github.com/RetroKoH/S1Fixed/wiki/128x128-Chunks-System)
+
+More to come!
