@@ -7,4 +7,7 @@ This page will contain a list of guides for you to apply any of the various perm
 * [Extending Sprite Limits](https://github.com/RetroKoH/S1Fixed/wiki/Extending-Sprite-Limits)
 * [Ultra DMA Queue](https://github.com/RetroKoH/S1Fixed/wiki/Ultra-DMA-Queue)
 
+# Optimizations
+* [Optimized Object Movement](https://github.com/RetroKoH/S1Fixed/wiki/Optimized-Object-Movement)
+
 More to come!
