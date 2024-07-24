@@ -1,6 +1,6 @@
 _Credit: Vladikcomper_  
 Source: [GitHub Repo](https://github.com/vladikcomper/md-modules)  
-Commit:
+Commit: [3ac7129](https://github.com/RetroKoH/S1Fixed/commit/3ac7129a05049fee2be820d209d1a0eb5bcfce4c)
 
 _Description from Vladikcomper's Sonic Retro thread linked below._  
 The **MD Debugger and Error Handler** is a ready-to-use error handler that comes with a powerful integrated debugger. It aims to provide robust and extensible debugging tools built-in directly into the Mega-Drive ROM, that can be used anywhere (from emulators to the real hardware).
