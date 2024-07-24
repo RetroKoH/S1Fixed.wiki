@@ -1,4 +1,4 @@
-_Credit: Vladikcomper_  
+_(Credit: Vladikcomper)_  
 Source: [GitHub Repo](https://github.com/vladikcomper/md-modules)  
 Commit: [3ac7129](https://github.com/RetroKoH/S1Fixed/commit/3ac7129a05049fee2be820d209d1a0eb5bcfce4c)
 
