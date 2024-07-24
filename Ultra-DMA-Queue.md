@@ -5,7 +5,7 @@ Commit: [9260e33](https://github.com/RetroKoH/S1Fixed/commit/9260e337c9983b0b5bb
 S1Fixed utilizes the Ultra DMA Queue by flamewing and MarkeyJester to better incorporate dynamic art loading throughout the game. An earlier commit in this repo utilizes a DMA Queue ported from Sonic 2 by Mercury. If you would rather keep things simple, you can follow [this commit (b445229)](https://github.com/RetroKoH/S1Fixed/commit/b4452299679480251c55d838dfb227b932e2b46a) to use that function. To instead use UltraDMAQueue, go to the GitHub Repo above for installation instructions and further details. The code in this repo is located at **_inc/DMA Queue.asm**.
 
 # Auto-Detection of 128kB Bank Overflows (MainMemory)
-It is advised that you keep any art that utilizes the Ultra DMA Queue within a 128kB block in the ROM. This slight change can help ensure that this is the case, though it requires you to utilize MainMemory's MapMacros (which S1Fixed, as well as Sonic Retro's s1disasm does). In **_maps\MapMacros.asm**, modify the `DPLCEntry` macro like so:
+It is advised that you keep any art that utilizes the Ultra DMA Queue within a 128kB block in the ROM. This slight change can help ensure that this is the case, though it requires you to utilize MainMemory's MapMacros (which S1Fixed, as well as Sonic Retro's s1disasm does). In **_maps\MapMacros.asm**, modify the `dplcEntry` macro like so:
 ```diff
 + dplcTiles := 0
 
