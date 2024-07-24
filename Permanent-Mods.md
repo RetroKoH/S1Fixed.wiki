@@ -3,5 +3,6 @@ This page will contain a list of guides for you to apply any of the various perm
 * [128x128 Chunks System](https://github.com/RetroKoH/S1Fixed/wiki/128x128-Chunks-System) (aka Sonic 1: Two-Eight)
 * [MegaPCM2 Sound Driver](https://github.com/RetroKoH/S1Fixed/wiki/MegaPCM2-Sound-Driver)
 * [MD Debugger & Error Handler](https://github.com/RetroKoH/S1Fixed/wiki/MD-Debugger-&-Error-Handler)
+* [Extending Sprite Limits](https://github.com/RetroKoH/S1Fixed/wiki/Extending-Sprite-Limits)
 
 More to come!
