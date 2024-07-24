@@ -1,4 +1,4 @@
-(Credit: Vladikcomper)  
+_(Credit: Vladikcomper)_  
 Source: [GitHub Repo](https://github.com/vladikcomper/MegaPCM)  
 Commit: [333519b](https://github.com/RetroKoH/S1Fixed/commit/333519b9b346a935f8e30326340b12b9a0b81612)
 
