@@ -4,5 +4,6 @@ This page will contain a list of guides for you to apply any of the various perm
 * [MegaPCM2 Sound Driver](https://github.com/RetroKoH/S1Fixed/wiki/MegaPCM2-Sound-Driver)
 * [MD Debugger & Error Handler](https://github.com/RetroKoH/S1Fixed/wiki/MD-Debugger-&-Error-Handler)
 * [Extending Sprite Limits](https://github.com/RetroKoH/S1Fixed/wiki/Extending-Sprite-Limits)
+* [Ultra DMA Queue](https://github.com/RetroKoH/S1Fixed/wiki/Ultra-DMA-Queue)
 
 More to come!
