@@ -6,8 +6,31 @@ This page will contain a list of guides for you to apply any of the various perm
 * [MD Debugger & Error Handler](https://github.com/RetroKoH/S1Fixed/wiki/MD-Debugger-&-Error-Handler)
 * [Extending Sprite Limits](https://github.com/RetroKoH/S1Fixed/wiki/Extending-Sprite-Limits)
 * [Ultra DMA Queue](https://github.com/RetroKoH/S1Fixed/wiki/Ultra-DMA-Queue)
+* S2/3K DPLCs
+* S3K+ Priority Manager
+* S2/3K HUD Manager
+* S3K Rings Manager
+* S3K Object Manager
+* S3K Touch Response System
+* Subsprites in Sonic 1
+
+# Visual Changes
+* Title Screen Adjustments
+* Flashing Lost Rings
+* Smooth Ring Rotation
+* Smoother Sonic Animations
 
 # Optimizations
+* Instruction Optimizations
 * [Optimized Object Movement](https://github.com/RetroKoH/S1Fixed/wiki/Optimized-Object-Movement)
+* Optimized In-Air Collision
+* Optimal Data Compression
+* Optimizing Object Animations
+* Optimized Object Routine Handling
+* Optimized Mass Object Creation (Ring Loss, and more)
+* VRAM Rearrangements and Dynamic Loading
+* Optimized Title Cards
+* Optimal Speed Handling
+* Optimized CalcAngle
 
 More to come!
