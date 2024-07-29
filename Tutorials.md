@@ -2,3 +2,8 @@ This page contains a list of tutorials and documents for beginners to learn how 
 
 * [Number Systems](https://github.com/RetroKoH/S1Fixed/wiki/Number-Systems)
 * [Motorola 68000 Opcodes (PDF)](http://goldencrystal.free.fr/M68kOpcodes-v2.3.pdf)
+* Regular Expression Basics
+* Editing .ASMs
+* Editing Sprites
+* Editing Levels
+* Editing Special Stages
