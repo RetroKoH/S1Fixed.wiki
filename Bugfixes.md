@@ -41,7 +41,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * SBZ Trapdoor Display Glitch
 * GHZ Vertical Scrolling Fix
 * Sound Driver Fixes
-* Spike SFX Fix
+* [Spike SFX Fix](https://github.com/RetroKoH/S1Fixed/wiki/Spike-SFX-Fix)
 * [SLZ Pylon Fix](https://github.com/RetroKoH/S1Fixed/wiki/SLZ-Pylon-Fix)
 * [Caterkiller Fix](https://github.com/RetroKoH/S1Fixed/wiki/Caterkiller-Fix)
 
