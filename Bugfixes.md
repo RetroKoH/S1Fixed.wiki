@@ -46,7 +46,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * Caterkiller Fix
 
 # Visual Fixes
-A compilation of visual fizes pertaining to art, sprite mappings, PLCs, and animation files, can be found [on this page](https://github.com/RetroKoH/S1Fixed/wiki/Visual-Fixes).
+A compilation of fixes pertaining to art, sprite mappings, PLCs, and animation files, can be found [on this page](https://github.com/RetroKoH/S1Fixed/wiki/Visual-Fixes).
 
 # Level Editing Fixes
 * Unnecessary Objects
