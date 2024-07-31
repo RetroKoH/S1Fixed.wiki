@@ -46,15 +46,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * Caterkiller Fix
 
 # Visual Fixes
-* Title Screen Art Fix
-* GHZ Background Correction
-* Garbled SYZ Roller Art
-* SBZ Background Correction (For 1:Two-Eight users)
-* Special Stage Palette Fixes
-* Sonic Art Fixes (Shoe tiles and Ducking mapping alignment)
-* Corrected Monitor Art (Eggman and Shoes)
-* Eggman Mappings Fix
-* Continue Sonic Art Fix
+A compilation of visual fizes pertaining to art, sprite mappings, PLCs, and animation files, can be found [on this page](https://github.com/RetroKoH/S1Fixed/wiki/Visual-Fixes).
 
 # Level Editing Fixes
 * Unnecessary Objects
