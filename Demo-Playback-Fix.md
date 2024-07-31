@@ -8,15 +8,15 @@ This bug happens because the demo playback routine compares the wrong button fla
 
 To fix it, open **_inc\MoveSonicInDemo.asm** and find the label `.notcredits`. Replace these lines:
 ```asm
-	if Revision=0
-		move.b	(a0),d2
-		else
-			moveq	#0,d2
-		endc
+if Revision=0
+	move.b	(a0),d2
+	else
+	moveq	#0,d2
+	endc
 ```
 with this line:
 ```asm
-		move.b	v_jpadhold2-v_jpadhold1(a0),d2
+move.b	v_jpadhold2-v_jpadhold1(a0),d2
 ```
 
 FraGag explains:
