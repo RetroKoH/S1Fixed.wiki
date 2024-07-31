@@ -1,5 +1,6 @@
-_(Original guide by FraGag)_
-Source: [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Fix_demo_playback)
+_(Original guide by FraGag)_  
+Source: [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Fix_demo_playback)  
+Commit: [696f86d](https://github.com/RetroKoH/S1Fixed/commit/696f86d65afe519983a57ea96b1df025d8b7fbfa)
 
 Did you know that the original release of Sonic 1 (REV00) had a bug that let you disrupt demos by holding A, B or C? Basically, if you hold one of these buttons, it disrupts the programmed input, causing Sonic to NOT jump when he's supposed to. This can be used to hilarious effect. It can also make it incredibly difficult to record new demos, especially if these demos are supposed to showcase new abilities such as the Spin Dash or a double jump technique.
 
