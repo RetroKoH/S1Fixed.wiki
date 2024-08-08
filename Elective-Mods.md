@@ -16,6 +16,12 @@ This page will contain a list of guides for you to apply any of the various elec
 * Countdown Timer in Special Stage
 * Sonic 4-Style Special Stage
 
+# HUD
+* Scrolling HUD
+* CD Centiseconds HUD
+* Leading Zeroes HUD
+* Blinking HUD
+
 # Misc
 * Uncompressed Chunks and Blocks in ROM
 * Fade-In SEGA Screen
@@ -29,7 +35,6 @@ This page will contain a list of guides for you to apply any of the various elec
 * Warm Palettes
 * Objects Not Freezing Upon Death
 * Faster/Instant Score Tally
-* CD Centiseconds HUD
 * CD Camera Panning
 * CD Balancing Sprites
 * S3K Afterimage Effect
