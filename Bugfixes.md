@@ -31,7 +31,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * Underwater Hurt Fix
 * Drowning Bug Fixes
 * Lives Over/Underflow Fix
-* Final Zone Boss Underflow Fix
+* [Final Zone Boss Hit Count Underflow Fix](https://github.com/RetroKoH/S1Fixed/wiki/Final-Zone-Boss-Hit-Count-Underflow-Fix)
 * Lost Ring Bugfixes
 * RememberSprite Fix
 * Buzz Bomber Missile Positioning
