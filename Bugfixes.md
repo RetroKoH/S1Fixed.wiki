@@ -28,7 +28,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [Hidden Points Bugfix](https://github.com/RetroKoH/S1Fixed/wiki/Hidden-Points-Bugfix)
 * Remove Speed Shoes at Signpost Fix
 * Game/Time Over Fixes
-* Underwater Hurt Fix
+* [Underwater Hurt Fix](https://github.com/RetroKoH/S1Fixed/wiki/Underwater-Hurt-Fix)
 * Drowning Bug Fixes
 * Lives Over/Underflow Fix
 * [Final Zone Boss Hit Count Underflow Fix](https://github.com/RetroKoH/S1Fixed/wiki/Final-Zone-Boss-Hit-Count-Underflow-Fix)
