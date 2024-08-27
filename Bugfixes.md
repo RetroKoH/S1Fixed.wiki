@@ -15,7 +15,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * Look Shift Fix
 * Properly Angled Running Animations
 * Shield/Invincibility Position Fixes
-* Clear Control Lock While Jumping
+* [Clear Control Lock While Jumping](https://github.com/RetroKoH/S1Fixed/wiki/Clear-Control-Lock-While-Jumping)
 * Debug Mode Fixes
 * [Demo Playback Fix](https://github.com/RetroKoH/S1Fixed/wiki/Demo-Playback-Fix)
 * [Top Boundary Fix](https://github.com/RetroKoH/S1Fixed/wiki/Top-Boundary-Fix)
