@@ -1,5 +1,5 @@
-_(Original guide by Mercury)_
-Source: ReadySonic
+_(Original guide by Mercury)_  
+Source: ReadySonic  
 Commit: [6f4d139](https://github.com/RetroKoH/S1Fixed/commit/6f4d1395ffc516bffdb05c0b8664a4dd38a1462b)
 
 Per Mercury:  
