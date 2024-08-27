@@ -1,5 +1,5 @@
-_(Original guide by Mercury)_
-Source: ReadySonic
+_(Original guide by Mercury)_  
+Source: ReadySonic  
 Commit: [f720b19](https://github.com/RetroKoH/S1Fixed/commit/f720b19452a3395b53ae3b2a3579172fa25324df)
 
 The whole point of ducking is so that you can duck under things. This works okay with regards to most objects like enemies and their projectiles, but Sonic's hitbox remains full-size with regards to some solid objects. We might want it to be shorter in these cases, too. We can do this by using smaller values for Sonic's dimensions if he's ducking (or spindashing) in the solid objects' collision routines.
