@@ -78,15 +78,12 @@ GameOver:
 		addq.b	#2,obRoutine(a0)
 		clr.b	(f_timecount).w		; stop time counter
 
-	; Mercury Lives Over/Underflow Fix
-		tst.b	(v_lives).w		; are lives at min?
-		beq.s	.skip
++		tst.b	(v_lives).w		; are lives at min?
++		beq.s	.skip
 		addq.b	#1,(f_lifecount).w	; update lives counter
 		subq.b	#1,(v_lives).w		; subtract 1 from number of lives
 		bne.s	loc_138D4
-.skip:
-	; Lives Over/Underflow Fix End
-
++.skip:
 		clr.w	objoff_3A(a0)
 		move.b	#id_GameOverCard,(v_gameovertext1).w ; load GAME object
 		move.b	#id_GameOverCard,(v_gameovertext2).w ; load OVER object
