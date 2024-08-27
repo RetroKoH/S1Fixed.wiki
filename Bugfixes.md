@@ -4,7 +4,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * RAM Clearing Fixes
 * [Fix Race Condition w/ PLCs](https://github.com/RetroKoH/S1Fixed/wiki/Fix-Race-Condition-with-PLCs)
 * PLC Queue Shifting Fix
-* Exit DLEs in Special Stage and Title Screens
+* [Prevent DLEs in Special Stage and Title Screens](https://github.com/RetroKoH/S1Fixed/wiki/Prevent-DLEs-in-Special-Stage-and-Title-Screen)
 * Display-and-Delete Bugfix
 * PRESS START BUTTON Fix
 * Sonic Pushing and Walking Animation Fixes
