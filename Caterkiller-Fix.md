@@ -7,6 +7,7 @@ The Caterkiller enemy is an interesting one. It's tricky to defeat with a jump, 
 
 The problem with this, however, is that this mechanic is completely ruined because Sonic can still get hurt even if he rolls into one while moving too fast - he'll move fast enough to bump into the spiky segment behind the head and get hurt anyway. This is especially likely if he uses the Spindash to defeat the Caterkiller. Let's fix this.
 
+# Bugfix
 In __incObj\sub ReactToItem.asm_, go to **React_Caterkiller** and add these lines:
 ```diff
 React_Caterkiller:
@@ -33,6 +34,7 @@ React_Caterkiller:
 React_ChkHurt:
 ```
 
+# Additional Change (Bugged?)
 **NOTE:** ReadySonic applied a second fix that I later removed in a more recent commit (noted above). Mercury added this line in an attempt to fix a bug with object collision behavior with the broken body parts. I noticed, however, that Sonic could no longer damage the Caterkiller head after the Caterkiller broke apart. Removing this line fixed that bug, and the body parts seemingly behave normally. For posterity, here is Mercury's added line of code that I later removed. Go to __incObj\78 Caterkiller.asm_ and find **loc_16CAA:**. At the very end, Mercury added this line.
 ```diff
 	move.w	d0,obVelX(a0)
