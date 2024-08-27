@@ -44,7 +44,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [Spike SFX Fix](https://github.com/RetroKoH/S1Fixed/wiki/Spike-SFX-Fix)
 * [SLZ Pylon Fix](https://github.com/RetroKoH/S1Fixed/wiki/SLZ-Pylon-Fix)
 * [Caterkiller Fix](https://github.com/RetroKoH/S1Fixed/wiki/Caterkiller-Fix)
-* Spring Direction Fix
+* [Spring Direction Fix](https://github.com/RetroKoH/S1Fixed/wiki/Spring-Direction-Fix)
 
 # Visual Fixes
 A compilation of fixes pertaining to art, sprite mappings, PLCs, and animation files, can be found [on this page](https://github.com/RetroKoH/S1Fixed/wiki/Visual-Fixes).
