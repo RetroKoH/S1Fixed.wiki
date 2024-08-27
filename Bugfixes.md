@@ -8,7 +8,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * Display-and-Delete Bugfix
 * PRESS START BUTTON Fix
 * Sonic Pushing and Walking Animation Fixes
-* Sonic S-Tunnel Flicker Fix
+* [Sonic S-Tunnel Flicker Fix](https://github.com/RetroKoH/S1Fixed/wiki/Sonic-S‐Tunnel-Flicker-Fix)
 * Rolling Turn Around Fix
 * Rolling Speed Cap Fix
 * Rolling Jump Landing Fix
