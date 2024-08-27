@@ -79,7 +79,7 @@ ReactToItem:
 	subq.b	#3,d5
 	sub.w	d5,d3
 !	cmpi.b	#aniID_Duck,obAnim(a0)	; is Sonic ducking? (Change from frame check to anim check)
-!	beq.s	.short			; if not, branch
+!	beq.s	.short			; if yes, branch
 +	cmpi.b	#id_SpinDash,obAnim(a0) ; is Sonic spindashing?; Only add if Spindash is added
 +	bne.s	.notducking		; if not, branch; Only add if Spindash is added
 +.short:
