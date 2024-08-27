@@ -1,4 +1,5 @@
-_(Credit: Mercury)_  
+_(Original guide by Mercury)_  
+Source: ReadySonic  
 Commit: [98c9270](https://github.com/RetroKoH/S1Fixed/commit/98c9270fdaca74db2b975917df1c18099cc24152)
 
 Typically when you fight the Final Zone boss, you can only hit Eggman once for each time that he appears in his pillar, due to the length of his hurt frames. When landing the final hit, the pillara retract more slowly as they explode.
