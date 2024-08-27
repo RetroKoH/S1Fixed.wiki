@@ -1,9 +1,9 @@
 _(Original guide by RetroKoH)_  
-Source: See commit  
+Source: See commits  
 Original Commit: [9680c59](https://github.com/RetroKoH/S1Fixed/commit/9680c5965cf9ebdab9bd88ac4ec36962c8bd9baf)  
 Updated Commit: [af48d27](https://github.com/RetroKoH/S1Fixed/commit/af48d27944a8dc7c65af50dbd16f985cb0166071)
 
-There is a very obscure bug that exists in Sonic 1 involving the Horizontal Spring. If you walk backwards into a horizontal spring, it will still launch you in the correct direction, but you'll face away from where you are running. This bug is fixed in Sonic 2 onward, so let's fix it here. There are two nearly identical ways to fix it. I'm going to show you how Sonic 2 fixes it, then I'm going to show you how I originally fixed it when I first observed this bug. If you are a stickler for consistency, I highly recommend the Sonic 2 Fix, as it is cleaner and more efficient, but both fixes yield the exact same result. Either way, we're opening __incObj\41 Springs.asm_, and going to the **Spring_BounceLR:** label.
+There is a very obscure bug that exists in Sonic 1 involving the Horizontal Spring. If you walk backwards into a horizontal spring, it will still launch you in the correct direction, but you'll face away from where you are running. This bug is fixed in Sonic 2 onward, so let's fix it here. There are two nearly identical ways to fix it. I'm going to show you how Sonic 2 fixes it, then I'm going to show you how I originally fixed it when I first observed this bug. I highly recommend the Sonic 2 method, as it is cleaner and more efficient, but both fixes yield the exact same result. Either way, we're opening __incObj\41 Springs.asm_, and going to the **Spring_BounceLR:** label.
 
 # Sonic 2 Fix
 Sonic 2 fixes this minor bug by adding two lines like so:
