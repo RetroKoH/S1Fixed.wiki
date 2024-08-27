@@ -1,4 +1,4 @@
-(Original guide by Mercury)  
+_(Original guide by Mercury)_  
 Source: ReadySonic  
 Commit: [7c4f8bc](https://github.com/RetroKoH/S1Fixed/commit/7c4f8bc64d1ca0050bbb37cf170667dc5f2f35b1)
 
