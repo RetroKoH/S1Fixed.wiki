@@ -30,7 +30,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * Game/Time Over Fixes
 * [Underwater Hurt Fix](https://github.com/RetroKoH/S1Fixed/wiki/Underwater-Hurt-Fix)
 * Drowning Bug Fixes
-* Lives Over/Underflow Fix
+* [Lives Over/Underflow Fix](https://github.com/RetroKoH/S1Fixed/wiki/Lives-Over-Underflow-Fix)
 * [Final Zone Boss Hit Count Underflow Fix](https://github.com/RetroKoH/S1Fixed/wiki/Final-Zone-Boss-Hit-Count-Underflow-Fix)
 * Lost Ring Bugfixes
 * RememberSprite Fix
