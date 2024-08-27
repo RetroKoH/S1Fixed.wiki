@@ -18,7 +18,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * Clear Control Lock While Jumping
 * Debug Mode Fixes
 * [Demo Playback Fix](https://github.com/RetroKoH/S1Fixed/wiki/Demo-Playback-Fix)
-* Top Boundary Fix
+* [Top Boundary Fix](https://github.com/RetroKoH/S1Fixed/wiki/Top-Boundary-Fix)
 * Horizontal Scrolling Fixes
 * Bottom Boundary Fixes
 * Screen Scroll While Rolling Fix
