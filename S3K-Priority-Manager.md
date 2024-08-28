@@ -118,10 +118,15 @@ DSpr1_Full:
 If you have applied Devon's Subsprites mod, you can simply change the first instruction of that subroutine to match the other two.
 
 # Part 4: Replacing obPriority values with pointers
-Now, you can modify every instance where a byte is loaded to obPriority with one of our pointers. Because of the names of the pointers, this is incredibly easy. To save time, you can do file-by-file search and replace (**Ctrl+Shift+F** in Notepad++). Remember that not all priorities use a0. Some use a1, or a2. You could do something similar to this:
-```diff
--	move.b	#2,obPriority(a
-+	move.w	#priority2,obPriority(a
+Now, you can modify every instance where a byte is loaded to obPriority with one of our pointers. Because of the names of the pointers, this is incredibly easy. To save time, you can do file-by-file search and replace (**Ctrl+Shift+F** in Notepad++). From there, use regular expressions to search.
+
+Regex string to find:
+```
+move.b	#([0-7]),obPriority
+```
+Regex string to replace with:
+```
+move.w	#priority$1,obPriority
 ```
 
 # Part 5: Setting obPriority pointers for objects w/ priority of 0
