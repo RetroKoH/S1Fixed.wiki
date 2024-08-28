@@ -2,7 +2,7 @@ _(Original Guides by Mercury & RetroKoH)_
 Source: ReadySonic  
 Commit: [3c1cdd3](https://github.com/RetroKoH/S1Fixed/commit/3c1cdd3fb8cb8a7e4101a460fbd254eeec2bad21)  
 Commit: [3c3905a](https://github.com/RetroKoH/S1Fixed/commit/3c3905a237d3730c5870cbd984115ff2f0fd18a6)  
-There are two specific fixes handled in ReadySonic as it relates to the Game Over feature, along with a fix to a minor graphical bug that I provided
+This covers three fixes related to the Game Over feature, two of which are handled in ReadySonic, along with a minor graphical bugfix that I provided.
 
 # Timing Issues
 **(By: Mercury)**
