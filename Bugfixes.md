@@ -20,7 +20,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [Demo Playback Fix](https://github.com/RetroKoH/S1Fixed/wiki/Demo-Playback-Fix)
 * [Top Boundary Fix](https://github.com/RetroKoH/S1Fixed/wiki/Top-Boundary-Fix)
 * Horizontal Scrolling Fixes
-* Bottom Boundary Fixes
+* [Bottom Boundary Fixes](https://github.com/RetroKoH/S1Fixed/wiki/Bottom-Boundary-Fixes)
 * [Screen Scroll While Rolling Fix](https://github.com/RetroKoH/S1Fixed/wiki/Screen-Scroll-While-Rolling-Fix)
 * NE Corner Reloading Glitch Fix
 * [Ducking Size Fix](https://github.com/RetroKoH/S1Fixed/wiki/Ducking-Size-Fix)
