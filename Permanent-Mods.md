@@ -31,7 +31,6 @@ This page will contain a list of guides for you to apply any of the various perm
 * Optimized Mass Object Creation (Ring Loss, and more)
 * VRAM Rearrangements and Dynamic Loading
 * Optimized Title Cards
-* [Optimal Speed Handling](https://github.com/RetroKoH/S1Fixed/wiki/Optimal-Speed-Handling)
 * [Optimized CalcAngle](https://github.com/RetroKoH/S1Fixed/wiki/Optimized-CalcAngle)
 
 More to come!
