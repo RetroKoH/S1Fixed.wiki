@@ -27,7 +27,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * Proper Solids Detection While Ducking
 * [Hidden Points Bugfix](https://github.com/RetroKoH/S1Fixed/wiki/Hidden-Points-Bugfix)
 * Remove Speed Shoes at Signpost Fix
-* [Game/Time Over Fixes](https://github.com/RetroKoH/S1Fixed/wiki/Game-Time-Over-Fixes)
+* [Game/Time Over Fixes](https://github.com/RetroKoH/S1Fixed/wiki/Game-Over-Fixes)
 * [Underwater Hurt Fix](https://github.com/RetroKoH/S1Fixed/wiki/Underwater-Hurt-Fix)
 * Drowning Bug Fixes
 * [Lives Over/Underflow Fix](https://github.com/RetroKoH/S1Fixed/wiki/Lives-Over-Underflow-Fix)
