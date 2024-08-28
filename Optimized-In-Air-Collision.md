@@ -14,7 +14,7 @@ Here is a chart showing the new logic with the conditions that should be checked
 
 ![image](https://github.com/user-attachments/assets/df27883f-c2a6-41aa-8b26-9a8190c35f30)
 
-Here's an example implementation. Replace this:
+Go to __incObj/Sonic Floor.asm_ and replace this:
 ```asm
 Sonic_Floor:
 	move.l	#v_collision1&$FFFFFF,(v_collindex).w	; MJ: load first collision data location
