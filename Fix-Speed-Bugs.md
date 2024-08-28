@@ -36,7 +36,7 @@ Speedsettings:
 	dc.w	$A00,		$30,		$80		; $56	; Super Underwater Speedshoes
 ; ===========================================================================
 ```
-The bottom four rows don't need to be included unless you want to add Super Sonic to your hack. You CAN include them even if you haven't gotten around to adding Super Sonic just yet. It won't hurt anything by doing so.
+The bottom four rows don't need to be included unless you want to add Super Sonic to your hack. You CAN include them even if you haven't gotten around to adding Super Sonic just yet. It won't hurt anything by doing so. Also, S1Fixed has an additional byte at the start of its Speed Table, though this isn't required. I had a plan to do something with this, and might end up just removing it outright.
 
 # Part 2: Creating a new subroutine to apply the speeds
 S1Fixed has this table located at __incObj/sub ApplySpeedSettings.asm_. We can include our new subroutine in this same file. Here's the subroutine we will use:
