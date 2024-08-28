@@ -6,8 +6,9 @@ This page will contain a list of guides for you to apply any of the various perm
 * [MD Debugger & Error Handler](https://github.com/RetroKoH/S1Fixed/wiki/MD-Debugger-&-Error-Handler)
 * [Extending Sprite Limits](https://github.com/RetroKoH/S1Fixed/wiki/Extending-Sprite-Limits)
 * [Ultra DMA Queue](https://github.com/RetroKoH/S1Fixed/wiki/Ultra-DMA-Queue)
+* S2 BuildSprites
 * S2/3K DPLCs
-* S3K+ Priority Manager
+* [S3K+ Priority Manager](https://github.com/RetroKoH/S1Fixed/wiki/S3K-Priority-Manager)
 * S2/3K HUD Manager
 * S3K Rings Manager
 * S3K Object Manager
