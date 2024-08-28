@@ -1,7 +1,7 @@
 _(Based on a Sonic 2 guide by redhotsonic)_  
 _(Adapted and built upon by RetroKoH and Devon)_  
 Source: [Sonic 2 SCHG Page](https://info.sonicretro.org/SCHG_How-to:Port_S3K_Priority_Manager_into_Sonic_2)  
-Commits: [37f23cd](https://github.com/RetroKoH/S1Fixed/commit/2a5ca764611b844008234d63b27b49bd014bfb8b) (Initial Commit)  
+Commits: [37f23cd](https://github.com/RetroKoH/S1Fixed/commit/2a5ca764611b844008234d63b27b49bd014bfb8b) (Initial S3K Manager Commit)  
 
 **NOTE:** The initial commit incorrectly labels this as the Sonic 2 Priority Manager. Please disregard any such incorrect labeling on my part.
 
@@ -118,10 +118,10 @@ DSpr1_Full:
 If you have applied Devon's Subsprites mod, you can simply change the first instruction of that subroutine to match the other two.
 
 # Part 4: Replacing obPriority values with pointers
-Now, you can modify every instance where a byte is loaded to obPriority with one of our pointers. Because of the names of the pointers, this is incredibly easy. Here's an example of how we replace a priority value of #2 with #priority2:
+Now, you can modify every instance where a byte is loaded to obPriority with one of our pointers. Because of the names of the pointers, this is incredibly easy. To save time, you can do file-by-file search and replace (**Ctrl+Shift+F** in Notepad++). Remember that not all priorities use a0. Some use a1, or a2. You could do something similar to this:
 ```diff
--	move.b	#2,obPriority(a0)
-+	move.w	#priority2,obPriority(a0)
+-	move.b	#2,obPriority(a
++	move.w	#priority2,obPriority(a
 ```
 
 # Part 5: Setting obPriority pointers for objects w/ priority of 0
@@ -143,4 +143,17 @@ In the old system, some specific objects had a priority value of 0, and in many 
 * _80 Continue Screen Elements.asm_, **CSI_Main:**, `move.w	#priority0,obPriority(a0)`
 * _80 Continue Screen Elements.asm_, **CSI_Even:**, `move.w	#priority0,obPriority(a1)`
 * _89 Ending Sequence STH.asm_, **ESth_Main:**, `move.w	#priority0,obPriority(a0)`
-* _8A Credits.asm_, **Cred_Main:**, `move.w	#priority0,obPriority(a0)`
+* _8A Credits.asm_, **Cred_Main:**, `move.w	#priority0,obPriority(a0)`  
+All files noted above are located in the __incObj_ folder.
+
+# Part 6: Modify objects that use tables to set obPriority
+There are multiple objects that use tables to set multiple OSTs based on subtype. This mostly pertains to bosses, which are actually comprised of multiple related instances of the same object, each with a different subtype and operating routine. We need to take steps to modify these accordingly.
+
+# Part 7: Make sure copiers are copying correctly
+There are a few instances where you'll see a copy instruction like this:  
+`move.b  priority(a0),priority(a1)`  
+Simply change it to this:  
+`move.w  priority(a0),priority(a1)`  
+
+# Part 8: Caterkiller OST Conflict Fix
+Remember how I said earlier that there was one OST conflict caused by overlapping obColType/obColProp with obInertia? Well, it happens with the Caterkiller object. Caterkiller is the only object in the entire game (other than Sonic) that uses obInertia. Because we overlapped these OST variables, Caterkiller will not register any collision with Sonic. Turns out fixing this is extremely easy! Simply open __incObj/78 Caterkiller.asm_ and replace every instance of `obInertia(a0)` with `obVelY(a0)`. It doesn't use **obVelY** during normal function, and only uses this SST after it's broken apart (at which point **obInertia** isn't used anyway). This will cause no issues with the object.
