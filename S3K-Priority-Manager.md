@@ -1,7 +1,10 @@
 _(Based on a Sonic 2 guide by redhotsonic)_  
 _(Adapted and built upon by RetroKoH and Devon)_  
 Source: [Sonic 2 SCHG Page](https://info.sonicretro.org/SCHG_How-to:Port_S3K_Priority_Manager_into_Sonic_2)  
-Commits: [37f23cd](https://github.com/RetroKoH/S1Fixed/commit/2a5ca764611b844008234d63b27b49bd014bfb8b) (Initial S3K Manager Commit)  
+Commits:
+* [37f23cd](https://github.com/RetroKoH/S1Fixed/commit/2a5ca764611b844008234d63b27b49bd014bfb8b) (Initial S3K Manager Commit)  
+* [730ce38](https://github.com/RetroKoH/S1Fixed/commit/730ce384dd6fd3723c4578a68aafa41dbcc9f5b7) (Upgraded S3K+ Manager Commit)
+
 
 **NOTE:** The initial commit incorrectly labels this as the Sonic 2 Priority Manager. Please disregard any such incorrect labeling on my part.
 
@@ -151,14 +154,100 @@ In the old system, some specific objects had a priority value of 0, and in many 
 * _8A Credits.asm_, **Cred_Main:**, `move.w	#priority0,obPriority(a0)`  
 All files noted above are located in the __incObj_ folder.
 
-# Part 6: Modify objects that use tables to set obPriority
-There are multiple objects that use tables to set multiple OSTs based on subtype. This mostly pertains to bosses, which are actually comprised of multiple related instances of the same object, each with a different subtype and operating routine. We need to take steps to modify these accordingly.
-
-# Part 7: Make sure copiers are copying correctly
+# Part 6: Make sure copiers are copying correctly
 There are a few instances where you'll see a copy instruction like this:  
 `move.b  priority(a0),priority(a1)`  
 Simply change it to this:  
-`move.w  priority(a0),priority(a1)`  
+`move.w  priority(a0),priority(a1)`
+
+# Part 7: Modify objects that use tables to set obPriority
+There are multiple objects that use data tables to set multiple OSTs based on subtype. This pertains to a few bosses, the animal prison, and the scenery object. The bosses and prison capsule are actually comprised of multiple related instances of the same object, each with a different subtype and operating routine. We need to take steps to modify all of these accordingly.
+### _incObj/1C Scenery.asm
+Remove this line from the end of **Scen_Main:**  
+`move.b	(a1)+,obColType(a0)`  
+We don't need this OST, as the Scenery object doesn't have collision, and every subtype loads 00 to this variable.  
+The line before that loads a byte to **obPriority**. Change the instruction from `.b` to `.w`.  
+Now, `(a1)` points to **Scen_Values:**. There is data for 4 types of object. For each one, we are going to remove the last 0, and replace the priority byte with a corresponding pointer. Here is an example:
+```diff
+Scen_Values:	dc.l Map_Scen                                     ; mappings address
+		dc.w make_art_tile(ArtTile_SLZ_Fireball_Launcher,2,0) ; VRAM setting
+-		dc.b 0,	8, 2, 0                                   ; frame, width, priority, collision response
++		dc.b 0,	8                                         ; frame, width
++		dc.w priority2                                   ; priority
+```
+Do this for the other 3 sets of data. Note that each set of data starts with either **Map_Scen** or **Map_Bri**.
+
+### _incObj/3E Prison Capsule.asm
+First, look towards the end of **Pri_Main:** and replace this:
+```asm
+	move.b	(a1)+,obPriority(a0)
+	move.b	(a1)+,obFrame(a0)
+```
+with this:
+```asm
+	move.b	(a1)+,obFrame(a0)
+	lea	1(a1),a1		; increment a1 to skip 00
+	move.w	(a1)+,obPriority(a0)
+```
+So, as you see, we reversed the move instructions and added an increment to skip an empty byte. We are going to modify the table slightly. Replace the **Pri_Var:** table with this:
+```asm
+Pri_Var:
+	; 		routine,	width,	frame,	priority
+	dc.b 	2,			$20,	0,0		; (subtype 0: body)
+	dc.w	priority4
+	dc.b 	4,			$C,		1,0		; (subtype 1: button)
+	dc.w	priority5
+	dc.b 	6,			$10,	3,0		; (subtype 2: button 2)
+	dc.w	priority4
+	dc.b 	8,			$10,	5,0		; (subtype 3: ???)
+	dc.w	priority3
+```
+So after the routine, width and mapping frame are loaded, the next byte is skipped, and it then loads the priority pointer. Next!?
+
+### _incObj/73 Boss - Marble.asm
+This one is far less complicated. First, let's modify the **BossMarble_ObjData:** table. All we're doing is adding an extra byte, since priority is now a word-length value. Replace the table with this:
+```asm
+BossMarble_ObjData:
+		; 	routine, anim, priority
+		dc.b 2,	0
+		dc.w priority4
+		dc.b 4,	1
+		dc.w priority4
+		dc.b 6,	7
+		dc.w priority4
+		dc.b 8,	0
+		dc.w priority3
+```
+Then, go to the instruction that loads from (a2) to obPriority and change the instruction to .w:
+`move.w	(a2)+,obPriority(a1)`
+
+### _incObj/75 Boss - Spring Yard.asm
+This one is even easier to fix. With **BossSpringYard_ObjData:**, we don't even need to load obPriority from this table, as every priority value is #5. Remove the 5 from every entry in the table. Then, go to the instruction that loads from (a2) to obPriority and change it to this:
+`move.w	#priority5,obPriority(a1)`
+
+### _incObj/7A Boss - Star Light.asm
+We literally do the same exact thing with this object as we did with the Marble Zone boss. Literally the only difference is the name of the data table for this object.
+
+### _incObj/82 Eggman - Scrap Brain 2
+This one isn't too hard, actually. First off, we can get rid of **SEgg_ObjData:** entirely. Why? Well, two of the values are identical for both entries, and the routine value being different doesn't matter, because both entries are loaded by two separate piece of code. The table is redundant! So, with the table gone, we need to slightly alter how we initialize data. First, remove the first line at the start of **SEgg_Main:** that loads the data table to a2. Next, if we look down a few lines, we will see two instances of the same code, one with a0, and one with a1:
+```asm
+move.b	(a2)+,obRoutine(a0)
+move.b	(a2)+,obAnim(a0)
+move.b	(a2)+,obPriority(a0)
+;...
+move.b	(a2)+,obRoutine(a1)
+move.b	(a2)+,obAnim(a1)
+move.b	(a2)+,obPriority(a1)
+```
+Replace them with these, respectively:
+```asm
+move.b	#2,obRoutine(a1)
+move.w	#priority3,obPriority(a1)
+;...
+move.b	#4,obRoutine(a1)
+move.w	#priority3,obPriority(a1)
+```
+We don't even need to load anything to obAnim, as those are meant to be 0. This object is finished! We're done now, right? Well...
 
 # Part 8: Caterkiller OST Conflict Fix
 Remember how I said earlier that there was one OST conflict caused by overlapping obColType/obColProp with obInertia? Well, it happens with the Caterkiller object. Caterkiller is the only object in the entire game (other than Sonic) that uses obInertia. Because we overlapped these OST variables, Caterkiller will not register any collision with Sonic. Turns out fixing this is extremely easy! Simply open __incObj/78 Caterkiller.asm_ and replace every instance of `obInertia(a0)` with `obVelY(a0)`. It doesn't use **obVelY** during normal function, and only uses this SST after it's broken apart (at which point **obInertia** isn't used anyway). This will cause no issues with the object.
