@@ -1,5 +1,5 @@
 _(Based on a Sonic 2 guide by redhotsonic)_  
-_(Adapted to Sonic 1 by RetroKoH)_
+_(Adapted to Sonic 1 by RetroKoH)_  
 Source: [Sonic 2 SCHG Page](https://info.sonicretro.org/SCHG_How-to:Fix_Speed_Bugs_in_Sonic_2)  
 Commit: [cda63d2](https://github.com/RetroKoH/S1Fixed/commit/cda63d2cc63de6ab00ed95031021c5142f0bfe3f)
 
