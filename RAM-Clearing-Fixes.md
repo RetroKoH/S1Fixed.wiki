@@ -32,3 +32,9 @@ Now that we know what the macro is, all we need to do is make sure that for each
 # ClearScreen
 Open _sonic.asm_ and go to **ClearScreen**. We will find our macro called twice. There is a `+4` tacked on to the end of the endAddress, because the original Sonic 1 ROM cleared 4 extra bytes of RAM. All we need to do is remove those `+4`s.
 
+# PRESS START BUTTON
+In the same file, move down to **Tit_LoadText** and search for the following macro call:
+```asm
+clearRAM v_sonicteam,v_sonicteam+object_size/2
+```
+All we need to do is remove the `/2`. This particular edit fixes the PRESS START BUTTON object, allowing it to appear.
