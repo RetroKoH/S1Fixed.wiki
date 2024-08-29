@@ -39,7 +39,7 @@ Speedsettings:
 The bottom four rows don't need to be included unless you want to add Super Sonic to your hack. You CAN include them even if you haven't gotten around to adding Super Sonic just yet. It won't hurt anything by doing so. Also, S1Fixed has an additional byte at the start of its Speed Table, though this isn't required. I had a plan to do something with this, and might end up just removing it outright.
 
 # Part 2: Creating a new subroutine to apply the speeds
-S1Fixed has this table located at __incObj/sub ApplySpeedSettings.asm_. We can include our new subroutine in this same file. Here's the subroutine we will use:
+S1Fixed has this table located at __incObj/sub ApplySpeedSettings.asm_. You can include the new subroutine in a file with the same name, or a different one if you'd prefer. Here's the subroutine we will use:
 ```asm
 ; ===========================================================================
 ; ---------------------------------------------------------------------------
@@ -74,7 +74,68 @@ ApplySpeedSettings:
 	rts					; Finish subroutine
 ; ===========================================================================
 ```
-**NOTE:** The three lines under `.nowater:` can be omitted if you are not using Super Sonic.
+**NOTE:** The three lines under `.nowater` can be omitted if you are not using Super Sonic.
+
+Now, we need to make sure to include the file in the main assembly file itself. Open _sonic.asm_ and include the new file somewhere. I chose to include it after Sonic's split files, just before the file containing Object 0A:
+
+```asm
+	include "_incObj/sub ApplySpeedSettings.asm"	; New subroutine
+	include	"_incObj/0A Drowning Countdown.asm"
+```
 
 # Part 3: Replacing Code
-Now we have our new code, we need to make some jumps to it. This part of the guide coming soon...
+Now we have our new code, we need to make some jumps to it. There are 5 files we need to modify, and the necessary modifications for each are nearly identical.
+
+## sonic.asm
+Go to **Sonic_Main**. You'll see these lines where Sonic's speed values are loaded. Replace them with an address load of the speed variable, and a call to the new subroutine:
+```diff
+-	move.w	#$600,(v_sonspeedmax).w	; change Sonic's top speed
+-	move.w	#$C,(v_sonspeedacc).w	; change Sonic's acceleration
+-	move.w	#$80,(v_sonspeeddec).w	; change Sonic's deceleration
+
++	lea     (v_sonspeedmax).w,a2	; Load Sonic_top_speed into a2
++	bsr.w   ApplySpeedSettings	; Fetch Speed settings
+```
+
+## _incObj/2E Monitor Content Power-Up.asm
+Find **Pow_ChkShoes**. Just like before, you'll see three lines loading speed values for Sonic, only they're slightly higher as this is where Sonic's speed is increased to give the effect of the Speed Shoes. Remove those lines and replace them with a few new lines:
+```diff
+-	move.w	#$C00,(v_sonspeedmax).w	; change Sonic's top speed
+-	move.w	#$18,(v_sonspeedacc).w	; change Sonic's acceleration
+-	move.w	#$80,(v_sonspeeddec).w	; change Sonic's deceleration
+
++	movem.l a0-a2,-(sp)		; Move a0, a1 and a2 onto stack
++	lea     (v_player).w,a0		; Load Sonic to a0
++	lea	(v_sonspeedmax).w,a2	; Load Sonic_top_speed into a2
++	jsr	ApplySpeedSettings	; Fetch Speed settings
++	movem.l (sp)+,a0-a2		; Move a0, a1 and a2 from stack
+```
+We must move a0-a2 to the stack, because **v_player** must be loaded to a0 for the subroutine to work correctly. We restore a0-a2 after the speed adjustments are finished.
+
+## _incObj/DebugMode.asm
+Now, we are going to add a jump to **ApplySpeedSettings** in our Debug Mode code, as we will restore Sonic's speeds upon returning from Debug Mode. Go to **.backtonormal** and find two lines that restore level boundaries. We are going to add our call just before those lines, like so:
+```diff
++	lea     (v_sonspeedmax).w,a2			; Load Sonic_top_speed into a2
++	jsr	(ApplySpeedSettings).l			; Fetch Speed settings
+	move.w	(v_limittopdb).w,(v_limittop2).w	; restore level boundaries
+	move.w	(v_limitbtmdb).w,(v_limitbtm1).w
+```
+
+## _incObj/Sonic Display.asm
+Find **.chkshoes**. This is identical to what we did when we initialized Sonic's speeds in **Sonic_Main**, because this is where we reset Sonic's speed when the Speed Shoes expire. Make the same replacement as before:
+```diff
+-	move.w	#$600,(v_sonspeedmax).w	; change Sonic's top speed
+-	move.w	#$C,(v_sonspeedacc).w	; change Sonic's acceleration
+-	move.w	#$80,(v_sonspeeddec).w	; change Sonic's deceleration
+
++	lea     (v_sonspeedmax).w,a2	; Load Sonic_top_speed into a2
++	bsr.w   ApplySpeedSettings	; Fetch Speed settings
+```
+
+## _incObj/Sonic Water.asm
+In this file, we are going to make two edits. Search for **v_sonspeedmax**, and you'll see the usual 3 instructions where we load speed values. Replace each set of instructions with the call to our new subroutine:
+```asm
+	lea     (v_sonspeedmax).w,a2	; Load Sonic_top_speed into a2
+	bsr.w   ApplySpeedSettings	; Fetch Speed settings
+```
+There we go. Now, when you enter/exit water, enter/exit speed shoes and/or enter/exit Super, the speeds should all be set correctly!
