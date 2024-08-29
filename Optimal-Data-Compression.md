@@ -14,5 +14,5 @@ http://pastebin.com/cAJSJ0np
 http://pastebin.com/EtYf1vz6
 
 # Comper Decompressor
-Decompressor's code (ASM68K version): http://pastebin.com/aMrfKTbz
+Decompressor's code (ASM68K version): http://pastebin.com/aMrfKTbz  
 Decompressor's code (AS version): http://pastebin.com/fVp8d5Fr
