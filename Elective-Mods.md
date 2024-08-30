@@ -17,10 +17,10 @@ This page will contain a list of guides for you to apply any of the various elec
 * Sonic 4-Style Special Stage
 
 # HUD
-* Scrolling HUD
-* CD Centiseconds HUD
-* Leading Zeroes HUD
-* Blinking HUD
+* [Scrolling HUD](https://github.com/RetroKoH/S1Fixed/wiki/Scrolling-HUD)
+* [CD Centiseconds HUD](https://github.com/RetroKoH/S1Fixed/wiki/CD-Centiseconds-HUD)
+* [Leading Zeroes HUD](https://github.com/RetroKoH/S1Fixed/wiki/Leading-Zeroes-HUD)
+* [Blinking HUD](https://github.com/RetroKoH/S1Fixed/wiki/Blinking-HUD)
 
 # Misc
 * Uncompressed Chunks and Blocks in ROM
