@@ -109,6 +109,56 @@ BuildSprites:
 	lea	(v_spritequeue).w,a4
 	moveq	#7,d7
 ```
-Notice the first line we added, this is a new engine flag. What's the purpose of this? This flag is set when the level starts (hence the name) and, when set, allows the HUD to be rendered on-screen. If you are also running the S2/3K Rings Manager, this flag will also allow the rings to be drawn as well. This is important, because without this flag, rings and the HUD can be drawn at times when we don't want it to be. Now we need to have the flag set and cleared where necessary, and we're all done!
+Notice the first line we added, this is a new engine flag. What's the purpose of this? This flag is set when the level starts (hence the name) and, when set, allows the HUD to be rendered on-screen. If you are also running the S2/3K Rings Manager, this flag will also allow the rings to be drawn as well. This is important, because without this flag, rings and the HUD can be drawn at times when we don't want it to be. Before we go any further, let's add the flag to our variables list. Open _variables.asm_ and find one to use. For S1Fixed, I looked for somewhere in RAM that had at least 2 unused bytes, so that I could use the following byte along with this one, for another mod. You don't need to do it this way, though I do recommend it. As an example, here's what I did. In S1Fixed, this is located after **v_ssangleprev**:
+```diff
+-			ds.b	$B		; unused
++			ds.b	$9		; unused
++f_levelstarted:	ds.w	1		; level start flag (for drawing non-objects) -- RetroKoH S2 Rings Manager
+					; Second byte reserved for now
+```
+There were $B (11) unused bytes of RAM. I changed the $B to a 9, because I am now using two bytes. After that, I put in our new variable name, followed by a declaration of a word (two bytes). The second of these two bytes is still unused, but is reserved for future use.
+
+Now we need to have the flag set and cleared where necessary, and we're all done!
 
 # Part 3: Setting the Level Start flag
+Now, there are a few specific places where we need to set and clear our new flag. First, we are going to make sure the flag is cleared at the title screen, so the HUD doesn't appear at the title screen. Go to **GM_Title** and find `bsr.w	ClearScreen`. After that line, insert this:
+```diff
+	bsr.w	ClearScreen
++	clr.b	(f_levelstarted).w	; clear flag so HUD doesn't appear
+```
+There is another point later on where we want **f_levelstarted** cleared, but if you put the flag somewhere in RAM similar to where I instructed, this is already done for you. Go to **Level_ClrRam** and take a look:
+```asm
+	clearRAM v_objspace,v_objend
+	clearRAM v_misc_variables,v_misc_variables_end
+	clearRAM v_levelvariables,v_levelvariables_end		; f_levelstarted should clear here
+	clearRAM v_timingandscreenvariables,v_timingandscreenvariables_end
+```
+Go back into _Variables.asm_ and make sure that **f_levelstarted** is located between **v_levelvariables** and **v_levelvariables_end**. If it is, then it will be cleared here, as it should be.
+
+If you put it elsewhere in RAM, you can move it to somewhere within that boundary. If for some reason you can't or don't want to, then we can take the Sonic 2 approach, and clear it a little bit later. Go to **Level_ChkWater** and add it here:
+```diff
+Level_ChkWater:
+	clr.w	(v_jpadhold2).w
+	clr.w	(v_jpadhold1).w
++	clr.b	(f_levelstarted).w
+	cmpi.b	#id_LZ,(v_zone).w	; is level LZ?
+;...
+```
+Now, let's actually set our flag when our game starts. 
+```diff
+Level_StartGame:
++	tst.w	(f_demo).w
++	bmi.s	.demo			; skip loading the HUD during the credits
++	move.b	#1,(f_levelstarted).w
++.demo:
+	bclr	#7,(v_gamemode).w	; subtract $80 from mode to end pre-level stuff
+```
+This will make sure that the HUD appears for gameplay and Title Screen demos, but not for Credits (akin to what happened with the HUD prior to this mod). If you also decide to use a Rings Manager, this method will not allow rings to appear during credits sequences, but we will resolve this in that guide. For now, this works.
+
+Next, we'll want the HUD variable to clear at the Continue Screen. Find **GM_Continue** and place this instruction after the **ClearScreen** instruction:
+```asm
+	clr.b	(f_levelstarted).w
+```
+Do the same exact thing at **GM_Credits**. Place it after the **ClearScreen** instruction. This prevents the HUD from appearing during Credits sequences.
+
+That should do it. There is an element of pop-in with the HUD (There always has been, to some extent). There is a guide for a feature that can work around this, and it actually makes use of that second RAM byte I alluded to when we added **f_levelstarted**. I recommend using this feature. It also looks nice!
