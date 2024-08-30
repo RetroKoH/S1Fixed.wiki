@@ -1,4 +1,4 @@
-_(Original guide)_  
+_(Original guide; Original PSB Fix by Quickman)_  
 Source: s1disasm  
 Commit: [b61e13a](https://github.com/RetroKoH/S1Fixed/commit/b61e13ada0d6770e79e849f65e3bed5c40e07da5)  
 **(NOTE: This fix is handled in Sonic Retro's s1disasm by `FixBugs`)**
