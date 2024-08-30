@@ -163,4 +163,4 @@ Next, we'll want the HUD variable to clear at the Continue Screen. Find **GM_Con
 ```
 Do the same exact thing at **GM_Credits**. Place it after the **ClearScreen** instruction. This prevents the HUD from appearing during Credits sequences.
 
-That should do it. There is an element of pop-in with the HUD (There always has been, to some extent). There is a guide for a feature that can work around this, and it actually makes use of that second RAM byte I alluded to when we added **f_levelstarted**. I recommend using this feature. It also looks nice!
+That should do it, though there is an element of pop-in with the HUD (There always has been, to some extent). The [Scrolling HUD mod](https://github.com/RetroKoH/S1Fixed/wiki/Scrolling-HUD) works around this, and it actually makes use of that second RAM byte I alluded to when we added **f_levelstarted**. I recommend using this feature. It also looks nice!
