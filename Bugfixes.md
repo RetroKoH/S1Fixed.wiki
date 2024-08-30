@@ -31,7 +31,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * Drowning Bug Fixes
 * [Lives Over/Underflow Fix](https://github.com/RetroKoH/S1Fixed/wiki/Lives-Over-Underflow-Fix)
 * [Final Zone Boss Hit Count Underflow Fix](https://github.com/RetroKoH/S1Fixed/wiki/Final-Zone-Boss-Hit-Count-Underflow-Fix)
-* Lost Ring Bugfixes
+* [Lost Ring Bugfixes](https://github.com/RetroKoH/S1Fixed/wiki/Lost-Ring-Bugfixes)
 * RememberSprite Fix
 * Buzz Bomber Missile Positioning
 * Special Stage Jump Physics Fix
@@ -52,7 +52,9 @@ A compilation of fixes pertaining to art, sprite mappings, PLCs, and animation f
 # Level Editing Fixes
 * Unnecessary Objects
 * Low Signpost Fixes
+* Top Boundary Exploit Prevention(!)
 * GHZ2 Spring Fix
+* GHZ3 Underlayer Obfuscation (lower area after the monitors and spring)(!)
 * GHZ3 Wall Solidity
 * MZ2 Layout Extension
 * LZ3 Zip Prevention
