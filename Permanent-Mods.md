@@ -9,7 +9,7 @@ This page will contain a list of guides for you to apply any of the various perm
 * S2 BuildSprites
 * S2/3K DPLCs
 * [S3K+ Priority Manager](https://github.com/RetroKoH/S1Fixed/wiki/S3K-Priority-Manager)
-* S2/3K HUD Manager
+* [S2/3K HUD Manager](https://github.com/RetroKoH/S1Fixed/wiki/S2_3K-HUD-Manager)
 * S3K Rings Manager
 * S3K Object Manager
 * S3K Touch Response System
