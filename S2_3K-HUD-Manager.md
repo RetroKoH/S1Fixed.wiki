@@ -109,10 +109,12 @@ BuildSprites:
 	lea	(v_spritequeue).w,a4
 	moveq	#7,d7
 ```
-Notice the first line we added, this is a new engine flag. What's the purpose of this? This flag is set when the level starts (hence the name) and, when set, allows the HUD to be rendered on-screen. If you are also running the S2/3K Rings Manager, this flag will also allow the rings to be drawn as well. This is important, because without this flag, rings and the HUD can be drawn at times when we don't want it to be. Before we go any further, let's add the flag to our variables list. Open _variables.asm_ and find one to use. For S1Fixed, I looked for somewhere in RAM that had at least 2 unused bytes, so that I could use the following byte along with this one, for another mod. You don't need to do it this way, though I do recommend it. As an example, here's what I did. In S1Fixed, this is located after **v_ssangleprev**:
+Notice the first line we added, this is a new engine flag. What's the purpose of this? This flag is set when the level starts (hence the name) and, when set, allows the HUD to be rendered on-screen. If you are also running the S2/3K Rings Manager, this flag will also allow the rings to be drawn as well. This is important, because without this flag, rings and the HUD can be drawn at times when we don't want it to be. Before we go any further, let's add the flag to our variables list. Open _variables.asm_ and find one to use. For S1Fixed, I looked for somewhere in RAM that had at least 2 unused bytes, so that I could use the following byte along with this one, for another mod. You don't need to do it this way, though I do recommend it. As an example, here's what I did. In stock Sonic 1, this is located after **v_ssrotate**:
 ```diff
--			ds.b	$B		; unused
-+			ds.b	$9		; unused
+v_ssangle:		ds.w	1		; Special Stage angle
+v_ssrotate:		ds.w	1		; Special Stage rotation speed
+-			ds.b	$C		; unused
++			ds.b	$A		; unused
 +f_levelstarted:	ds.w	1		; level start flag (for drawing non-objects) -- RetroKoH S2 Rings Manager
 					; Second byte reserved for now
 ```
