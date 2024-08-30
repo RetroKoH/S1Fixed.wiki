@@ -6,7 +6,6 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [PLC Queue Shifting Fix](https://github.com/RetroKoH/S1Fixed/wiki/PLC-Queue-Shifting-Fix)
 * [Prevent DLEs in Special Stage and Title Screens](https://github.com/RetroKoH/S1Fixed/wiki/Prevent-DLEs-in-Special-Stage-and-Title-Screen)
 * Display-and-Delete Bugfix
-* [PRESS START BUTTON Fix](https://github.com/RetroKoH/S1Fixed/wiki/Press-Start-Button-Fixed)
 * [Sonic Pushing and Walking Animation Fixes](https://github.com/RetroKoH/S1Fixed/wiki/Sonic-Pushing-Walking-Animation-Fixes)
 * [Sonic S-Tunnel Flicker Fix](https://github.com/RetroKoH/S1Fixed/wiki/Sonic-S‐Tunnel-Flicker-Fix)
 * Rolling Turn Around Fix
