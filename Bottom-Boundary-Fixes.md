@@ -23,3 +23,18 @@ This sets "v_limitbtm2" both times "v_limitbtm1" is also set, forcing the bounda
 
 # Altering Bottom Boundary Behavior
 _(Credit: RetroKoH)_  
+Ultimately, the problem lies in the fact that Sonic dies when he crosses the actual level boundary (**v_limitbtm2**, which is moving downward) and not the target level boundary (**v_limitbtm1**). We could just have it check the target bottom boundary instead, as ReadySonic does, but this leaves us susceptible to a sudden death bug in GHZ3, one that is also noticeable in Sonic 3K if you try using debug mode to get into lower routes. The best way to remove any instance of sudden death is to run a comparison between the target and actual boundaries, and use the more appropriate value to compare against Sonic's position.
+```diff
+.chkbottom:
+	move.w	(v_limitbtm2).w,d0	; d0 = actual bottom boundary
++	cmp.w	(v_limitbtm1).w,d0	; is the target bottom boundary lower than the actual one?
++	bcc.s	.notlower		; if not, branch
++	move.w	(v_limitbtm1).w,d0	; d0 = target bottom boundary
+
++.notlower:
+	addi.w	#224,d0
+	cmp.w	obY(a0),d0		; has Sonic touched the	bottom boundary?
+	blt.s	.bottom			; if yes, branch
+	rts
+```
+If the target boundary is lower than the actual boundary, then this means the actual boundary is scrolling downward and shouldn't kill Sonic. Otherwise, it either means that the boundary is equal to its target, or it is moving upward to meet its target. In both instances, we can just use the actual bottom boundary to kill Sonic.
