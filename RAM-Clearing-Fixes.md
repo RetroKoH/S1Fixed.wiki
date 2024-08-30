@@ -1,6 +1,6 @@
 _(Original guide; Original PSB Fix by Quickman)_  
-Source: s1disasm  
-Commit: [b61e13a](https://github.com/RetroKoH/S1Fixed/commit/b61e13ada0d6770e79e849f65e3bed5c40e07da5)  
+Sources: [s1disasm](https://github.com/sonicretro/s1disasm), [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Display_the_Press_Start_Button_text)  
+Commits: [b61e13a](https://github.com/RetroKoH/S1Fixed/commit/b61e13ada0d6770e79e849f65e3bed5c40e07da5), [68f00fc](https://github.com/RetroKoH/S1Fixed/commit/68f00fc0f43059f38043623e12cabcd4540f68f0)  
 **(NOTE: This fix is handled in Sonic Retro's s1disasm by `FixBugs`)**
 
 In various parts of Sonic 1, RAM needs to be cleared for future use. Unfortunately, it's not always cleared properly, due to either too much or too little RAM being cleared, which can sometimes lead to errors. It's not known why RAM wasn't properly cleared in these instances, but we can fix these issues without too much effort.
