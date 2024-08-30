@@ -9,7 +9,7 @@ So, upon first glance, the title screen doesn't seem like there's anything wrong
 
 # Title Screen Palette
 First, we are going to make the Title Screen background palette match that of Green Hill Zone, as there is no reason why they shouldn't match. The first thing we are going to do is cut the Title Screen Palette in half. Let's open the palette file at _palette/Title Screen.bin_. Loading the 64-color palette into Flex2, here's what it looks like:
-![Screenshot 2024-08-30 235127](https://github.com/user-attachments/assets/f5999ac0-abf7-42a7-a5c6-be6c425a2c85)
+![Screenshot 2024-08-30 235127](https://github.com/user-attachments/assets/f5999ac0-abf7-42a7-a5c6-be6c425a2c85)  
 Everything below the red line is unnecessary. It's all used for the GHZ background, and we can simply load the actual GHZ palette to have those colors at the ready. We can remove half of the palette by either saving only 2 palette lines of the file in Flex2, or by opening the file in a hex editor and removing half of the bytes in the file.
 
 Once we do that, we might need to adjust the palette pointer for the Title Screen palette (If you are using the latest version of s1disasm, this is not required). Open __inc/Palette Pointers.asm_ and look for `ptr_Pal_Title`. Change the `$40` to `$20`. This tells the engine to load $20 (32) colors when loading this palette.
