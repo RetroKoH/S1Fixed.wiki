@@ -1,6 +1,7 @@
 _(Original guide by RetroKoH)_  
 Source: See commits  
 Original Commit: [356736a](https://github.com/RetroKoH/S1Fixed/commit/356736a4c6f8efd3a6f9d7dd4e999750b5e8ea0c)  
+This mod can be toggled in S1Fixed by setting **HUDScrolling** to 0/1.
 
 So, anyone who's played Sonic 1 might notice one minor (maybe annoying?) detail. Sonic and the HUD both pop into view during the title screen sequence. Sonic pops into view once his object is created, shortly before the level fades into view. In stock Sonic 1, the HUD pops in along with Sonic, but if you followed the [S2/3K HUD Manager](https://github.com/RetroKoH/S1Fixed/wiki/S2_3K-HUD-Manager) guide, you'll find that your new HUD pops in as the fade-in is occuring, which does look a little less jarring, but still not ideal.
 
