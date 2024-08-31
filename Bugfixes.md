@@ -32,7 +32,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [Lives Over/Underflow Fix](https://github.com/RetroKoH/S1Fixed/wiki/Lives-Over-Underflow-Fix)
 * [Final Zone Boss Hit Count Underflow Fix](https://github.com/RetroKoH/S1Fixed/wiki/Final-Zone-Boss-Hit-Count-Underflow-Fix)
 * [Lost Ring Bugfixes](https://github.com/RetroKoH/S1Fixed/wiki/Lost-Ring-Bugfixes)
-* RememberSprite Fix
+* [RememberSprite Fix](https://github.com/RetroKoH/S1Fixed/wiki/RememberSprite-Fix)
 * Buzz Bomber Missile Positioning
 * Special Stage Jump Physics Fix
 * Proper Push Sensors While Rolling
