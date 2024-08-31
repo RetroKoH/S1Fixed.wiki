@@ -2,16 +2,11 @@ _(Original Guide by redhotsonic)_
 Source: [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Correct_Drowning_Bugs_in_Sonic_1)  
 Commit: [582ce06](https://github.com/RetroKoH/S1Fixed/commit/582ce0629f4f0ba1b0cde96d53b47a128d9c83b0)
 
-These bugs are present in both Sonic 1 & 2, but have been fixed in Sonic 3 (& Knuckles).
-
-So, you're underwater, timer starts, can't find air, AND... you drown. But what happens if you get hurt as soon as you're about to drown?
- Basically, if you're hurt and you haven't landed yet, when you drown, Sonic will still be using the gravity from his falling back from hurt state. He will also be able to detect the floors and walls. Hence why in this video, I was able to move about after drowning. However, there is a timer present, and it will force you to the bottom of the screen and restart within seconds.
+So, you're underwater, timer starts, can't find air, AND... you drown. But what happens if you get hurt as soon as you're about to drown? Basically, if you're hurt and you haven't landed yet, when you drown, Sonic will still be using the gravity from his falling back from hurt state. He will also be able to detect the floors and walls. Hence why in this video, I was able to move about after drowning. However, there is a timer present, and it will force you to the bottom of the screen and restart within seconds.
 
 Also, there is another bug, though it's hard to pull off. If you drown around the 9:58 mark, then the timer hits 9:59 and you're still drowning, Sonic will quickly zoom to the top of the screen, then back down again in his death animation. The Time Over graphic then appears.
 
-In Sonic 3 and Knuckles, all of these have been fixed. It doesn't matter if you're in the hurt state, Sonic will still fall normally and will ignore the floor. And unless Tails entered the water at the exact same time as you (like he does at the beginning of HCZ1), Tails will automatically start swimming to where you drowned but will not fall. If he did enter the water at the same time, he will drown with you, but won't have time to do that bug where he would start flying suddenly. Time over will still make an appearance if you drown near the 9:58 mark, but Sonic won't misbehave.
-
-Now, I'm going to show you how to fix these bugs in Sonic 1 the way Sonic 3 and Knuckles did it.
+Now, time to show you how to fix these bugs in Sonic 1 the way Sonic 3 and Knuckles did it.
 
 First, we need to make a little edit to the drowning routine. You need to open __incObj/0A Drowning Countdown.asm_. Go to **.reduceair** and add the two noted lines:
 ```diff
