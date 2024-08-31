@@ -1,6 +1,6 @@
-_(Original guide by Mercury)_
-Source: ReadySonic
-Commit: [aa0974a](https://github.com/RetroKoH/S1Fixed/commit/aa0974af9c612c9780e25e33b6a7b5bcae982908)
+_(Original guide by Mercury)_  
+Source: ReadySonic  
+Commit: [aa0974a](https://github.com/RetroKoH/S1Fixed/commit/aa0974af9c612c9780e25e33b6a7b5bcae982908)  
 
 So, S1Fixed has addressed a couple of bugs with Lost Rings, but this one can actually help you see the second bug, [this one](https://github.com/RetroKoH/S1Fixed/wiki/Lost-Ring-Bugfixes#part-2-fix-ring-timers), in action. We are going to make the lost rings flash prior to deletion. I'm going to show what this change looks like, both pre- and post- timer fix. Both versions aren't all that different, but I want to show both because I think it's better to add this change first before tackling that bug, so you can understand that bug a little easier.
 
