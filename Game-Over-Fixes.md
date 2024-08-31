@@ -1,11 +1,11 @@
-_(Original Guides by Mercury & RetroKoH)_  
+_(Guide Credits in each section)_  
 Source: ReadySonic  
 Commit: [3c1cdd3](https://github.com/RetroKoH/S1Fixed/commit/3c1cdd3fb8cb8a7e4101a460fbd254eeec2bad21)  
 Commit: [3c3905a](https://github.com/RetroKoH/S1Fixed/commit/3c3905a237d3730c5870cbd984115ff2f0fd18a6)  
 This covers three fixes related to the Game Over feature, two of which are handled in ReadySonic, along with a minor graphical bugfix that I provided.
 
 # Timing Issues
-**(By: Mercury)**  
+**(By: MarkeyJester)**  
 When Sonic dies, the game waits before showing the "Time Over" or "Game Over" message. How long it waits depends on Sonic's position; it waits until he's fallen past the bottom boundary of the Zone. This isn't ideal, because it means it'll show up almost instantly if he dies near the bottom of the Zone, but takes much more time if he dies near the top. It also doesn't check properly; it treats the value as if it were unsigned, meaning the message will appear if Sonic goes off the top of the Zone, too, which is wrong. We simply need to change the variable that's being checked, along with the comparative instruction being used. In __incObj\Sonic (part 2).asm_, at **GameOver:**, change these lines:
 ```diff
 GameOver:
