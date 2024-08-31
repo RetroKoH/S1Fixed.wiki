@@ -73,6 +73,6 @@ So, our new timer has been set to $FF. We still need to make it count down. So, 
 Since we are no longer using the global timer, replace it with this:
 ```asm
 	subq.b	#1,obDelayAni(a0)	; Subtract 1
-	beq.w	DeleteObject		; If 0, delete
+	beq.s	RLoss_Delete		; If 0, delete
 ```
 Now, the new individual timers will be subtracted every frame. Once they reach 0, their respective ring will delete itself. This timer cannot be interrupted when you lose more rings, so they will delete themselves when they're supposed to!
