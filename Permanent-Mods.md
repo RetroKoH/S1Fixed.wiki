@@ -17,7 +17,7 @@ This page will contain a list of guides for you to apply any of the various perm
 
 # Visual Changes
 * [Title Screen Adjustments](https://github.com/RetroKoH/S1Fixed/wiki/Title-Screen-Adjustments)
-* Flashing Lost Rings
+* [Flashing Lost Rings](https://github.com/RetroKoH/S1Fixed/wiki/Flashing-Lost-Rings)
 * Smooth Ring Rotation
 * Smoother Sonic Animations
 
