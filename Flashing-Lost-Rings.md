@@ -1,4 +1,4 @@
-_(Original guide by Mercury)_  
+_(Original guide by Mercury; Bugfix by RetroKoH)_  
 Source: ReadySonic  
 Commit: [aa0974a](https://github.com/RetroKoH/S1Fixed/commit/aa0974af9c612c9780e25e33b6a7b5bcae982908)  
 
@@ -33,4 +33,26 @@ If you have already applied the Ring Timers bugfix, you simply need to change th
 	cmpi.b	#80,d0				; Rings will flash during last 80 steps of their life.
 	bhi.w	DisplaySprite			; If the timer is higher than 80, obviously the rings will STAY visible.
 	rts
+```
+
+**BUG ALERT**: This section assumes that you've already applied BOTH of these bugfixes to the Lost Rings. If you haven't yet, then this section is useless. Go do that first, then come back. There is a bug that occurs in vertically wrapping levels (LZ3 and SBZ2) that causes Lost Rings to not flash as intended. This bug is actually the result of the Accidental Ring Loss Deletion bugfix applied to the Lost Rings. Let's fix this bug. Go to **.chkdel** and find this code (again):
+```diff
+.chkdel:
+	subq.b	#1,obDelayAni(a0)	; Subtract 1
+	beq.s	RLoss_Delete		; If 0, delete
+	cmpi.w	#$FF00,(v_limittop2).w	; is vertical wrapping enabled?
+!	beq.s	.chkflash		; if so, branch (Branch ahead to flash effect instead of to DisplaySprite)
+	move.w	(v_limitbtm2).w,d0
+	addi.w	#$E0,d0
+	cmp.w	obY(a0),d0		; has object moved below level boundary?
+	blo.s	RLoss_Delete		; if yes, branch
+
++.chkflash:
+	move.b	obDelayAni(a0),d0	; load timer to d0 (accessing d0 later saves cycles)
+	btst	#0,d0			; Test the first bit of the timer, so rings flash every other frame.
+	beq.w	DisplaySprite		; If the bit is 0, the ring will appear.
+	cmpi.b	#80,d0			; Rings will flash during last 80 steps of their life.
+	bhi.w	DisplaySprite		; If the timer is higher than 80, obviously the rings will STAY visible.
+	rts
+; ===========================================================================
 ```
