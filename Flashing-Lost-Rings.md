@@ -35,7 +35,7 @@ If you have already applied the Ring Timers bugfix, you simply need to change th
 	rts
 ```
 
-**BUG ALERT**: This section assumes that you've already applied BOTH of these bugfixes to the Lost Rings. If you haven't yet, then this section is useless. Go do that first, then come back. There is a bug that occurs in vertically wrapping levels (LZ3 and SBZ2) that causes Lost Rings to not flash as intended. This bug is actually the result of the Accidental Ring Loss Deletion bugfix applied to the Lost Rings. Let's fix this bug. Go to **.chkdel** and find this code (again):
+**BUG ALERT**: This section assumes that you've already applied [BOTH of these bugfixes](https://github.com/RetroKoH/S1Fixed/wiki/Lost-Ring-Bugfixes) to the Lost Rings. If you haven't yet, then this section is useless. Go do that first, then come back. There is a bug that occurs in vertically wrapping levels (LZ3 and SBZ2) that causes Lost Rings to not flash as intended. This bug is actually the result of the Accidental Ring Loss Deletion bugfix applied to the Lost Rings. Let's fix this bug. Go to **.chkdel** and find this code (again):
 ```diff
 .chkdel:
 	subq.b	#1,obDelayAni(a0)	; Subtract 1
@@ -56,3 +56,4 @@ If you have already applied the Ring Timers bugfix, you simply need to change th
 	rts
 ; ===========================================================================
 ```
+All we need to do is change the noted branch to **DisplaySprite** into a short branch to the flash routine, now labeled **.chkflash**. Now we're done!
