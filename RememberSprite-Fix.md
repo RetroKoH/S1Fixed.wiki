@@ -7,7 +7,7 @@ The object manager routine **ObjPosLoad** loads a vertical strip of objects ever
 
 If however, the object RAM is full, the routine attempts to stop searching through the object list, however, it does not do this properly: When running right, it doesn't deset the remember flag and doesn't restore the remember counter; When running left, it doesn't deset the remember flag, full stop. This can lead to objects loading that are set as destroyed, or vise versa.
 
-This issue generally never occurs in the original Sonic the Hedgehog title; Sonic Team were not reckless enough to fill an area in a level with too many objects. So, naturally, you won't see it much.
+This issue generally never occurs in the original Sonic the Hedgehog title; Sonic Team were not reckless enough to fill an area in a level with too many objects. So, naturally, you won't see it much. Everything we need to edit is in _sonic.asm_, so open that file and let's get started.
 
 To fix the issue, go to **loc_DA10** and add these three lines:
 ```diff
