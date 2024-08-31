@@ -33,7 +33,7 @@ There is still one more thing to change: the cycling palette used for the waterf
 That does it for the palette! Now, onto centering the visual elements.
 
 # Title Screen Centering
-Source: [Sonic Retro thread](https://forums.sonicretro.org/index.php?posts/710848/)
+Source: [Sonic Retro thread](https://forums.sonicretro.org/index.php?posts/710848/)  
 There isn't much that needs to be done here. We just need to adjust a few values related to positioning along the X-axis. First, let's shift the objects over. There are two object files we need to edit: __incObj/0E Title Screen Sonic.asm_ and __incObj/0F Press Start and TM.asm_. In both object files, we need to look at where **obX(a0)** is loaded to in each object's **_Main** routine. Change Obj0E's x-position from $F0 to $F8. Then, with Obj0F, there are two lines that affect obX. For the first one, change the x-position from $D0 to $D8. Change the second one from $170 to $178. You'll notice that we are shifting everything 8 pixels to the right.
 
 Finally, we need to shift the massive emblem over by 8 pixels. Open _sonic.asm_ and look for this line under **Tit_LoadText**:
