@@ -33,7 +33,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [Final Zone Boss Hit Count Underflow Fix](https://github.com/RetroKoH/S1Fixed/wiki/Final-Zone-Boss-Hit-Count-Underflow-Fix)
 * [Lost Ring Bugfixes](https://github.com/RetroKoH/S1Fixed/wiki/Lost-Ring-Bugfixes)
 * [RememberSprite Fix](https://github.com/RetroKoH/S1Fixed/wiki/RememberSprite-Fix)
-* Buzz Bomber Missile Positioning
+* [Buzz Bomber Missile Positioning](https://github.com/RetroKoH/S1Fixed/wiki/Buzz-Bomber-Missile-Positioning)
 * Special Stage Jump Physics Fix
 * Proper Push Sensors While Rolling
 * Final Zone Plasma Ball Fixes
