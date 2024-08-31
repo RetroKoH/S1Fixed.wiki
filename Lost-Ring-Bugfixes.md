@@ -6,6 +6,7 @@ Lost Rings are an interesting mechanic. Get hit, and you lose all of your rings 
 # Part 1: Fix Accidental Deletion of Scattered Rings
 Source: [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Fix_Accidental_Deletion_of_Scattered_Rings)  
 Original Commit: [28cd1e2](https://github.com/RetroKoH/S1Fixed/commit/28cd1e2517b2da7934e1c63196a44ae529b14301)  
+
 In the lost rings code, there is a check to see if rings have reached the bottom of the level and if so, to delete themselves. It has this check because when rings reach to the bottom of the level, they delete themselves, so as not to spawn at the top of the level. This is a good thing, as we don't want rings looping, right? But there is an issue with levels that are y-wrapped enabled. In stock Sonic 1, there are two such levels: Labyrinth Zone Act 3, and Scrap Brain Zone Act 2, the former being more prevalent. If you edit these levels or add y-wrapping elsewhere, this bug becomes more prevalent, so let's fix it. Everything we need to do is going to be in __incObj/25 & 37 Rings.asm_, so let's go there and find the label **.chkdel**. It should look something like this:
 ```asm
 	tst.b	(v_ani3_time).w
@@ -35,6 +36,7 @@ Basically, whenever rings fall to the bottom of the level, they delete themselve
 # Part 2: Fix Ring Timers
 Source: [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Fix_Ring_Timers)  
 Original Commit: [aa0974a](https://github.com/RetroKoH/S1Fixed/commit/aa0974af9c612c9780e25e33b6a7b5bcae982908)  
+
 There is another interesting quirk with lost rings. Imagine you are playing, and you accidentally land on spikes. Oops! You lose all of your rings, and they fly everywhere. There is a timer in RAM that is set to $FF, and all of the scattered rings read from this one timer as it counts down each frame. When the timer finally reaches 0, all of the scattered rings delete themselves. This seems fair enough, but imagine you collect some rings, but get hurt again immediately afterward. Some more scattered rings are created. The thing is, these scattered rings set the RAM timer to $FF again, so they can count down, and those rings you lost earlier??? If they haven't been deleted yet, their timer is also reset to $FF, because all lost rings read off of the same one timer!
 
 But wait, it gets better! If you have badniks, or other objects, explode with a ring coming out instead of an animal in your hack, like I do, this will also interrupt with the RAM timer. If you have S3K Shields backported and you lose the lightning shield mid-game, rings that were following you take off, and THEY also disrupt that RAM timer. That's obviously not meant to happen. What we want is for the rings to have individual timers, so that when we lose more rings, the old scattered rings will still have their own timers and delete when they are supposed to. To do this, we are going back into the same file we were in earlier: __incObj/25 & 37 Rings.asm_, and we are going to the **.makerings** label. If we look just past where (a1)'s OSTs are set up (the last one being obActWid), we'll see the first line we need to remove:
