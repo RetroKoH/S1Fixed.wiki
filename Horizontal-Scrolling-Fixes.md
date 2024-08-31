@@ -4,9 +4,9 @@ Commit: [8c15757](https://github.com/RetroKoH/S1Fixed/commit/8c1575753393a40115e
 
 Here's a fix for a bug that you cannot cause very easily in stock Sonic 1, but if one were to code something like a cut-scene involving the screen moving to the right ahead of Sonic, and then letting the screen move back to Sonic, then they would probably see this bug in action.
 
-The "camera mechanic" that has the screen following Sonic ensures that the screen does not move more than $10 (16) pixels in any direction at a time, this is to allow the drawing routine to draw the lines of 16x16 blocks correctly without skipping any lines. This means that if Sonic is away from the screen's "central box" position by less than 16 pixels, then the screen's "central box" will move directly to Sonic, if, however, Sonic is further than that, the screen will move at a maximum of 16 pixels in the direction it is suppose to be moving to. The routine **ScrollVertical** handles this for moving the screen up and down, **ScrollHoriz** on the other hand (or should I say **ScrollHoriz2**) handles this for the screen moving right, but not when moving left.
+The mechanic that has the screen following Sonic ensures that the screen does not move more than $10 (16) pixels in any direction at a time. This is to allow the drawing routine to draw the lines of 16x16 blocks correctly without skipping any lines. This means that if Sonic is away from the screen's "central box" position by less than 16 pixels, then the screen's "central box" will move directly to Sonic, if, however, Sonic is further than that, the screen will move at a maximum of 16 pixels in the direction it is suppose to be moving to. The routine **ScrollVertical** handles this for moving the screen up and down, **ScrollHoriz** on the other hand (or should I say **MoveScreenHoriz**) handles this for the screen moving right, but not when moving left.
 
-Observe the code for right movement:
+Open __inc/DeformLayers.asm_ and observe this code for right movement:
 ```asm
 SH_AheadOfMid:
 	cmpi.w	#16,d0		; is Sonic within 16px of middle area?
@@ -19,8 +19,7 @@ SH_Ahead16:
 	blt.s	SH_SetScreen
 	move.w	(v_limitright2).w,d0
 ```
-The first three lines serve as a restriction of sorts, preventing the screen from moving right by more than 16 pixels.
-
+The first three lines serve as a restriction of sorts, preventing the screen from moving right by more than 16 pixels.  
 Meanwhile, if we look at the code for left movement, no such restriction exists. Let's add that here:
 ```diff
 SH_BehindMid:
