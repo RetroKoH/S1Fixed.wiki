@@ -31,4 +31,43 @@ Basically, whenever rings fall to the bottom of the level, they delete themselve
 
 **NOTE:** There is still an error with rings deleting themselves if they go over the top boundary (specifically, if that boundary is 0000, which it usually is) in non-wrapping levels. I am investigating a fix for this.
 
-# Part 2: Fix Accidental Deletion of Scattered Rings
+# Part 2: Fix Ring Timers
+There is another interesting quirk with lost rings. Imagine you are playing, and you accidentally land on spikes. Oops! You lose all of your rings, and they fly everywhere. There is a timer in RAM that is set to $FF, and all of the scattered rings read from this one timer as it counts down each frame. When the timer finally reaches 0, all of the scattered rings delete themselves. This seems fair enough, but imagine you collect some rings, but get hurt again immediately afterward. Some more scattered rings are created. The thing is, these scattered rings set the RAM timer to $FF again, so they can count down, and those rings you lost earlier??? If they haven't been deleted yet, their timer is also reset to $FF, because all lost rings read off of the same one timer!
+
+But wait, it gets better! If you have badniks, or other objects, explode with a ring coming out instead of an animal in your hack, like I do, this will also interrupt with the RAM timer. If you have S3K Shields backported and you lose the lightning shield mid-game, rings that were following you take off, and THEY also disrupt that RAM timer. That's obviously not meant to happen. What we want is for the rings to have individual timers, so that when we lose more rings, the old scattered rings will still have their own timers and delete when they are supposed to. To do this, we are going back into the same file we were in earlier: __incObj/25 & 37 Rings.asm_, and we are going to the **.makerings** label. If we look just past where (a1)'s OSTs are set up (the last one being obActWid), we'll see the first line we need to remove:
+```diff
+.makerings:
+; ...
+; ...
+	move.b	#$47,obColType(a1)
+	move.b	#8,obActWid(a1)
+-	move.b	#-1,(v_ani3_time).w
+	tst.w	d4
+	bmi.s	.loc_9D62
+	move.w	d4,d0
+```
+This is where the RAM timer is set. Setting the RAM here is a complete waste of time because it's going to be set once for every scattered ring that's being spawned. Example, if you lose 10 rings, it writes `#-1` to this RAM 10 times. Why? It only needs to be written once. So delete this line.
+
+Next, go to the **.resetcounter** label. Find this line:
+```asm
+	sfx	sfx_RingLoss	; play ring loss sound
+```
+Just before it, add this:
+```asm
+	moveq	#-1,d0			; Move #-1 to d0
+	move.b	d0,obDelayAni(a0)	; Move d0 to new timer
+	move.b	d0,(v_ani3_time).w	; Move d0 to old timer (for animated purposes)
+```
+This is where we're setting our timer. `obDelayAni(a0)` is our brand new timer. **obDelayAni** is a local variable in the object's OST that exists only within the object, instead of a global variable like **v_ani3_time**. This means each scattered ring will now have its own timer, instead of following a singular global timer. We must still set the old timer though, for animation purposes. Without setting the old timer, the rings won't spin. Anyway, setting the timer here, it will only be written once; saving a bit of time when creating the rings.
+
+So, our new timer has been set to $FF. We still need to make it count down. So, find the .chkdel: label and take a look at the first two lines:
+```asm
+	tst.b	(v_ani3_time).w
+	beq.s	RLoss_Delete
+```
+Since we are no longer using the global timer, replace it with this:
+```asm
+	subq.b	#1,obDelayAni(a0)	; Subtract 1
+	beq.w	DeleteObject		; If 0, delete
+```
+Now, the new individual timers will be subtracted every frame. Once they reach 0, their respective ring will delete itself. This timer cannot be interrupted when you lose more rings, so they will delete themselves when they're supposed to!
