@@ -28,7 +28,6 @@ loc_131FA:
 ; End of function Sonic_RollSpeed
 ```
 
-```
 Change it to this:
 ```asm
 loc_131CC:
