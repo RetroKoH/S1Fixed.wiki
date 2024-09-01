@@ -69,5 +69,39 @@ Obj01_JumpMove:
 That handles that! Air Speed Cap removed.
 
 # Rolling Speed Cap
-_(Original guide by RetroKoH; Based on a bugfix by Devon)_  
-I'll be back with this one later.
+_(Original guide by RetroKoH)_  
+Devon recently gave us a bugfix that gave us a [consistent rolling speed cap](https://github.com/RetroKoH/S1Fixed/wiki/Rolling-Speed-Cap-Fix). Yes, that's right! There is a third speed cap! I've since added a toggle to S1Fixed that allows us to disable this speed cap as well. To do this, apply the rolling cap fix, then remove the highlighted lines:
+```diff
+loc_131CC:
+	move.b	obAngle(a0),d0
+	jsr	(CalcSine).w
+	move.w  obInertia(a0),d2
+	muls.w  d2,d0
+	asr.l   #8,d0
+-	cmpi.w  #$1000,d0
+-	ble.s   .checkNegY
+-	move.w  #$1000,d0
+
+-.checkNegY:
+-	cmpi.w  #-$1000,d0
+-	bge.s   .setVelocityY
+-	move.w  #-$1000,d0
+
+.setVelocityY:
+	move.w  d0,obVelY(a0)		
+	muls.w  d2,d1
+	asr.l   #8,d1
+-	cmpi.w  #$1000,d1
+-	ble.s   .checkNegX
+-	move.w  #$1000,d1
+
+-.checkNegX:
+-	cmpi.w  #-$1000,d1
+-	bge.s   .setVelocityX
+-	move.w  #-$1000,d1
+
+.setVelocityX:
+	move.w  d1,obVelX(a0)
+	bra.w	loc_1300C
+; End of function Sonic_RollSpeed
+```
