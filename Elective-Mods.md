@@ -26,7 +26,7 @@ This page will contain a list of guides for you to apply any of the various elec
 * Uncompressed Chunks and Blocks in ROM
 * Fade-In SEGA Screen
 * Alternative Fade Effects
-* Original Roll Jump
+* [Original Roll Jump](https://github.com/RetroKoH/S1Fixed/wiki/Original-Roll-Jump)
 * Speed Caps
 * Spike Bug
 * Rebound Mod
