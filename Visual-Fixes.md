@@ -6,7 +6,7 @@ A minor pixel edit was applied to the "THE HEDGEHOG" on Title Screen to fix the 
 
 # GHZ Background Correction
 _(Credit: Mercury)_  
-Commit: [b743f52](https://github.com/RetroKoH/S1Fixed/commit/b743f520832447bdebe1e86fcac18cceb2d92471)
+Commit: [b743f52](https://github.com/RetroKoH/S1Fixed/commit/b743f520832447bdebe1e86fcac18cceb2d92471)  
 One of the chunks in the GHZ mountain background has been altered slightly. In the original, it looked like there was a hole in the biggest peaks. It might have been intended to look like waterfalls in the mountains, but instead it looked sloppy. Now it looks like pure rock.
 
 # SBZ1 Background Correction
