@@ -2,10 +2,11 @@ S1Fixed includes a myriad of fixes to the existing art in Sonic 1. Many of which
 
 # Title Screen Fixes
 _(Credit: Mercury, RetroKoH)_  
-A minor pixel edit was applied to the "THE HEDGEHOG" on Title Screen to fix the inconsistent E's. These tiles are found in _artnem\Title Screen Foreground.bin_. Also, the title screen itself was centered, which I cover mlre in-depth in a separate guide.
+A minor pixel edit was applied to the "THE HEDGEHOG" on Title Screen to fix the inconsistent E's. These tiles are found in _artnem\Title Screen Foreground.bin_. Also, the title screen itself was centered, which I cover more in-depth in a separate guide.
 
 # GHZ Background Correction
 _(Credit: Mercury)_  
+Commit: [b743f52](https://github.com/RetroKoH/S1Fixed/commit/b743f520832447bdebe1e86fcac18cceb2d92471)
 One of the chunks in the GHZ mountain background has been altered slightly. In the original, it looked like there was a hole in the biggest peaks. It might have been intended to look like waterfalls in the mountains, but instead it looked sloppy. Now it looks like pure rock.
 
 # SBZ1 Background Correction
@@ -14,11 +15,12 @@ This fix applies to the Sonic 1: Two-Eight base disassembly that this project wa
 
 # Special Stage Palette Fixes
 _(Credit: Mercury)_  
+Commit: [c9d5110](https://github.com/RetroKoH/S1Fixed/commit/c9d5110fe5834dcf00ce35bdb4a75baf569b9616)  
 The base special stage palette has been fixed so that the clouds wouldn't flicker when it first fades in, plus the fading palette has been altered to not have ugly clashing purples.
 
 # Re-Aligned Ducking Frame
 _(Credit: RetroKoH)_  
-In the original, Sonic's ducking frame is misaligned slightly. This is noticeabel if you look at the pixels at the back of his feet. I simply shifted the sprite mappings a few pixels to the right.
+In the original, Sonic's ducking frame is misaligned slightly. This is noticeable if you look at the pixels at the back of his feet. I simply shifted the sprite mappings a few pixels to the right.
 
 # Smoother Animations
 _(Credit: RetroKoH)_  
@@ -26,6 +28,7 @@ This one isn't a "fix", per se, but I will mention it here. Sonic's Looking Up, 
 
 # Sonic's Missing Shoe Stripe
 _(Credit: Mercury)_  
+Commit: [e3a1fc0](https://github.com/RetroKoH/S1Fixed/commit/e3a1fc09b0f6401586c1b2b9febd6315c0b8e730)  
 In a few of Sonic's sprites in Sonic 1, his shoe is completely red, without the white stripe. This was fixed by just importing the equivalent tiles from Sonic's art in Sonic 2.
 
 The sprites in which the stripe is missing are these: Springing (from hitting a spring), Floating (in the water tunnels in LZ).
@@ -44,4 +47,5 @@ This fixes a few specific frames in Eggman's mappings so that his moustache isn'
 
 # Continue Sonic Art Fix
 _(Credit: Mercury)_  
+Commit: [5fad0fd](https://github.com/RetroKoH/S1Fixed/commit/5fad0fd66aa86f46928c68fe77fdd17153180a58)  
 A few seemingly incorrect pixels in Sonic's Continue screen sprite were fixed.
