@@ -23,7 +23,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [Screen Scroll While Rolling Fix](https://github.com/RetroKoH/S1Fixed/wiki/Screen-Scroll-While-Rolling-Fix)
 * NE Corner Reloading Glitch Fix
 * [Ducking Size Fix](https://github.com/RetroKoH/S1Fixed/wiki/Ducking-Size-Fix)
-* Proper Solids Detection While Ducking
+* [Proper Invisible Solids Detection While Ducking](https://github.com/RetroKoH/S1Fixed/wiki/Proper-Invisible-Solids-Detection-While-Ducking)
 * [Hidden Points Bugfix](https://github.com/RetroKoH/S1Fixed/wiki/Hidden-Points-Bugfix)
 * Remove Speed Shoes at Signpost Fix
 * [Game/Time Over Fixes](https://github.com/RetroKoH/S1Fixed/wiki/Game-Over-Fixes)
