@@ -28,7 +28,7 @@ This page will contain a list of guides for you to apply any of the various elec
 * Alternative Fade Effects
 * [Original Roll Jump](https://github.com/RetroKoH/S1Fixed/wiki/Original-Roll-Jump)
 * Speed Caps
-* Spike Bug
+* [Spike Bug](https://github.com/RetroKoH/S1Fixed/wiki/Spike-Bug)
 * Rebound Mod
 * [GHZ Background Palette Options](https://github.com/RetroKoH/S1Fixed/wiki/GHZ-Background-Palette-Options)
 * End-of-Level BGM Fade Out
