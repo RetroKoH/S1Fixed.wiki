@@ -11,7 +11,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * Rolling Turn Around Fix
 * Rolling Speed Cap Fix
 * Rolling Jump Landing Fix
-* Look Shift Fix
+* [Look Shift Fix](https://github.com/RetroKoH/S1Fixed/wiki/Look-Shift-Fix)
 * Properly Angled Running Animations
 * Shield/Invincibility Position Fixes
 * [Clear Control Lock While Jumping](https://github.com/RetroKoH/S1Fixed/wiki/Clear-Control-Lock-While-Jumping)
