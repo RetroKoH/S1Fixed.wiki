@@ -4,7 +4,7 @@ Commits: [68f00fc](https://github.com/RetroKoH/S1Fixed/commit/68f00fc0f43059f380
 So, upon first glance, the title screen doesn't seem like there's anything wrong with it, right? Look a bit closer though. There are a few key aspects that we can fix. I don't really qualify these as bugfixes (with one exception), but they are worth fixing regardless. Let's break them down:
 * **PRESS START BUTTON** - Can you see what's wrong with it? Trick question... you can't, because it's not there. This is purely due to a RAM clearing bug, one that's already been addressed [here](https://github.com/RetroKoH/S1Fixed/wiki/RAM-Clearing-Fixes#press-start-button).
 * **Title Screen Palette** - You might notice that despite sharing the same exact art, the Green Hill Zone we see on the title screen is different from the Green Hill Zone we see in-game, specifically the background color used for the water, and the cycling colors of the waterfalls.
-* **Hedgehog E Fix** - One of the 'E's is drawn inconsistently compared to the others. An edit to _artnem/Title Screen Foreground.nem_ is needed. This will be covered in Visual Fixes.
+* **Hedgehog E Fix** - One of the 'E's is drawn inconsistently compared to the others. An edit to _artnem/Title Screen Foreground.nem_ is needed. This is noted under [Visual Fixes](https://github.com/RetroKoH/S1Fixed/wiki/Visual-Fixes).
 * **Title Screen Centering** - If you look closely, everything is slightly off-centered, 8 pixels to the left. Not a big deal, but we can fix this.  
 
 # Title Screen Palette
