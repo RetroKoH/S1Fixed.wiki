@@ -27,7 +27,7 @@ This page will contain a list of guides for you to apply any of the various elec
 * Fade-In SEGA Screen
 * Alternative Fade Effects
 * [Original Roll Jump](https://github.com/RetroKoH/S1Fixed/wiki/Original-Roll-Jump)
-* Speed Caps
+* [Speed Caps](https://github.com/RetroKoH/S1Fixed/wiki/Speed-Caps)
 * [Spike Bug](https://github.com/RetroKoH/S1Fixed/wiki/Spike-Bug)
 * Rebound Mod
 * [GHZ Background Palette Options](https://github.com/RetroKoH/S1Fixed/wiki/GHZ-Background-Palette-Options)
