@@ -3,7 +3,7 @@ S1Fixed includes a myriad of fixes to the existing art in Sonic 1. Many of which
 # Title Screen Fixes
 _(Credit: Mercury, RetroKoH)_  
 Commits: [68f00fc](https://github.com/RetroKoH/S1Fixed/commit/68f00fc0f43059f38043623e12cabcd4540f68f0)  
-A minor pixel edit was applied to the "THE HEDGEHOG" on Title Screen to fix the inconsistent E's. These tiles are found in _artnem\Title Screen Foreground.bin_. Also, the title screen itself was centered, which I cover more in-depth in a separate guide.
+A minor pixel edit was applied to the "THE HEDGEHOG" on Title Screen to fix the inconsistent E's. These tiles are found in _artnem\Title Screen Foreground.bin_. Also, the title screen itself was centered, which I cover more in-depth in [this guide](https://github.com/RetroKoH/S1Fixed/wiki/Title-Screen-Adjustments).
 
 # GHZ Background Correction
 _(Credit: Mercury)_  
