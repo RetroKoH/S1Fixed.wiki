@@ -10,7 +10,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [Sonic S-Tunnel Flicker Fix](https://github.com/RetroKoH/S1Fixed/wiki/Sonic-S‐Tunnel-Flicker-Fix)
 * Rolling Turn Around Fix
 * Rolling Speed Cap Fix
-* Rolling Jump Landing Fix
+* [Rolling Jump Landing Fix](https://github.com/RetroKoH/S1Fixed/wiki/Rolling-Jump-Landing-Fix)
 * [Look Shift Fix](https://github.com/RetroKoH/S1Fixed/wiki/Look-Shift-Fix)
 * Properly Angled Running Animations
 * Shield/Invincibility Position Fixes
