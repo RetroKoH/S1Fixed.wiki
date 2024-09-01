@@ -41,7 +41,7 @@ All we need to do is remove the `/2`. This particular edit fixes the PRESS START
 
 # S1 Object Manager Bug
 This particular fix doesn't make use of the the clearRAM macro, unlike the others. Also, this fix applies to the Objects Manager of the original Sonic 1. If you updated the Objects Manager to Sonic 2 or Sonic 3K, this probably won't apply.
-```asm
+```diff
 OPL_Main:
 	addq.b	#2,(v_opl_routine).w
 	move.w	(v_zone).w,d0
