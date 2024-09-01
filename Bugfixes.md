@@ -35,7 +35,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [RememberSprite Fix](https://github.com/RetroKoH/S1Fixed/wiki/RememberSprite-Fix)
 * [Buzz Bomber Missile Positioning](https://github.com/RetroKoH/S1Fixed/wiki/Buzz-Bomber-Missile-Positioning)
 * Special Stage Jump Physics Fix
-* Proper Push Sensors While Rolling
+* [Proper Push Sensors While Rolling](https://github.com/RetroKoH/S1Fixed/wiki/Proper-Push-Sensors-While-Rolling)
 * Final Zone Plasma Ball Fixes
 * SBZ Trapdoor Display Glitch
 * GHZ Vertical Scrolling Fix
