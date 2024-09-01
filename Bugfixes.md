@@ -37,7 +37,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * Special Stage Jump Physics Fix
 * [Proper Push Sensors While Rolling](https://github.com/RetroKoH/S1Fixed/wiki/Proper-Push-Sensors-While-Rolling)
 * [Final Zone Plasma Ball Fixes](https://github.com/RetroKoH/S1Fixed/wiki/FZ-Plasma-Ball-Fixes)
-* SBZ Trapdoor Display Glitch
+* [SBZ Trapdoor Display Glitch](https://github.com/RetroKoH/S1Fixed/wiki/SBZ-Trapdoor-Display-Glitch)
 * GHZ Vertical Scrolling Fix
 * Sound Driver Fixes
 * [Spike SFX Fix](https://github.com/RetroKoH/S1Fixed/wiki/Spike-SFX-Fix)
