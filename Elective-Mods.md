@@ -30,9 +30,9 @@ This page will contain a list of guides for you to apply any of the various elec
 * Speed Caps
 * Spike Bug
 * Rebound Mod
-* GHZ Background Palette Options
+* [GHZ Background Palette Options](https://github.com/RetroKoH/S1Fixed/wiki/GHZ-Background-Palette-Options)
 * End-of-Level BGM Fade Out
-* Warm Palettes
+* Prototype Sonic Palette
 * Objects Not Freezing Upon Death
 * Faster/Instant Score Tally
 * CD Camera Panning
