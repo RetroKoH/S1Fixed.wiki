@@ -34,7 +34,7 @@ This page will contain a list of guides for you to apply any of the various elec
 * End-of-Level BGM Fade Out
 * Prototype Sonic Palette
 * Objects Not Freezing Upon Death
-* Faster/Instant Score Tally
+* [Faster/Instant Score Tally](https://github.com/RetroKoH/S1Fixed/wiki/Faster-Instant Score Tally)
 * CD Camera Panning
 * CD Balancing Sprites
 * S3K Afterimage Effect
