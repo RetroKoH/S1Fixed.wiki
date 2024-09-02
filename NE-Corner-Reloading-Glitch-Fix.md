@@ -18,7 +18,7 @@ loc_6938:
 	bsr.w	DrawBlocks_TB
 ```
 
-Next, go to **locj_6D56** and change the following lines:
+Next, go to **locj_6D56** and change the following lines (This section of code is in Revision 01):
 ```diff
 locj_6D56:
 	bclr	#3,(a2)
