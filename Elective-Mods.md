@@ -22,19 +22,24 @@ This page will contain a list of guides for you to apply any of the various elec
 * [Leading Zeroes HUD](https://github.com/RetroKoH/S1Fixed/wiki/Leading-Zeroes-HUD)
 * [Blinking HUD](https://github.com/RetroKoH/S1Fixed/wiki/Blinking-HUD)
 
-# Misc
-* Uncompressed Chunks and Blocks in ROM
-* Fade-In SEGA Screen
-* Alternative Fade Effects
+# Gameplay Tweaks
 * [Original Roll Jump](https://github.com/RetroKoH/S1Fixed/wiki/Original-Roll-Jump)
 * [Speed Caps](https://github.com/RetroKoH/S1Fixed/wiki/Speed-Caps)
 * [Spike Bug](https://github.com/RetroKoH/S1Fixed/wiki/Spike-Bug)
 * [Rebound Mod](https://github.com/RetroKoH/S1Fixed/wiki/Rebound-Mod)
+* [Faster/Instant Score Tally](https://github.com/RetroKoH/S1Fixed/wiki/Faster-Instant-Score-Tally)
+
+# Prototype Elements
+* Prototype Sonic Palette
+* Beta Level Order
+
+# Misc
+* Uncompressed Chunks and Blocks in ROM
+* Fade-In SEGA Screen
+* Alternative Fade Effects
 * [GHZ Background Palette Options](https://github.com/RetroKoH/S1Fixed/wiki/GHZ-Background-Palette-Options)
 * End-of-Level BGM Fade Out
-* Prototype Sonic Palette
 * Objects Not Freezing Upon Death
-* [Faster/Instant Score Tally](https://github.com/RetroKoH/S1Fixed/wiki/Faster-Instant-Score-Tally)
 * CD Camera Panning
 * CD Balancing Sprites
 * S3K Afterimage Effect
