@@ -38,7 +38,7 @@ This page will contain a list of guides for you to apply any of the various elec
 * Fade-In SEGA Screen
 * Alternative Fade Effects
 * [GHZ Background Palette Options](https://github.com/RetroKoH/S1Fixed/wiki/GHZ-Background-Palette-Options)
-* End-of-Level BGM Fade Out
+* [End-of-Level BGM Fade Out](https://github.com/RetroKoH/S1Fixed/wiki/End-of-Level-BGM-Fade-Out)
 * [Objects Not Freezing Upon Death](https://github.com/RetroKoH/S1Fixed/wiki/Objects-Not-Freezing-Upon-Death)
 * CD Camera Panning
 * CD Balancing Sprites
