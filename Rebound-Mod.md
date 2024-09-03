@@ -48,4 +48,6 @@ Next, go to the label **React_Enemy**. Scroll down a bit to find **.lessthan16**
 	rts
 ```
 
-Note that the marked lines are only to be added if you are adding double jump abilities. These marked lines are important because without them, you can roll onto an enemy or monitor, then initiate a double jump ability. If you actually want that (greater ease of use w/ Drop Dash, perhaps?), don't add those lines.
+Note that the orange marked lines are only to be added if you are adding double jump abilities. These marked lines are important because without them, you can roll onto an enemy or monitor, then initiate a double jump ability. I set the double jump flag to 3 because of how I set up double jumps, namely the Drop Dash. You can use whatever value suits, but it really shouldn't matter.
+
+But... if you actually want that behavior (greater ease of use w/ Drop Dash, perhaps?), don't add those lines.
