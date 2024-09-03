@@ -36,7 +36,7 @@ This page will contain a list of guides for you to apply any of the various elec
 # Misc
 * Uncompressed Chunks and Blocks in ROM
 * Fade-In SEGA Screen
-* Alternative Fade Effects
+* [Alternative Fade Effects](https://github.com/RetroKoH/S1Fixed/wiki/Alternative-Fade-Effects)
 * [GHZ Background Palette Options](https://github.com/RetroKoH/S1Fixed/wiki/GHZ-Background-Palette-Options)
 * [End-of-Level BGM Fade Out](https://github.com/RetroKoH/S1Fixed/wiki/End-of-Level-BGM-Fade-Out)
 * [Objects Not Freezing Upon Death](https://github.com/RetroKoH/S1Fixed/wiki/Objects-Not-Freezing-Upon-Death)
