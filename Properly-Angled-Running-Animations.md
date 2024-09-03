@@ -31,7 +31,7 @@ Open __incObj/Sonic Animate.asm_ and scroll down to **.walkrunroll**. We are goi
 +		beq.s	.ble
 +		subq.b	#1,d0
 
-.ble:
++.ble:
 		move.b	obStatus(a0),d2
 		andi.b	#1,d2				; is Sonic mirrored horizontally?
 		bne.s	.flip				; if yes, branch
