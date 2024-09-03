@@ -39,7 +39,7 @@ This page will contain a list of guides for you to apply any of the various elec
 * Alternative Fade Effects
 * [GHZ Background Palette Options](https://github.com/RetroKoH/S1Fixed/wiki/GHZ-Background-Palette-Options)
 * End-of-Level BGM Fade Out
-* Objects Not Freezing Upon Death
+* [Objects Not Freezing Upon Death](https://github.com/RetroKoH/S1Fixed/wiki/Objects-Not-Freezing-Upon-Death)
 * CD Camera Panning
 * CD Balancing Sprites
 * S3K Afterimage Effect
