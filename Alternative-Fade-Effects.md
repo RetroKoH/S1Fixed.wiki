@@ -255,7 +255,7 @@ WhiteIn_DecColour:
 ```
 This runs much the same as **FadeIn_AddColour**, only we are incrementing the target color components toward $E as we decrement the active components, which start at $E (because cWhite = $0EEE). Again, no discarded changes, and structured in a way where rearranging parts of the function for different effects is easier. Onto the final part.
 
-# WhiteIn_DecColour
+# WhiteOut_AddColour
 Just like with **FadeOut_DecColour**, there isn't too much that's changing here. Here is the implementation as seen in S1Fixed:
 ```asm
 WhiteOut_AddColour:
