@@ -181,10 +181,9 @@ And here is mine:
 FadeOut_DecColour:
 	tst.w	(a0)		; Does this colour entry need to be faded out?
 	beq.s	.next		; if not, branch and jump to the next palette entry
-	move.b	1(a0),d2	; d2 = GR byte
 
 .dered:
-	move.b	d2,d1		; d1 = GR byte
+	move.b	1(a0),d1	; d1 = GR byte
 	andi.b	#$E,d1		; d1 = current red
 	beq.s	.degreen	; if red is already faded out, check green
 	subq.b	#2,1(a0)	; decrease red value
@@ -193,7 +192,7 @@ FadeOut_DecColour:
 ; ===========================================================================
 
 .degreen:
-	move.b	d2,d1		; d1 = GR byte
+	move.b	1(a0),d1	; d1 = GR byte
 	andi.b	#$E0,d1		; d1 = current green
 	beq.s	.deblue		; if green is already faded out, that means only blue remains
 	subi.b	#$20,1(a0)	; decrease green value
