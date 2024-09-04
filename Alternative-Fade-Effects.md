@@ -7,9 +7,9 @@ So, there's a backstory for this one. Who remembers Sonic 2: Pink Edition? So, b
 
 If you are working with the original s1disasm, everything we'll be editing is located in _sonic.asm_, and you'll be modifying code at the following labels (We're only modifying what's in parentheses).:
 * [PaletteFadeIn](#fadein_addcolour): **(FadeIn_AddColour)**
-* PaletteFadeOut: **(FadeOut_DecColour)**
-* PaletteWhiteIn: **(WhiteIn_DecColour)**
-* PaletteWhiteOut: **(WhiteOut_AddColour)**
+* [PaletteFadeOut](#fadeout_deccolour): **(FadeOut_DecColour)**
+* [PaletteWhiteIn](#whitein_deccolour): **(WhiteIn_DecColour)**
+* [PaletteWhiteOut](#whiteout_addcolour): **(WhiteOut_AddColour)**
 
 So when we are finished, we will have 6 functional fade modes, and we'll add a 7th one for good measure, courtesy of myself and MarkeyJester.
 
