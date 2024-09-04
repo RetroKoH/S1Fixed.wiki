@@ -14,7 +14,7 @@ If you are working with the original s1disasm, everything we'll be editing is lo
 So when we are finished, we will have 6 functional fade modes, and we'll add a 7th one for good measure, courtesy of myself and MarkeyJester.
 
 # Mode sequences
-First, here are the fading sequences for each mode:
+First, here are the fading sequences for each mode (You can alternate the order of colors for slightly different effects):
 ```
 00 Blue
 
@@ -23,12 +23,12 @@ Fade Out to Black:	Red Dec > Green Dec > Blue Dec
 Fade In from White:	Blue Dec > Green Dec > Red Dec
 Fade Out to White:	Red Add > Green Add > Blue Add
 
-01 Green (Consider Swapping Blue and Red order)
+01 Green
 
-Fade In from Black:	Green Add > Blue Add > Red Add
-Fade Out to Black:	Red Dec > Blue Dec > Green Dec
-Fade In from White:	Green Dec > Blue Dec > Red Dec
-Fade Out to White:	Red Add > Blue Add > Green Add
+Fade In from Black:	Green Add > Red Add > Blue Add
+Fade Out to Black:	Blue Dec > Red Dec > Green Dec
+Fade In from White:	Green Dec > Red Dec > Blue Dec
+Fade Out to White:	Blue Add > Red Add > Green Add
 
 02 Red
 
@@ -58,3 +58,4 @@ Fade Out to Black:	Blue Dec > Green/Red Dec
 Fade In from White:	Green/Red Dec > Blue Dec
 Fade Out to White:	Blue Add > Green/Red Add
 ```
+One thing you'll notice is that the in/out white fades display complementary colors for each mode. Feel free to mix and match them around to make things even more consistent, if you feel like it (FUTURE ME: Please make a note of which ones to match together for proper effect.)
