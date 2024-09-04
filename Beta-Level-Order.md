@@ -1,5 +1,5 @@
 _(Original guides by RetroKoH)_  
-Source: See Commit
+Source: See Commit  
 Commit: [c38f62d](https://github.com/RetroKoH/S1Fixed/commit/c38f62dbee225eb06e05e3b804a29b0fddf2fc30)  
 This mod can be toggled in S1Fixed by setting **BetaLevelOrder** to 0 or 1.
 
@@ -50,4 +50,59 @@ LevelOrder:
 		zonewarning LevelOrder,8
 ```
 
-# Change Level Select Order
+# Change Level Select Order and Text
+That makes our game follow the new (old) progression, but now we need to change the Level Select. This is actually very easy, as modern Sonic 1 disassemblies already have this as an option, listed under `if Revision=0`.
+
+Look for the labels **LevSel_Ptrs** and **LevelMenuText**, and use the data listed under `if Revision=0`. The Menu Text is just a binary blob (unless you followed the ASCII guide) but you'll simply want to use the one that doesn't have (JP) in the filename. The pointers should look like this:
+```asm
+LevSel_Ptrs:
+		dc.b id_GHZ, 0
+		dc.b id_GHZ, 1
+		dc.b id_GHZ, 2
+		dc.b id_LZ, 0
+		dc.b id_LZ, 1
+		dc.b id_LZ, 2
+		dc.b id_MZ, 0
+		dc.b id_MZ, 1
+		dc.b id_MZ, 2
+		dc.b id_SLZ, 0
+		dc.b id_SLZ, 1
+		dc.b id_SLZ, 2
+		dc.b id_SYZ, 0
+		dc.b id_SYZ, 1
+		dc.b id_SYZ, 2
+		dc.b id_SBZ, 0
+		dc.b id_SBZ, 1
+		dc.b id_LZ, 3
+		dc.b id_SBZ, 2
+		dc.b id_SS, 0		; Special Stage
+		dc.w $8000			; Sound Test
+		even
+```
+If you DID follow the ASCII guide (which you should), this is what your level select text should look like:
+```asm
+LevelMenuText:
+		dc.b    "GREEN HILL ZONE  STAGE 1"
+		dc.b    "                 STAGE 2"
+		dc.b    "                 STAGE 3"
+		dc.b    "LABYRINTH ZONE   STAGE 1"
+		dc.b    "                 STAGE 2"
+		dc.b    "                 STAGE 3"
+		dc.b    "MARBLE ZONE      STAGE 1"
+		dc.b    "                 STAGE 2"
+		dc.b    "                 STAGE 3"
+		dc.b    "STAR LIGHT ZONE  STAGE 1"
+		dc.b    "                 STAGE 2"
+		dc.b    "                 STAGE 3"
+		dc.b    "SPRING YARD ZONE STAGE 1"
+		dc.b    "                 STAGE 2"
+		dc.b    "                 STAGE 3"
+		dc.b    "SCRAP BRAIN ZONE STAGE 1"
+		dc.b    "                 STAGE 2"
+		dc.b    "                 STAGE 3"
+		dc.b    "FINAL ZONE              "
+		dc.b    "SPECIAL STAGE           "
+		dc.b    "SOUND SELECT            "
+		even
+```
+And there we go. We have the beta level order reimplemented!
