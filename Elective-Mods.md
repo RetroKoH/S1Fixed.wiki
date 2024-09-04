@@ -31,7 +31,7 @@ This page will contain a list of guides for you to apply any of the various elec
 
 # Prototype Elements
 * Prototype Sonic Palette
-* Beta Level Order
+* [Beta Level Order](https://github.com/RetroKoH/S1Fixed/wiki/Beta-Level-Order)
 
 # Misc
 * Uncompressed Chunks and Blocks in ROM
