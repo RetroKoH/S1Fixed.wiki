@@ -6,7 +6,7 @@ This mod can be toggled in S1Fixed by setting **PaletteFadeSetting** to any valu
 So, there's a backstory for this one. Who remembers Sonic 2: Pink Edition? So, back in 2013, I made a modified version of the trademark colored fade that faded with a pink tint instead of blue. While working on S1Fixed, I tried recreating this, only to realize that I could make it far easier to use and edit. Given the nature of this project, that's exactly what I'm doing now. Also, I never made any tweaks to the Special Stage fades. That's been done here too! So here we are!
 
 If you are working with the original s1disasm, everything we'll be editing is located in _sonic.asm_, and you'll be modifying code at the following labels (We're only modifying what's in parentheses).:
-* PaletteFadeIn: **(FadeIn_AddColour)**
+* [PaletteFadeIn](#fadein_addcolour): **(FadeIn_AddColour)**
 * PaletteFadeOut: **(FadeOut_DecColour)**
 * PaletteWhiteIn: **(WhiteIn_DecColour)**
 * PaletteWhiteOut: **(WhiteOut_AddColour)**
