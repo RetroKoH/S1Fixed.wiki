@@ -1,6 +1,7 @@
 _(Based on a Sonic 2 guide by Esrael Neto)_  
 _(Adapted to Sonic 1 by RetroKoH)_  
 Source: [Sonic Retro thread](https://forums.sonicretro.org/index.php?posts/693841/)  
+Flamewing alt fix [here](https://forums.sonicretro.org/index.php?posts/694322/)  
 Commit: In progress
 
 This fix is based on a bug I pointed out in Sonic 2 many years ago, that can frequently occur when you die against the Chemical Plant Zone boss. If you or die by falling into the pit below the platform, and are under the solid floor, the character will hit the floor and just drop, instead of the proper behavior. This effect can occur in any place with solidity directly above Sonic, and it can even happen in Sonic 1! It's quite rare to see it in Sonic 1, due to the layouts being as they are, but if you are editing layouts, it is possible to encounter this bug.
