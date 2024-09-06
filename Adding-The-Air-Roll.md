@@ -9,8 +9,8 @@ Whenever Sonic hits a spring, falls from a crumbling ledge, walks off a platform
 This guide is going to allow you to execute this anytime Sonic is in the air and vulnerable. It's also going to include an optional fix to ensure that you can't immediately trigger double jump abilities w/ the Air Roll, though if you are only including the Drop Dash, you might actually prefer being able to transition into that move. Anyways, let's get started.
 
 # Creating the Air Roll subroutine
-Let's first create the actual ability subroutine. Create a new file and place it in the __incObj_ folder. I'm going to stick with standard conventions and call it _Sonic AirRoll.asm_. The code here is going to look like this:
-```asm
+Let's first create the actual ability subroutine. Create a new file and place it in the __incObj_ folder. I'm going to stick with standard conventions and call it _Sonic AirRoll.asm_. The code here is going to look like this (for the orange lines, only include them under noted circumstances):
+```diff
 ; ---------------------------------------------------------------------------
 ; Subroutine allowing Sonic to curl up in the air
 ; ---------------------------------------------------------------------------
@@ -19,8 +19,8 @@ Let's first create the actual ability subroutine. Create a new file and place it
 
 Sonic_ChkAirRoll:
 ; Only include these two lines if you implemented the Spin Dash and/or Peelout
-	tst.b	obSpinDashFlag(a0)	; is Sonic charging his spin dash?
-	bne.w	.end			; if yes, branch
+!	tst.b	obSpinDashFlag(a0)	; is Sonic charging his spin dash?
+!	bne.w	.end			; if yes, branch
 
 	move.b	(v_jpadpress2).w,d0
 	andi.b	#btnABC,d0		; are buttons A, B, or C being pressed?
@@ -29,7 +29,7 @@ Sonic_ChkAirRoll:
 	move.b	#aniID_Roll,obAnim(a0)	; enter rolling animation
 	bset	#staSpin,obStatus(a0)	; set spin status
 
-	move.b	#2,obDoubleJumpFlag(a0)	; disable shield abilities (Only include this if you have S3K Shields enabled)
+!	move.b	#2,obDoubleJumpFlag(a0)	; disable shield abilities (Only include this if you have S3K Shields enabled)
 
 	move.w	#sfx_Roll,d0
 	jsr	(PlaySound_Special).w	; play rolling sound
