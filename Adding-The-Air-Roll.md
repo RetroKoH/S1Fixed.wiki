@@ -3,7 +3,7 @@ Source: See commits; Inspired by [Inferno Gear's SCHG guide](http://info.sonicre
 Original Commit: [356736a](https://github.com/RetroKoH/S1Fixed/commit/356736a4c6f8efd3a6f9d7dd4e999750b5e8ea0c)  
 This mod can be toggled in S1Fixed by setting **AirRollEnabled** to 0 or 1.
 
-Whenever Sonic hits a spring, falls from a crumbling ledge, walks off a platform, etc., he is left in a vulnerable state. This is true in all Sonic games, except for Sonic Triple Trouble. In that game, you could curl up into a ball while in the springing animation to damage enemies. This is most prevalently used to defeat one particular boss:
+Whenever Sonic hits a spring, falls from a crumbling ledge, walks off a platform, etc., he is left in a vulnerable state. This is true in all Sonic games, except for Sonic Triple Trouble. In that game, you could curl up into a ball while in the springing animation to damage enemies. This is most prevalently used to defeat one particular boss:  
 ![Flying_Spin_Attack](https://github.com/user-attachments/assets/3e7baa60-80ba-4ad4-a283-97605d961aad)
 
 This guide is going to allow you to execute this anytime Sonic is in the air and vulnerable. It's also going to include an optional fix to ensure that you can't immediately trigger double jump abilities w/ the Air Roll, though if you are only including the Drop Dash, you might actually prefer being able to transition into that move. Anyways, let's get started.
