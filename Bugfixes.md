@@ -60,6 +60,7 @@ A compilation of fixes pertaining to art, sprite mappings, PLCs, and animation f
 * MZ2 Layout Extension
 * LZ3 Zip Prevention
 * SLZ Solidity Fixes
+* SBZ1 Glitched Monitors
 * Final Zone Death Prevention
 
 More to come!
