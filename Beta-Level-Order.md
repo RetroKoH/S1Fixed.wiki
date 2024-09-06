@@ -1,4 +1,4 @@
-_(Original guides by RetroKoH)_  
+_(Original guide by RetroKoH)_  
 Source: See Commit  
 Commit: [c38f62d](https://github.com/RetroKoH/S1Fixed/commit/c38f62dbee225eb06e05e3b804a29b0fddf2fc30)  
 This mod can be toggled in S1Fixed by setting **BetaLevelOrder** to 0 or 1.
