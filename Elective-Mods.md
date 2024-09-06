@@ -4,7 +4,7 @@ This page will contain a list of guides for you to apply any of the various elec
 * Spin Dash
 * Super Peel Out
 * S3K Shield Abilities
-* [Air Roll](/Air-Roll)
+* [Air Roll](./Air-Roll)
 * Super Sonic (Adds a 7th Emerald)
 
 # Special Stages
