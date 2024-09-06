@@ -1,7 +1,7 @@
 _(Original guide by RetroKoH)_  
 Source: See commits; Inspired by [Inferno Gear's SCHG guide](http://info.sonicretro.org/SCHG_How-to:Add_the_Air_Roll/Flying_Spin_Attack)  
 Original Commit: [356736a](https://github.com/RetroKoH/S1Fixed/commit/356736a4c6f8efd3a6f9d7dd4e999750b5e8ea0c)  
-Additional Commit: [aec7a8a](https://github.com/RetroKoH/S1Fixed/commit/aec7a8a0484b035883454ca9f573ac383527461f)
+Additional Commit: [aec7a8a](https://github.com/RetroKoH/S1Fixed/commit/aec7a8a0484b035883454ca9f573ac383527461f)  
 This mod can be toggled in S1Fixed by setting **AirRollEnabled** to 0 or 1.
 
 Whenever Sonic hits a spring, falls from a crumbling ledge, walks off a platform, etc., he is left in a vulnerable state. This is true in all Sonic games, except for Sonic Triple Trouble. In that game, you could curl up into a ball while in the springing animation to damage enemies. This is most prevalently used to defeat one particular boss:  
