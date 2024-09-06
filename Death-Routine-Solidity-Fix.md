@@ -45,4 +45,4 @@ Player_Not_Death:
 word_1E5D0:
 ```
 
-It should be noted that making this fix in Sonic 2 caused a bug with Silver Sonic falling through the floor. You'll want to pay close attention to ensure that this doesn't happen with any custom objects you insert into the game. To my knowledge, there are none in Sonic 1 that should exhibit such behavior.
+It should be noted that making this fix in Sonic 2 caused a bug with Silver Sonic falling through the floor due to its initial animation sharing the same id as Sonic's dying animation. That's why we perform the ID check you see in the code. You'll want to pay close attention to ensure that this doesn't happen with any custom objects you insert into the game. To my knowledge, there are none in Sonic 1 that should exhibit such behavior.
