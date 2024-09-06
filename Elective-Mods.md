@@ -30,7 +30,7 @@ This page will contain a list of guides for you to apply any of the various elec
 * [Faster/Instant Score Tally](https://github.com/RetroKoH/S1Fixed/wiki/Faster-Instant-Score-Tally)
 
 # Prototype Elements
-* Prototype Sonic Palette
+* [Prototype Sonic Palette](https://github.com/RetroKoH/S1Fixed/wiki/Prototype-Sonic-Palette)
 * [Beta Level Order](https://github.com/RetroKoH/S1Fixed/wiki/Beta-Level-Order)
 
 # Misc
