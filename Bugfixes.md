@@ -51,7 +51,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 A compilation of fixes pertaining to art, sprite mappings, PLCs, and animation files, can be found [on this page](./Visual-Fixes).
 
 # Level Editing Fixes
-* Unnecessary Objects
+* [Removing Misplaced Objects](./Removing-Misplaced-Objects)
 * Low Signpost Fixes
 * Top Boundary Exploit Prevention(!)
 * GHZ2 Spring Fix
