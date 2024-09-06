@@ -1,11 +1,11 @@
 This page contains a list of bugfix guides for you to apply to your disassembly of Sonic 1. These guides only address fixes for bugs contained within the original game, not for bugs that come as a result of mods made for S1Fixed. Such bugs will be addressed within the mod guides themselves.
 
 # Code Corrections
-* [RAM Clearing Fixes](https://github.com/RetroKoH/S1Fixed/wiki/RAM-Clearing-Fixes)
-* [Fix Race Condition w/ PLCs](https://github.com/RetroKoH/S1Fixed/wiki/Fix-Race-Condition-with-PLCs)
-* [PLC Queue Shifting Fix](https://github.com/RetroKoH/S1Fixed/wiki/PLC-Queue-Shifting-Fix)
-* [Prevent DLEs in Special Stage and Title Screens](https://github.com/RetroKoH/S1Fixed/wiki/Prevent-DLEs-in-Special-Stage-and-Title-Screen)
-* Display-and-Delete Bugfix
+* [RAM Clearing Fixes](./RAM-Clearing-Fixes)
+* [Fix Race Condition with PLCs](./Fix-Race-Condition-with-PLCs)
+* [PLC Queue Shifting Fix](./PLC-Queue-Shifting-Fix)
+* [Prevent DLEs in Special Stage and Title Screens](./Prevent-DLEs-in-Special-Stage-and-Title-Screen)
+* [Display-and-Delete Bugfix](./Display-and-Delete-Bugfix)
 * [Sonic Pushing and Walking Animation Fixes](https://github.com/RetroKoH/S1Fixed/wiki/Sonic-Pushing-Walking-Animation-Fixes)
 * [Sonic S-Tunnel Flicker Fix](https://github.com/RetroKoH/S1Fixed/wiki/Sonic-S‐Tunnel-Flicker-Fix)
 * [Rolling Turn Around Fix](https://github.com/RetroKoH/S1Fixed/wiki/Rolling-Turn-Around-Fix)
