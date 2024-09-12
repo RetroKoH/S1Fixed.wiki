@@ -3,7 +3,11 @@ Source: See Commit
 Commit: [c38f62d](https://github.com/RetroKoH/S1Fixed/commit/c38f62dbee225eb06e05e3b804a29b0fddf2fc30)  
 This mod can be toggled in S1Fixed by setting **BetaLevelOrder** to 0 or 1.
 
-Did you know that Sonic 1's level order used to be radically different? I mean, you probably did if you've ever seen the original Level Select order, or the internal order of zones in the game for that matter.
+Here is Sonic 1's Level Order, according to the REV01 Level Select:  
+![STHX_LS_guide_2](https://github.com/user-attachments/assets/515bb241-6b4d-4c72-8d74-37573a2df953)
+
+Did you know that Sonic 1's level order used to be radically different? I mean, you probably did if you've ever seen the original Level Select order, or the internal order of zones in the game for that matter:  
+![Sonic1_level_select](https://github.com/user-attachments/assets/6a5e30d4-bd9f-44e8-9bac-6a06d863c4f2)
 
 It's said that the level order was changed due to the original order being too steep of a difficulty curve for players. Well, what if we wanted to play the game in this way? We can do that, actually!
 
