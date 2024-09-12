@@ -1,5 +1,5 @@
 _(Original guide by RetroKoH)_  
-Source: See commits  
+Source: [Sonic Retro post](https://forums.sonicretro.org/index.php?posts/729566/)  
 Original Commit: [9680c59](https://github.com/RetroKoH/S1Fixed/commit/9680c5965cf9ebdab9bd88ac4ec36962c8bd9baf)  
 Updated Commit: [af48d27](https://github.com/RetroKoH/S1Fixed/commit/af48d27944a8dc7c65af50dbd16f985cb0166071)
 
