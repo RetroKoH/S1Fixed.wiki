@@ -1,7 +1,7 @@
 _(Original guide by Mercury)_  
 Source: ReadySonic  
-Original Commit: [c5fd9a4](https://github.com/RetroKoH/S1Fixed/commit/c5fd9a4a0faa44dc8886d61fb3c0e748ec07a160)  
-Bugfix Commit: [8486d6c](https://github.com/RetroKoH/S1Fixed/commit/8486d6c0f5d803949550dd82d7a63253b6de8fd2)  
+Original Commit: [c5fd9a4](../commit/c5fd9a4a0faa44dc8886d61fb3c0e748ec07a160)  
+Bugfix Commit: [8486d6c](../commit/8486d6c0f5d803949550dd82d7a63253b6de8fd2)  
 This mod can be toggled in S1Fixed by setting **ReboundMod** to 0 or 1.
 
 When Sonic jumps onto an enemy or a monitor, his rebound is dependent upon whether or not the player is holding down a jump button. If a button is held down, Sonic will rebound higher into the air, and if not, then he won't.
