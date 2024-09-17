@@ -69,6 +69,7 @@ loc_167DA:
 	add.l	d0,obX(a1)	; add to x-axis position
 	lsl.l	#8,d2		; multiply by $100
 	add.l	d2,obY(a1)	; add to x-axis position
+	rts
 ```
 
 For all four functions, speed is applied directly to the positioning variable, instead of to an unnecessary data register buffer. We are also consolidating both `move` instructions AND `ext` into one instruction with `movem`, greatly simplifying things.
