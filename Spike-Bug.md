@@ -1,6 +1,6 @@
 _(Original guide by FraGag)_  
 Source: [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Change_Spike_behavior_in_Sonic_1)  
-Commit: [f0961b7](https://github.com/RetroKoH/S1Fixed/commit/f0961b749897d64229fc4d7f66cd11fc146c58c0)  
+Commit: [f0961b7](../commit/f0961b749897d64229fc4d7f66cd11fc146c58c0)  
 This mod can be toggled in S1Fixed by setting **SpikeBugFix** to 0 or 1.
 
 In Sonic 1, spike damage behavior differs from any other Sonic game: when Sonic touches spikes, the game doesn't check if Sonic is invulnerable (he is invulnerable when he flashes). So, if Sonic hits spikes and falls back on spikes again, he dies immediately instead of being temporarily invulnerable.
