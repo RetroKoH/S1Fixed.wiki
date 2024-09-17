@@ -8,13 +8,12 @@ This page will contain a list of guides for you to apply any of the various elec
 * [Super Sonic (Adds a 7th Emerald)](./Adding-Super-Sonic)
 
 # Special Stages
-* Dynamic Special Stage Wall Art
-* Smooth Special Stages
-* Special Stage Index Increases Only If Won
-* Special Stages Still Appear With All Emeralds
-* HUD in Special Stage
-* Countdown Timer in Special Stage
-* Sonic 4-Style Special Stage
+* [Dynamic Special Stage Wall Art](./Dynamic-Special-Stage-Wall-Art)
+* [Smooth Special Stages](./Smooth-Special-Stages)
+* [Special Stage Index Increases Only If Won](./Special-Stage-Advancement-Mod)
+* [Special Stages Still Appear With All Emeralds](./Bonus-Special-Stages)
+* [HUD in Special Stage](./Special-Stage-HUDs)
+* [Sonic 4-Style Special Stage](./S4-Special-Stages)
 
 # HUD
 * [Scrolling HUD](./Scrolling-HUD)
@@ -34,13 +33,14 @@ This page will contain a list of guides for you to apply any of the various elec
 * [Beta Level Order](./Beta-Level-Order)
 
 # Misc
-* Uncompressed Chunks and Blocks in ROM
-* Fade-In SEGA Screen
+* [Uncompressed Chunks and Blocks in ROM](./Load-Chunks-and-Blocks-from-ROM)
+* [Fade-In SEGA Screen](./Fade-In-SEGA-Screen)
 * [Alternative Fade Effects](./Alternative-Fade-Effects)
 * [GHZ Background Palette Options](./GHZ-Background-Palette-Options)
 * [End-of-Level BGM Fade Out](./End-of-Level-BGM-Fade-Out)
 * [Objects Not Freezing Upon Death](./Objects-Not-Freezing-Upon-Death)
-* CD Camera Panning
-* CD Balancing Sprites
-* S3K Afterimage Effect
-* Dust Effects
+* [CD Camera Panning](./CD-Camera-Panning)
+* [CD Balancing Sprites](./CD-Balancing-Sprites)
+* [S3K Afterimage Effect](./S3K-Afterimage-Effect)
+* [Dust Effects](./Dust-Effects)
+* [Floating Signposts](./Floating-Signposts)
