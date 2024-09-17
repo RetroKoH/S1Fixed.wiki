@@ -1,6 +1,9 @@
 _(Original guide by RetroKoH)_  
 Source: See Commit  
-Commit: [e2a33aa](../commit/e2a33aa97989ae6b2fdd924597e701c2a378cd64)  
+Commits: [e2a33aa](../commit/e2a33aa97989ae6b2fdd924597e701c2a378cd64), [f491d20](../commit/f491d20f2cefa78dedef57eb9ab188ac4dc776cb), [cbc5402](../commit/cbc540266339a9a25a534a4d949ab0f4b3f6fea4)  
 This mod can be toggled in S1Fixed by setting **ManiaSignpost** to 0 or 1.
 
-Guide write-up coming soon.
+In Sonic 1 (as well as Sonic CD and Sonic 2), the signpost simply sits in place at the end of most acts, waiting for you to reach it. Once touched, it spins, resting on an image of the character you are playing as. Many of the 8-bit titles have a variation of this very signpost, with the difference being that once touched, it flies into the air as it begins spinning, only to come back down before resting. Sonic Mania brought back this behavior with a few specific end-of-level signposts, and I thought it'd be nice to incorporate that here. Before we start, it's important to note a couple of things:
+1. In Sonic Mania, the height that the signpost can reach is speed-based. So we will want it to NOT go into the air if we are too slow, and we will want it to go higher into the air as we go faster. We should cap a max vertical speed, however. With abilities like the Peelout and the Super form, it's possible to send it extremely high, and we might not want that.
+2. In Sonic Mania, knocking the signpost into the air resulted in a potential minigame reminiscent of Sonic 3 & Knuckles, where you could knock the sign into the air for bonus points. We will NOT be incorporating that here, as there are already bonus points via the flags, and the Giant Ring could prevent us from being able to continue with this interaction.
+3. In theory (and in my initial attempt), the signpost would detect the floor before resting. This is unnecessary though, as it should always stop at the same position that it started at anyway (assuming that we aligned them with the ground) due to it only going up and down (see item #2). So floor collision is not necessary for what we are doing here.
