@@ -1,7 +1,7 @@
 _(Original guide by RetroKoH and Ikey Ilex)_  
 Source: See Commit  
-Original Commit: [c38f62d](https://github.com/RetroKoH/S1Fixed/commit/c38f62dbee225eb06e05e3b804a29b0fddf2fc30) (Incorrect Colors)  
-Updated Commit: [af5be97](https://github.com/RetroKoH/S1Fixed/commit/af5be978a66749a8fdb129cdcbfe3252d1591328) (Corrected Colors)  
+Original Commit: [c38f62d](../commit/c38f62dbee225eb06e05e3b804a29b0fddf2fc30) (Incorrect Colors)  
+Updated Commit: [af5be97](../commit/af5be978a66749a8fdb129cdcbfe3252d1591328) (Corrected Colors)  
 This mod can be toggled in S1Fixed by setting **ProtoSonicPalette** to 0 or 1.
 
 In Sonic 1, Sonic's standard palette looks like this:
