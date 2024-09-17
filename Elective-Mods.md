@@ -28,6 +28,7 @@ This page will contain a list of guides for you to apply any of the various elec
 * [Spike Bug](./Spike-Bug)
 * [Rebound Mod](./Rebound-Mod)
 * [Faster/Instant Score Tally](./Faster-Instant-Score-Tally)
+* [Random Monitors](./Random-Monitors)
 
 # Prototype Elements
 * [Prototype Sonic Palette](./Prototype-Sonic-Palette)
