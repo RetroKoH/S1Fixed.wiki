@@ -1,6 +1,6 @@
 _(Original guide by Mercury)_  
 Source: ReadySonic  
-Original Commit: [c1ac73b](https://github.com/RetroKoH/S1Fixed/commit/c1ac73bc66eb24f69777c434208570b4f1d7381c)  
+Original Commit: [c1ac73b](../commit/c1ac73bc66eb24f69777c434208570b4f1d7381c)  
 This mod can be toggled in S1Fixed by setting **HUDBlinking** to 0 or 1.
 
 In Sonic 1 and Sonic 2, whenever you have zero rings, the word "RINGS" will flash red. The same thing will happen to the word "TIME" if you are within 1 minute of attaining a TIME OVER. In Sonic 3K, the HUD does the same thing, but there is one small difference. Instead of flashing red, the HUD elements will blink on and off, appearing and disappearing to provide a similar effect.
