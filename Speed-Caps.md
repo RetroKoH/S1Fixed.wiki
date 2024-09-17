@@ -1,7 +1,7 @@
 _(Original Guides by Tweaker, Puto, and RetroKoH)_  
 Source: [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Remove_the_Speed_Cap)  
-Original Commit: [7d4da8d](https://github.com/RetroKoH/S1Fixed/commit/7d4da8dd3b0cf1e110e339c1bd321dc5c291ca85)  
-Updated Commit: [561325a](https://github.com/RetroKoH/S1Fixed/commit/561325a2bc7f83f86fd2309afc8f86dd532058fd)  
+Original Commit: [7d4da8d](../commit/7d4da8dd3b0cf1e110e339c1bd321dc5c291ca85)  
+Updated Commit: [561325a](../commit/561325a2bc7f83f86fd2309afc8f86dd532058fd)  
 Ground Speed Cap can be toggled in S1Fixed by setting **GroundSpeedCapEnabled** to 0 or 1.  
 Air Speed Cap can be toggled in S1Fixed by setting **AirSpeedCapEnabled** to 0 or 1.  
 Rolling Speed Cap can be toggled in S1Fixed by setting **RollSpeedCapEnabled** to 0 or 1.  
