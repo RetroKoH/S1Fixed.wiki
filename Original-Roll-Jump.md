@@ -1,6 +1,6 @@
 _(Original guide by Mercury; Additional content by RetroKoH)_  
 Source: ReadySonic  
-Commit: [64e2316](https://github.com/RetroKoH/S1Fixed/commit/64e2316ad486673b20bba8619df40f1566a18868)  
+Commit: [64e2316](../commit/64e2316ad486673b20bba8619df40f1566a18868)  
 This mod can be toggled in S1Fixed by setting **RollJumpLockActive** to 0 or 1.
 
 Every time Sonic jumps, he's spinning. For some reason, though, if Sonic is spinning before he jumps (for instance, if you jump off of a slope while rolling down it), Sonic won't be able to control his trajectory through the air as he usually is. The Left and Right buttons will do nothing - he's in the hands of fate. It's possible they originally implemented this feature as some sort of balancing? Who knows...
