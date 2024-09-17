@@ -1,6 +1,6 @@
 _(Original guide by Mercury; Additional content by RetroKoH)_  
 Source: ReadySonic, Commits  
-Commit: [905faf0](https://github.com/RetroKoH/S1Fixed/commit/905faf018a694b69b1d93b7bda8710886a379b31)  
+Commit: [905faf0](../commit/905faf018a694b69b1d93b7bda8710886a379b31)  
 This mod can be toggled in S1Fixed by setting **SpeedUpScoreTally** to 0, 1 or 2.
 
 Do you hate waiting in a Sonic game? Do you feel like it's ridiculous that you have to wait for daring to... GO FAST? Are you a speedrunner that uses In-Game Time (IGT) as opposed to Real Time (RT) because the score tally takes too long? We've got a mod for you!
