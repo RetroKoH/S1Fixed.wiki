@@ -3,8 +3,9 @@ This page will contain a list of guides for you to apply any of the various elec
 # Player Abilities
 * [Spin Dash](./Adding-The-Spin-Dash)
 * [Super Peel Out](./Adding-The-Peel-Out)
-* [S3K Shield Abilities](./Adding-S3K-Shields)
 * [Air Roll](./Adding-The-Air-Roll)
+* [Drop Dash](./Adding-The-Drop-Dash)
+* [S3K Shield Abilities](./Adding-S3K-Shields)
 * [Super Sonic (Adds a 7th Emerald)](./Adding-Super-Sonic)
 
 # Special Stages
