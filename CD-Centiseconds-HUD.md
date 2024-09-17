@@ -1,6 +1,6 @@
 _(Original guide by Mercury)_  
 Source: ReadySonic  
-Original Commit: [07d7a88](https://github.com/RetroKoH/S1Fixed/commit/07d7a8809110d5f67d9fe16084c2ba5e856a473f)  
+Original Commit: [07d7a88](../commit/07d7a8809110d5f67d9fe16084c2ba5e856a473f)  
 This mod can be toggled in S1Fixed by setting **HUDCentiseconds** to 0 or 1.
 
 With the exception of Sonic CD, every Sonic game denotes time elapsed in the format of M:SS, but Sonic CD adds centiseconds to the HUD timer. S1Fixed applies this to Special Stage HUDs as well, but this guide will only cover the basic HUD for now, with an addendum added in the future. First things first, let's open _Variables.asm_ and add a RAM variable that will serve as a value with which to increment centiseconds. In stock Sonic 1, there are 4 RAM bytes related to time, though one of them is unused:
