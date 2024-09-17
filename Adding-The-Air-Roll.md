@@ -1,7 +1,7 @@
 _(Original guide by RetroKoH)_  
 Source: See commits; Inspired by [Inferno Gear's SCHG guide](http://info.sonicretro.org/SCHG_How-to:Add_the_Air_Roll/Flying_Spin_Attack)  
-Original Commit: [356736a](https://github.com/RetroKoH/S1Fixed/commit/356736a4c6f8efd3a6f9d7dd4e999750b5e8ea0c)  
-Additional Commit: [aec7a8a](https://github.com/RetroKoH/S1Fixed/commit/aec7a8a0484b035883454ca9f573ac383527461f)  
+Original Commit: [356736a](../commit/356736a4c6f8efd3a6f9d7dd4e999750b5e8ea0c)  
+Additional Commit: [aec7a8a](../commit/aec7a8a0484b035883454ca9f573ac383527461f)  
 This mod can be toggled in S1Fixed by setting **AirRollEnabled** to 0 or 1.  
 A supplementary mod can toggle Drop Dash transitions by setting **AirRollIntoDropDash** to 0 or 1. (Assumes that Drop Dash is enabled)
 
