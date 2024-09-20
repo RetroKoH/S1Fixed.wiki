@@ -46,3 +46,4 @@ This page will contain a list of guides for you to apply any of the various elec
 * [S3K Afterimage Effect](./S3K-Afterimage-Effect)
 * [Dust Effects](./Dust-Effects)
 * [Floating Signposts](./Floating-Signposts)
+* [Sonic 2-Style Level Select](./Sonic-2-Level-Select)
