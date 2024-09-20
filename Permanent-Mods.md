@@ -20,7 +20,7 @@ This page will contain a list of guides for you to apply any of the various perm
 * [Flashing Lost Rings](./Flashing-Lost-Rings)
 * Smooth Ring Rotation
 * Smoother Sonic Animations
-* [Reimplementing Unused Monitors]()
+* [Reimplementing Unused Monitors](./Reimplementing-Unused-Monitors)
 
 # Optimizations
 * [Optimized Object Movement](./Optimized-Object-Movement)
