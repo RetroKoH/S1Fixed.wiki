@@ -22,7 +22,6 @@ This page will contain a list of guides for you to apply any of the various perm
 * Smoother Sonic Animations
 
 # Optimizations
-* Instruction Optimizations
 * [Optimized Object Movement](https://github.com/RetroKoH/S1Fixed/wiki/Optimized-Object-Movement)
 * [Optimized In-Air Collision](https://github.com/RetroKoH/S1Fixed/wiki/Optimized-In-Air-Collision)
 * [Optimal Data Compression](https://github.com/RetroKoH/S1Fixed/wiki/Optimal-Data-Compression)
