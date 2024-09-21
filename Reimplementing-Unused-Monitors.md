@@ -50,3 +50,46 @@ Pow_ChkEggman:
 	bne.s	Pow_ChkSonic
 !	bra.w	Spik_Hurt  ; Eggman monitor hurts Sonic
 ```
+
+# S Monitor
+_(RetroKoH)_  
+Once again, we have a monitor type that saw use in later games, albeit exclusively in each game's Debug Mode. Like the Eggman monitor, its effect was also applied to Sonic 1 in the remake. So let's d- ... wait, what was its effect again? Oh, Super Sonic. Well then, it seems you'll need to apply one of the Elective Mods for this to work. But fear not, this guide will also provide an alternative, should you decide not to implement Super Sonic.
+## Pseudo-Super Sonic
+This code gives us a temporary "pseudo" Super Sonic, by granting invincibility stars AND Speed Shoes simultaneously. I also added a check to grant an extra life with enough rings, AND cap rings at 999, so as to avoid breaking the HUD.
+```asm
+	addi.w	#50,(v_rings).w
+	bsr.w	Pow_Invinc
+	bsr.w	Pow_Shoes
+
+	ori.b	#1,(f_ringcount).w	; update the ring counter
+	cmpi.w	#100,(v_rings).w	; check if you have 100 rings
+	blo.s	Pow_RingSound
+	bset	#1,(v_lifecount).w
+	beq.w	ExtraLife
+	cmpi.w	#200,(v_rings).w	; check if you have 200 rings
+	blo.s	Pow_RingSound
+	bset	#2,(v_lifecount).w
+	beq.w	ExtraLife
+```
+You'll notice I called two other Powerups as subroutines. The ability to do this will require a rework to the Monitor Icon object that I will provide a guide for later.
+
+## Proper Super Sonic
+This code is inspired by the sequel games' code for this monitor, but I once again added a check to grant an extra life with enough rings, AND cap rings at 999, so as to avoid breaking the HUD. 
+```asm
+Pow_S:
+	addi.w	#50,(v_rings).w
+	movem.l a0-a2,-(sp)		; Move a0, a1 and a2 onto stack
+	lea     (v_player).w,a0		; Load Sonic to a0
+	jsr	Sonic_TurnSuper		; turn super
+	movem.l (sp)+,a0-a2		; Move a0, a1 and a2 from stack
+
+	ori.b	#1,(f_ringcount).w	; update the ring counter
+	cmpi.w	#100,(v_rings).w	; check if you have 100 rings
+	blo.s	Pow_RingSound
+	bset	#1,(v_lifecount).w
+	beq.w	ExtraLife
+	cmpi.w	#200,(v_rings).w	; check if you have 200 rings
+	blo.s	Pow_RingSound
+	bset	#2,(v_lifecount).w
+	beq.w	ExtraLife
+```
