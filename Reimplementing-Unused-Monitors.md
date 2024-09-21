@@ -3,7 +3,7 @@ _(Original guides, sources, and commits noted in each section)_
 There are three monitor types that go unused throughout the entirety of Sonic 1 (4 if you count the static monitor). They are the Eggman, 'S', and Goggles monitors. The exact intended use of these monitors at the time of development is unknown, but based on later entries in the series, we can come to some conclusion as to how they may have been used, as well as how to best use them if reimplemented into Sonic 1.
 
 # Eggman Monitor
-Commit: [eb67773](https://github.com/RetroKoH/S1Fixed/commit/eb6777347a513751181f203c488db785bc895ede)
+Commit: [eb67773](https://github.com/RetroKoH/S1Fixed/commit/eb6777347a513751181f203c488db785bc895ede)  
 Seeing as how this monitor damages Sonic in the Taxman remakes, as well as in the original Sonic 2's 2P Mode, and throughout Sonic 3K, it makes sense to implement that functionality here too. Here is what the code for the Eggman monitor looks like in stock Sonic 1:
 ```asm
 Pow_Checks:
