@@ -4,7 +4,7 @@ There are three monitor types that go unused throughout the entirety of Sonic 1 
 
 # Eggman Monitor
 Commit: [eb67773](https://github.com/RetroKoH/S1Fixed/commit/eb6777347a513751181f203c488db785bc895ede)  
-Seeing as how this monitor damages Sonic in the Taxman remakes, as well as in the original Sonic 2's 2P Mode, and throughout Sonic 3K, it makes sense to implement that functionality here too. Here is what the code for the Eggman monitor looks like in stock Sonic 1:
+You might take one look at this monitor and assume that it would harm you if broken, serving as an opposite of sorts to the Sonic monitor. According to one of the original game's developers, Dean Sutton, it waa never meant to have an actual function, instead only serving as a breakable warning sign. Seeing as how this monitor DOES damage Sonic in the Taxman remakes, as well as in the original Sonic 2's 2P Mode, and throughout Sonic 3K, it makes sense to implement that functionality here too. Here is what the code for the Eggman monitor looks like in stock Sonic 1:
 ```asm
 Pow_Checks:
 	addq.b	#2,obRoutine(a0)
@@ -55,7 +55,7 @@ Pow_ChkEggman:
 _(RetroKoH)_  
 Once again, we have a monitor type that saw use in later games, albeit exclusively in each game's Debug Mode. Like the Eggman monitor, its effect was also applied to Sonic 1 in the remake. So let's d- ... wait, what was its effect again? Oh, Super Sonic. Well then, it seems you'll need to apply one of the Elective Mods for this to work. But fear not, this guide will also provide an alternative, should you decide not to implement Super Sonic.
 ## Pseudo-Super Sonic
-This code gives us a temporary "pseudo" Super Sonic, by granting invincibility stars AND Speed Shoes simultaneously. I also added a check to grant an extra life with enough rings, AND cap rings at 999, so as to avoid breaking the HUD.
+This code gives us a temporary "pseudo" Super Sonic, by granting invincibility stars AND Speed Shoes simultaneously. This effect is actually what the S monitor did in the Sonic CD 510 Prototype, so there is precedence for this. I also added the same check to grant an extra life with enough rings, AND cap rings at 999, like before.
 ```asm
 	addi.w	#50,(v_rings).w
 	bsr.w	Pow_Invinc
