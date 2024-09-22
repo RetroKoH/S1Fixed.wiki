@@ -93,3 +93,16 @@ Pow_S:
 	bset	#2,(v_lifecount).w
 	beq.w	ExtraLife
 ```
+# Goggles Monitor
+_(RetroKoH)_  
+The final monitor we will implement is one seen in the Taxman remakes only in Labyrinth Zone's Debug Mode Object listings, so it is indeed a rare sight to behold. In that game, breaking the monitor would grant Sonic a pair of goggles adorned over his face, which also functioned as a Shield. The aforementioned Dean Sitton explained that, similar to the Eggman monitor, the Goggles were purely cosmetic, and the monitor was only meant to warn players of upcoming underwater sections. For simplicity's sake, that's all we'll be doing here.
+
+Here is the code to create a Goggles object upon breaking the monitor:
+```asm
+	; (Optional) Set a flag to give Sonic goggles here
+	move.b	#id_GogglesItem,(v_gogglesobj).w	; load goggles object
+	move.w	#sfx_A2,d0
+	jmp	(PlaySound).w				; play sound
+```
+
+We will need to add the Goggles Object, get the art loaded into VRAM, and create mappings (possibly DPLCs) for them as well. I'll continue this guide later. SFX $A2 is an unused sound I put in as a placeholder. Feel free to change it to whatever you'd like.
