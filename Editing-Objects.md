@@ -1,7 +1,7 @@
 Objects in Sonic 1 are pretty straight-forward to modify once you get the hang of ASM editing. In stock Sonic 1, Object RAM starts at $FFFFD000, and each object consists of $40 (64) bytes of RAM. This guide will introduce you to the basics of where to find objects, and how to understand the basics of how they work.
 
 # Object Pointers
-A file containing a list of pointers to every single object in the game can be found in __inc/Object Pointers.asm_. Each object is tied to a single-byte index number ranging from 00-FF (though only $8C indices are used in stock Sonic 1). If you are editing the base game, it's important to note that the following object ID values are either unused, point to objects that can be removed, or point to objects that go unused in the final game.  
+A file containing a list of pointers to every single object in the game can be found in __inc/Object Pointers.asm_. Each object is tied to a single-byte index number ranging from 00-FF (though only $8C indices are used in stock Sonic 1). If you are editing the base game, it's important to note that the following object ID values are either unused, point to objects that can be removed, or point to objects that go unused in the final game. These pointers can be used for new objects that you may either want to create on your own, or port over from other games.  
 | Index Number  | Notes |
 | ------------- | ------------- |
 | 02 | Unused (Used for Tails in later games)  |
@@ -46,8 +46,53 @@ These two bytes are the integer portion of the object's current y-position withi
 ### $0E-0F - obYSub
 These two bytes are the fraction, or subpixel, portion of the object's current y-position. The prior explanation applies here too.
 ### $18 - obPriority
-_This OST is only one byte in stock Sonic 1, but has been modded to 2 bytes in S1Fixed ($18-19)_  
+_This OST is only one byte in stock Sonic 1, but has been extended to 2 bytes in S1Fixed ($18-19)_  
 This byte is used by **DisplaySprite** to determine the drawing priority level of the object's sprite. Sprites with a lower priority value will be drawn ABOVE sprites with a higher priority value.
+### $19 - obActWid
+_This OST has been moved to $23 in S1Fixed (due to obPriority being extended to 2 bytes)_  
+Labeled as "action width" in the disassembly. I'll provide more info later.
+### $1A - obFrame
+The current sprite mapping frame being displayed.
+## OST Bytes used by most objects, including Sonic
+These OST bytes serve the same purpose with most objects, including Sonic. In some cases, they can be repurposed, but this usually shouldn't be done unless you know what you are doing.
+### $10 - obVelX
+These two bytes are used by the subroutines **SpeedToPos** or **ObjectFall** (or other similar subroutines) to adjust the object's x-position smoothly, giving it a sense of horizontal "motion".
+### $12 - obVelY
+These two bytes are used by the subroutines **SpeedToPos** or **ObjectFall** (or other similar subroutines) to adjust the object's y-position smoothly, giving it a sense of vertical "motion". In **ObjectFall**, this value gets increased gradually as a means to emulate gravity.
+### $16 - obHeight
+This byte determines the object's vertical radius, used primarily for terrain collision. Despite its name, it only determines half of the object's collision height. To be more accurate, it determines the length of the object's vertical collision detection sensor line.
+### $17 - obWidth
+This byte determines the object's horizontal radius, used primarily for terrain collision. Despite its name, it only determines half of the object's collision width. To be more accurate, it determines the length of the object's horizontal collision detection sensor line.
+### $1B - obAniFrame
+This byte is used by objects that utilize the **AnimateSprite** subroutine to determine the object's current frame index in its animation script. It's important to note that this doesn't directly determine the object's sprite mapping frame to be displayed. It is instead used to find the sprite mapping frame to be displayed, in accordance with the object's animation script.
+### $1C - obAnim
+This byte is used by objects that utilize the **AnimateSprite** subroutine to determine which of the object's loaded animations should be executed.
+### $1D - obPrevAni
+This byte is used by objects that utilize the **AnimateSprite** subroutine. It stores the previously run animation, allowing the subroutine to determine whether or not a new animation is being run or not. If so, it usually resets the object's animation variables accordingly.
+### $1E - obTimeFrame
+### $1F - obDelayAni
+### $22 - obStatus
+This byte is a bitfield used by most objects to determine various aspects about its current in-game state. The manner in which the bits are utilized depends on the object in question.
+### $24 - obRoutine
+This byte is used by nearly all objects as a means of program control. When an object's code is run by **ExecuteObjects**, it's commonplace that this byte will be used in a lookup table to determine which segment of the object's code should be run at that moment. As a result of being utilized in lookup tables that use word-length pointers, obRoutine is always set to an even value.
+### $26 - obAngle
+This byte is used by many objects in subroutines involving angular movement. The most obvious example of this is Sonic, who runs and rolls along all manner of slopes throughout the game. Some objects use this byte in different manners.
+## OST Bytes used by many non-player objects
+These OST bytes serve the same purpose with various objects, but NOT Sonic. Again, there are some cases where they can be repurposed, but this usually shouldn't be done unless you know what you are doing. Sonic uses equivalent OST bytes for different purposes.
+### $20 - obColType
+This OST byte is used by **ReactToItem** to determine the type of collision hitbox an object has, as well as its bounding box size (via a lookup table). If this byte is set to 00, then Sonic is unable to collide with this item in a meaningful way.
+### $21 - obColProp
+This OST byte is an additional collision-based property. The most common use of this byte is by boss objects as hit points. Every boss takes 8 hits before being defeated, so this byte is set to 8 when the boss battle starts, and the battle ends when this ticks down to 0.
+### $23 - obRespawnNo
+_This OST has been moved to $14 in S1Fixed, due to being extended to 2 bytes for use with the S3K Object Manager_
+This OST variable serves the same purpose in stock Sonic 1, and S1Fixed, but its execution is slightly different. I'll cover this more in-depth later.
+### $25 - ob2ndRout
+This byte is used by some objects as a secondary routine counter. It works exactly like obRoutine, and is always set to an even value.
+### $25 - obSolid
+_Removed in S1Fixed_
+This byte was used in stock Sonic 1 as a status flag for solid objects. S1Fixed does away with this variable completely, following suit with Sonic 2 and Sonic 3K.
+### $28 - obSubtype
+This byte is like a secondary obID value, so much so that this value is stored next to the ID value in an object's data in the object layout data. It denotes which variation of an object that this instance is. For example, Green Hill Zone's Newtron badnik makes use of this byte to determine whether it is a blue Newtron (which glides along the ground) or a green Newtron (which fires a shot, then disappears).
 
 More to come later. 
 
