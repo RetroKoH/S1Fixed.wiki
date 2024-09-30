@@ -6,5 +6,6 @@ This page contains a list of tutorials and documents for beginners to learn how 
 * Editing .ASMs
 * [Editing Art](./Editing-Art)
 * [Editing Sprites](./Editing-Sprites)
-* Editing Levels
-* Editing Special Stages
+* [Editing Objects](./Editing-Objects)
+* [Editing Levels](./Editing-Levels)
+* [Editing Special Stages](./Editing-Special-Stages)
