@@ -22,6 +22,7 @@ A file containing a list of pointers to every single object in the game can be f
 | 4A | Special Stage Entry Effect (Unused in the final game) |
 | 4F | Unused (Used in the prototype for the Splats badnik. Only an `rts` in the final. |
 | 7C | Giant Ring Flash (This could be integrated into the Giant Ring object (Obj4B) if you need an object index) |
+
 There may be others. I'll update this list as I go on.
 
 # Object Status Table (Object RAM)
