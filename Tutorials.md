@@ -5,6 +5,6 @@ This page contains a list of tutorials and documents for beginners to learn how 
 * Regular Expression Basics
 * Editing .ASMs
 * [Editing Art](./Editing-Art)
-* Editing Sprites
+* [Editing Sprites](./Editing-Sprites)
 * Editing Levels
 * Editing Special Stages
