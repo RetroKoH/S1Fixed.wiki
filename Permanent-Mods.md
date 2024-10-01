@@ -27,8 +27,8 @@ This page will contain a list of guides for you to apply any of the various perm
 * [Optimized Object Movement](./Optimized-Object-Movement)
 * [Optimized In-Air Collision](./Optimized-In-Air-Collision)
 * [Optimal Data Compression](./Optimal-Data-Compression)
-* Optimizing Object Animations
-* Optimized Object Routine Handling
+* [Optimizing Object Animations](./Optimizing-Object-Animations)
+* [Optimized Object Routine Handling](./Optimized-Object-Routine-Handling)
 * Optimized Mass Object Creation (Ring Loss, and more)
 * VRAM Rearrangements and Dynamic Loading
 * Optimized Title Cards
