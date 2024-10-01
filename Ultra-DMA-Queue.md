@@ -27,4 +27,4 @@ dplcEntry macro tiles,offset
 Then, in your DPLC files (For example: **_maps/Sonic - Dynamic Gfx Script.asm**), place `dplcTiles := Art_Sonic` (Art_Sonic being the name of the art file, change it according to the relevant art file) at the very top of the file, and place `dplcTiles := 0` at the very end of the file. With this modification, if any DPLCs cross a 128K boundary within the ROM, you'll get a message during assembly:  
 `(e.g. "Warning: DPLC crosses 128K boundary! line: 705 start: $7C8 count: $10 overflow: $60")`
 
-**NOTE: You'll need to temporarily remove this lines from your DPLC file when loading them into Flex2 for editing.**
+**NOTE: You'll need to temporarily remove these lines from your DPLC file when loading them into Flex2 for editing.**
