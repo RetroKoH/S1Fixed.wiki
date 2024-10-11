@@ -1,8 +1,9 @@
 _(Credit: lavagaming1, RetroKoH)_  
 Source: See commits  
-Commits: [964a637](../commit/964a637ba0b8ace5bc9720d48bbae6a785892c26
+Commits: [964a637](./commit/964a637ba0b8ace5bc9720d48bbae6a785892c26)
 
-As you may know if you are familiar with an object's Object Status Table, OST byte $24 is used as a routinw counter. This routine counter is used at or near the start of an object's code as a form of program control, letting the game know how the object should be utilized at a given moment. Because this routine checking process runs once per frame, every frame, for every single object loaded in RAM that uses routines, having an inefficient process can eat tons of cycles. We can provide quite the optimization if we were to fix this up a bit. But how do we do that? Well, let's look at the GHZ Purple Rock as an example:
+# Optimal Routine Handler (Two Routines)
+As you may know if you are familiar with an object's Object Status Table, OST byte $24 is used as a routine counter. This routine counter is used at or near the start of an object's code as a form of program control, letting the game know how the object should be utilized at a given moment. Because this routine checking process runs once per frame, every frame, for every single object loaded in RAM that uses routines, having an inefficient process can eat tons of cycles. We can provide quite the optimization if we were to fix this up a bit. But how do we do that? Well, let's look at the GHZ Purple Rock as an example:
 
 ```asm
 PurpleRock:
@@ -16,7 +17,9 @@ Rock_Index:
 	dc.w Rock_Solid-Rock_Index
 ; ===========================================================================
 ```
-This is how routine checking and redirecting works for objects in Sonic 1 (and in later games for that matter. Similar and/or identical methods are also used witb obRout2nd and obSubtype in certain objects, and even mechanics like the Object Manager use this method when it comes to routine checking. This method takes 44 cycles and performs 9 reads every frame, and again, it will occur for every instance of the object. How can we improve this? Well, do you see how this rock only has 2 routines? We could simply test the routine byte, and jump to **Rock_Solid** if the value is non-zero, falling through to **Rock_Main** otherwise. What does THAT look like? Let's see:
+This is how routine checking and redirecting works for objects in Sonic 1 (and in later games for that matter). Similar and/or identical methods are also used with obRout2nd and obSubtype in certain objects, and even mechanics like the Object Manager use this method when it comes to routine checking. This method takes 44 cycles and performs 9 reads every frame. Again, it will occur for EVERY instance of the object, on every frame!
+
+How can we improve this? Well, do you see how this rock only has 2 routines? We could simply test the routine byte, and jump to **Rock_Solid** if the value is non-zero, falling through to **Rock_Main** otherwise. What does THAT look like? Let's see:
 ```asm
 PurpleRock:
 	tst.b	obRoutine(a0)	; 12 (3/0) 4
@@ -28,6 +31,15 @@ PurpleRock:
 	tst.b	obRoutine(a0)	; 12 (3/0) 4
 !	bne.s	Rock_Main	; 10 (2/0); 8 (1/0) 2
 ```
+Do note though, that if **Rock_Main** was supposed to fall through to **Rock_Solid**, We would need to add a branch at the end of **Rock_Main** to go to **Rock_Solid** immediately after. A branch would be 10 additional cycles, but considering it only costs 22 cycles to jump to **Rock_Main** anyway, it's ok. Also, if we tried employing this method, but needed to use a word-length branch like so:
+```diff
+PurpleRock:
+	tst.b	obRoutine(a0)	; 12 (3/0) 4
+!	bne.w	Rock_Main	; 10 (2/0); 12 (2/0) 4
+```
+Then it'd actually be better to conditionally branch to **Rock_Solid** instead of **Rock_Main**. It's a difference of only 2 cycles, but it adds up for every object, on every frame. Not a big deal, but bear this in mind.
+
+# Optimal Routine Handler (Three Routines)
 This is great, but what about objects with more than 2 routines? As you'd imagine, the strategy needs to be a little different. Let's look at something with 3 routines:
 ```asm
 BuzzBomber:
@@ -63,4 +75,48 @@ BuzzBomber:
 ```
 The difference here is that obRoutine will be 00 for **Buzz_Main**, 02 for **Buzz_Action**, and a signed negative value like FE for **DeleteObject**. Cycle times for each are 32(6/0), 22(5/0), and 32(7/0), respectively. This is far more efficient!
 
-This guide still needs an update, because we need to know what to do with an object with more than 3 routines, because neither method is ideal for those.
+# Optimal Routine Handler (Four+ Routines)
+Now we must tackle scenarios for objects with even more routines. We can't possibly optimize THOSE too, can we? Oh... but we can! First, however, let's look at an alternative method for optimizing the handling of three routines:
+```asm
+Harpoon:
+	moveq	#0,d0			; 4(1/0) 2
+	move.b	obRoutine(a0),d0	; 12(3/0) 4
+	jmp	Harp_Index(pc,d0.w)	; 14(2/0) 4
+; ===========================================================================
+Harp_Index:
+	bra.s	Harp_Main		; 10(2/0) 2
+	bra.s	Harp_Move		; 10(2/0) 2
+	bra.s	Harp_Wait		; 10(2/0) 2
+; ===========================================================================
+```
+This isn't nearly as efficient as what we came up with earlier, which ranged from 22 to 32 cycles per routine call, but this is more consistent, sitting at 40 cycles per frame in all cases, still saving 4 cycles over the original handler. As you can see, this performs a jump to a branch instruction based on **obRoutine**. Because they are short branches, each one is only 2 bytes in length, therefore obRoutine can remain a multiple of 2. Let's look at this modified object though:
+```asm
+Harpoon:
+	moveq	#0,d0			; 4(1/0) 2
+	move.b	obRoutine(a0),d0	; 12(3/0) 4
+	jmp	Harp_Index(pc,d0.w)	; 14(2/0) 4
+; ===========================================================================
+Harp_Index:
+	bra.s	Harp_Main		; 10(2/0) 2
+	bra.w	Harp_Move		; 10(2/0) 4
+	bra.w	Harp_Wait		; 10(2/0) 4
+; ===========================================================================
+```
+Let's say, for some reason, we added a ton of code to **Harp_Main**, and the other two routines were further away as a result, requiring word-length branches instead of short branches. They cost the same number of cycles, but are now 4 bytes in length, instead of 2. If ANY of your routine branches are word-length branches instead of short branches, you MUST use multiples of 4 for **obRoutine** instead of multiples of 2, or you will deal with nasty errors. You could add d0 to d0 at the top, but that will add 4 more cycles, negating any and all optimizations we were hoping for in the first place. Let's see this with an example object with 5 routines:
+```asm
+Cookie:
+	moveq	#0,d0			; 4(1/0) 2
+	move.b	obRoutine(a0),d0	; 12(3/0) 4
+	jmp	Cookie_Index(pc,d0.w)	; 14(2/0) 4
+; ===========================================================================
+Cookie_Index:
+	bra.w	Cookie_Main		; 10(2/0) 4
+	bra.w	Cookie_Rout1		; 10(2/0) 4
+	bra.w	Cookie_Rout1		; 10(2/0) 4
+	bra.w	Cookie_Rout1		; 10(2/0) 4
+	bra.w	Cookie_Rout1		; 10(2/0) 4
+; ===========================================================================
+```
+We likely don't need a word-length branch for the very first routine branch, but it doesn't cost anything to make it such, so this allows routine handling to be ever so slightly more efficient for complex objects as well.
+
+You'll see by now that there is a rarely a one-size fits all answer when it comes to making optimizations. Hopefully, after following this guide, your objects will be a bit more efficient when running.
