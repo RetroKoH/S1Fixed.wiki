@@ -90,7 +90,7 @@ Harp_Index:
 ; ===========================================================================
 ```
 This isn't nearly as efficient as what we came up with earlier, which ranged from 22 to 32 cycles per routine call, but this is more consistent, sitting at 40 cycles per frame in all cases, still saving 4 cycles over the original handler. As you can see, this performs a jump to a branch instruction based on **obRoutine**. Because they are short branches, each one is only 2 bytes in length, therefore obRoutine can remain a multiple of 2. Let's look at this modified object though:
-```asm
+```diff
 Harpoon:
 	moveq	#0,d0			; 4(1/0) 2
 	move.b	obRoutine(a0),d0	; 12(3/0) 4
@@ -98,8 +98,8 @@ Harpoon:
 ; ===========================================================================
 Harp_Index:
 	bra.s	Harp_Main		; 10(2/0) 2
-	bra.w	Harp_Move		; 10(2/0) 4
-	bra.w	Harp_Wait		; 10(2/0) 4
+-	bra.w	Harp_Move		; 10(2/0) 4
+-	bra.w	Harp_Wait		; 10(2/0) 4
 ; ===========================================================================
 ```
 Let's say, for some reason, we added a ton of code to **Harp_Main**, and the other two routines were further away as a result, requiring word-length branches instead of short branches. They cost the same number of cycles, but are now 4 bytes in length, instead of 2. If ANY of your routine branches are word-length branches instead of short branches, you MUST use multiples of 4 for **obRoutine** instead of multiples of 2, or you will deal with nasty errors. You could add d0 to d0 at the top, but that will add 4 more cycles, negating any and all optimizations we were hoping for in the first place. Let's see this with an example object with 5 routines:
