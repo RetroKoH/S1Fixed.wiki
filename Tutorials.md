@@ -3,7 +3,7 @@ This page contains a list of tutorials and documents for beginners to learn how 
 * [Number Systems](./Number-Systems)
 * [Motorola 68000 Opcodes (PDF)](http://goldencrystal.free.fr/M68kOpcodes-v2.3.pdf)
 * Regular Expression Basics
-* Editing .ASMs
+* [Editing .ASMs](./Editing-ASMs)
 * [Editing Art](./Editing-Art)
 * [Editing Sprites](./Editing-Sprites)
 * [Editing Objects](./Editing-Objects)
