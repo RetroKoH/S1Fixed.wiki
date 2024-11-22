@@ -6,7 +6,7 @@ The Special Stages work slightly different from traditional gameplay stages. Fir
 2. We can place an actual object, a ring, into the special stage in Debug Mode (assuming you are running stock Sonic 1). Sonic will be unable to interact with it, and it will not move in accordance with the special stage like other elements do.
 
 # Objects
-The Special Stage "objects" are little more than 16x16 blocks that Sonic reacts to, not unlike how he interacts with terrain in a standard level. Some blocks are used purely for aesthetic purposes, while others provide actual function. Here is a full listing of every block.
+The Special Stage "objects" are little more than 16x16 blocks that Sonic reacts to, not unlike how he interacts with terrain in a standard level. Some blocks are used purely for aesthetic purposes, while others provide actual function. Here is a full listing of every block. (Note: Need to document behavior of unused blocks if they are placed within the layouts as is.)
 | Index | Sprite | Name | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | $00 | N/A | Empty Space | Any blocks ID'd as 00 in the layout are empty space. |
