@@ -17,9 +17,6 @@ In order to accurately display where Sonic is supposed to appear within a Specia
 
 Assuming you are using a dedicated editor, this information might not be overly important to you, but it's worth noting.
 
-# Out-of-Bounds
-This information will not really be pertinent to editing Special Stages, but it'll be good to know exactly what it is, as well as how to circumvent/fix these bugs. I'll note further documentation here in the future. In the meantime, enjoy this ROM hack by Selbi: https://youtu.be/KvwT-7ZhUxU?si=i5K5wCGrLAth3xSC
-
 # Objects
 The Special Stage "objects" are little more than 16x16 blocks that Sonic reacts to, not unlike how he interacts with terrain in a standard level. Some blocks are used purely for aesthetic purposes, while others provide actual function. Here is a full listing of every block. (Note: Need to document behavior of unused blocks if they are placed within the layouts as is.)
 | Index Number(s) | Sprite | Name | Notes |
@@ -47,3 +44,6 @@ The Special Stage "objects" are little more than 16x16 blocks that Sonic reacts 
 | $46-49 |![image](https://github.com/user-attachments/assets/dea0bf46-50b9-4f43-97b4-953012c3f2bd)| Item Sparkle (Ani Frames) | These are block IDs meant purely for animation purposes, and are never used in layout data. They are inserted in place of the Chaos Emeralds that get collected, and revert to Block ID $00 when the animation is finished. |
 | $4A | N/A | Ghost Block Trigger | A non-solid Block with no sprite representation, this block turns all ghost blocks into solid blocks when passed through. They are placed adjacently to a set of ghost blocks to create the illusion that Sonic turns ghost blocks solid by passing through them. Because these blocks turn ALL ghost blocks into solids, it is not possible to have multiple sets of these blocks working independently of one another. |
 | $4B-4E |![image](https://github.com/user-attachments/assets/c1578a80-b49b-4f98-a673-239fda266252)![image](https://github.com/user-attachments/assets/0dc2d7ac-82dc-4538-a4cc-9037d08ffd56)![image](https://github.com/user-attachments/assets/a08445b1-a792-45a9-b004-e80649c2717a)![image](https://github.com/user-attachments/assets/1d80b305-7be3-4c83-935e-baa54c7c7921)| Glass Block (Ani Frames) | These are block IDs meant purely for animation purposes, and are never used in layout data. They are inserted in place of glass blocks whenever said glass blocks are collided with, providing an animation. Once the animation is finished, the glass block enters its next state, or disappearing outright. They are solid, and provide no additional effect when Sonic collides with them. |
+
+# Out-of-Bounds
+This information will not really be pertinent to editing Special Stages, but it'll be good to know exactly what it is, as well as how to circumvent/fix these bugs. I'll note further documentation here in the future. In the meantime, enjoy this ROM hack by Selbi: https://youtu.be/KvwT-7ZhUxU?si=i5K5wCGrLAth3xSC
