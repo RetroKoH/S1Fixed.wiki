@@ -1,7 +1,7 @@
 _(Guide written by RetroKoH)_
 
 # Introduction
-The Special Stages work slightly different from traditional gameplay stages. First and foremost, Sonic does not actually interact with other traditional "objects". In fact, Sonic himself is technically the only object in the Special Stages. He falls through the stage, interacting with 16x16 blocks as he goes. We know that these aren't traditional objects for two reasons:
+The Special Stages work slightly different from traditional gameplay stages. First and foremost, Sonic does not actually interact with other traditional "objects". In fact, Sonic himself is technically the only object in the Special Stages. He falls through the stage, interacting with 24x24 blocks as he goes. We know that these aren't traditional objects for two reasons:
 1. They are not stored internally in object RAM, or carry any sort of data structure similar to objects.
 2. We can place an actual object, a ring, into the special stage in Debug Mode (assuming you are running stock Sonic 1). Sonic will be unable to interact with it, and it will not move in accordance with the special stage like other elements do.
 
