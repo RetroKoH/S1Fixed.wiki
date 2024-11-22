@@ -5,9 +5,15 @@ The Special Stages work slightly different from traditional gameplay stages. Fir
 1. They are not stored internally in object RAM, or carry any sort of data structure similar to objects.
 2. We can place an actual object, a ring, into the special stage in Debug Mode (assuming you are running stock Sonic 1). Sonic will be unable to interact with it, and it will not move in accordance with the special stage like other elements do.
 
+# Layouts
+Each Special Stage layout is Enigma-compressed and consists of 4,096 ($1000) bytes of data. Every "object" in the layout is represented by a single byte, and a single row of the Special Stage layout consists of 64 ($40) bytes. Since 64*64=4096, that means that every Special Stage layout is a 64*64 square layout. Much of this space is left unused in most Special Stages, so those who wish to edit stages to make larger maze layouts will have a lot of room to work with. To edit layouts, you can either decompress the .eni files and hex edit them yourself, or use a dedicated tool like MainMemory's S1SSEdit tool. Information on "object" IDs is located in the table below.
+
+# Out-of-Bounds
+This information will not really be pertinent to editing Special Stages, but it'll be good to know exactly what it is, as well as how to circumvent/fix these bugs. I'll note further documentation here in the future. In the meantime, enjoy this ROM hack by Selbi: https://youtu.be/KvwT-7ZhUxU?si=i5K5wCGrLAth3xSC
+
 # Objects
 The Special Stage "objects" are little more than 16x16 blocks that Sonic reacts to, not unlike how he interacts with terrain in a standard level. Some blocks are used purely for aesthetic purposes, while others provide actual function. Here is a full listing of every block. (Note: Need to document behavior of unused blocks if they are placed within the layouts as is.)
-| Index | Sprite | Name | Notes |
+| Index Number(s) | Sprite | Name | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | $00 | N/A | Empty Space | Any blocks ID'd as 00 in the layout are empty space. |
 | $01-09 |![image](https://github.com/user-attachments/assets/2461e0a7-ad73-43c2-8e7d-06b66c83f4b0)| Blue Blocks | $01 is a static blue block. $02-09 flash green at varying intervals. |
