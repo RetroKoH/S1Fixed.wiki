@@ -11,3 +11,7 @@ The Special Stage "objects" are little more than 16x16 blocks that Sonic reacts 
 | ------------- | ------------- | ------------- | ------------- |
 | $00 | N/A | Empty Space | Any blocks ID'd as 00 in the layout are empty space. |
 | $01-09 |![image](https://github.com/user-attachments/assets/2461e0a7-ad73-43c2-8e7d-06b66c83f4b0)| Blue Blocks | $01 is a static blue block. $02-09 flash yellow at varying intervals. |
+| $0A-12 |![image](https://github.com/user-attachments/assets/6bb2ac19-d036-4d38-ab1a-50ede9ba8370)| Yellow Blocks | $0A is a static yellow block. $0B-12 flash pink at varying intervals. |
+| $13-1B |![image](https://github.com/user-attachments/assets/6bb2ac19-d036-4d38-ab1a-50ede9ba8370)| Pink Blocks | $13 is a static pink block. $14-1B flash green at varying intervals. |
+| $1C-24 |![image](https://github.com/user-attachments/assets/6bb2ac19-d036-4d38-ab1a-50ede9ba8370)| Green Blocks | $1C is a static green block. $1D-24 flash blue at varying intervals. |
+| $25 |![image](https://github.com/user-attachments/assets/df09551a-d0a0-4420-8eca-acf775ae1162)| Bumper | Works like a typical Bumper. When interacted with, the engine swaps it out with block IDs $32 and $33 to animate it. It can be interacted with once again once it returns to this block ID. |
