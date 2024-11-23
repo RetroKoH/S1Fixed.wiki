@@ -47,7 +47,8 @@ The Special Stage "objects" are little more than 16x16 blocks that Sonic reacts 
 
 # Palettes
 Assuming you know how to edit palettes, here is how we can edit the color palette for the special stages. The Special Stage itself utilizes a full 64 color palette, the first line of which is used for Sonic (as well as reds, whites, and blues used elsewhere throughout the stage. Here is the palette:  
-![image](https://github.com/user-attachments/assets/0ae637ef-13fe-4fb4-8aee-0a93f4086891)
+![image](https://github.com/user-attachments/assets/35b36f31-652e-4afe-ab86-7814c4258f4f)  
+In stock Sonic 1, every color is accounted for in some fashion except for the three grey colors on the second line. I outlined them in pink so they can be seen easily. I used these for the 7th emerald. The bottom two lines are used for pink blocks, green blocks, and the background. You'll notice that there are also two sections that cycle palette colors.
 
 # Out-of-Bounds
 This information will not really be pertinent to editing Special Stages, but it'll be good to know exactly what it is, as well as how to circumvent/fix these bugs. I'll note further documentation here in the future. In the meantime, enjoy this ROM hack by Selbi: https://youtu.be/KvwT-7ZhUxU?si=i5K5wCGrLAth3xSC
