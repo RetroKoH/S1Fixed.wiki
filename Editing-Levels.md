@@ -24,6 +24,9 @@ These bytes, broken down in bits, have the format `ABC0 YYYY YYYY YYYY`. Here's 
 > * YYYY YYYY YYYY is the Y-position of the object. The Y-position is capped at FFF.
 
 # Ring Placement
+One key difference between Sonic 1, and later titles (along with S1Fixed) is the handling of rings. In Sonic 1, rings were included in object placement files, and when loaded into object RAM, they'd run a routine where they would load more rings into a row or column, the number and formation of which was based on the subtype of the initial object. A deeper breakdown will be provided in the S3K Rings Manager tutorial page. S1Fixed uses the S3K Rings Manager, which not only keeps in-stage rings out of object RAM, but also allows for a far greater number of rings within a level.
+
+There are four bytes for every ring in the file. The first 2 bytes are X coordinates, and the next two are the Y coordinates. Because the ring positions are read directly from ROM, you don't need to be concerned with any discrepancies between what's in the files (or the ROM itself), and what appears in-game.
 
 # Level Layouts
 
