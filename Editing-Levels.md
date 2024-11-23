@@ -33,6 +33,7 @@ XX XX YY YY
 Because the ring positions are read directly from ROM, you don't need to be concerned with any discrepancies between what's in the files (or the ROM itself), and what appears in-game.
 
 # Level Layouts
+Level layouts in S1Fixed follow Sonic 2's format, and are compressed in Kosinski format. This means that they get loaded into RAM, which gives Fixed the advantage of allowing for having dynamic layouts easily (such as Labyrinth Zone Act 3), but also gives it the disadvantage of being limited in size.
 
 # Art Tiles
 
