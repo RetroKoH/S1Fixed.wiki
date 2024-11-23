@@ -1,0 +1,36 @@
+_(Guide by RetroKoH)_
+
+There are multiple pieces that make up any one level in the classic Sonic games. These include: art tiles, block mappings, chunks, color palette(s), object layouts, ring layouts, level layouts, and the starting coordinates. The manner in which these are edited will differ significantly between Sonic 1, 2 and 3K, and S1Fixed uses an amalgamation of the three games. To keep things simple, I'm going to only cover S1Fixed here, but you can find level editing guides, courtesy of Sonic Retro, at the links below:
+* [Sonic 1](https://info.sonicretro.org/SCHG:Sonic_the_Hedgehog_(16-bit)/Level_Editing)
+* [Sonic 2](https://info.sonicretro.org/SCHG:Sonic_the_Hedgehog_2_(16-bit)/Level_Editing)
+* [Sonic 3K](https://info.sonicretro.org/SCHG:Sonic_the_Hedgehog_3_%26_Knuckles/Level_Editing)
+
+# Object Placement
+S1Fixed uses Sonic 3K's Object Manager, so object layouts are formatted as they are in that game. Similar to the original Sonic 1, there are six bytes in one object definition. The usage of the 6 bytes in both versions is fairly similar to one another, but not identical. Here is the byte layout for Sonic 1, S3K, and S1Fixed:
+```
+XX XX FY YY II SS
+```
+* **XX XX** -- X-position. The X-position is capped at $FFFF.
+* **FY YY** -- Flags and Y-position
+* **II** -- Object Pointer Index
+* **SS** -- Object Subtype  
+
+The second pair of bytes contains flags along with the Y-position, and this is where S3K/Fixed differ from Sonic 1.  
+These bytes, broken down in bits, have the format `ABC0 YYYY YYYY YYYY`. Here's what each bit does:
+> * A is a flag which if set indicates that the object should be loaded whenever it is in X range regardless of its Y position.
+> * B is the vertical flip flag.
+> * C is the horizontal flip flag.
+> * 0 is unused (should always be 0).
+> * YYYY YYYY YYYY is the Y-position of the object. The Y-position is capped at FFF.
+
+# Ring Placement
+
+# Level Layouts
+
+# Art Tiles
+
+# Blocks
+
+# Chunks
+
+# Palettes
