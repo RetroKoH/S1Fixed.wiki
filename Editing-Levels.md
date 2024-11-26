@@ -35,6 +35,8 @@ Because the ring positions are read directly from ROM, you don't need to be conc
 # Level Layouts
 Level layouts in S1Fixed follow Sonic 2's format, and are compressed in Kosinski format. This means that they get loaded into RAM, which gives Fixed the advantage of allowing for having dynamic layouts easily (such as Labyrinth Zone Act 3), but also gives it the disadvantage of being limited in size.
 
+In the layout file, there's one byte per 128x128 tile to place on the map. The blocks are put together from left to right, top to bottom. Each horizontal row is 128 ($80) bytes long, and there are 16 rows each for the foreground and the background (32 total). The rows are interlaced between the foreground and the background, so that there are 128 bytes for the first row of the foreground, then 128 bytes for the first row of the background, then 128 bytes for the second row of the foreground, etc.
+
 # Art Tiles
 
 # Blocks
