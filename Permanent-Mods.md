@@ -6,14 +6,14 @@ This page will contain a list of guides for you to apply any of the various perm
 * [MD Debugger & Error Handler](./MD-Debugger-&-Error-Handler)
 * [Extending Sprite Limits](./Extending-Sprite-Limits)
 * [Ultra DMA Queue](./Ultra-DMA-Queue)
-* S2 BuildSprites
-* S2/3K DPLCs
+* [S2 BuildSprites](./S2-BuildSprites)
+* [S2 DPLCs](./S2-DPLCs)
 * [S3K+ Priority Manager](./S3K-Priority-Manager)
 * [S2/3K HUD Manager](./S2_3K-HUD-Manager)
 * S3K Rings Manager
 * S3K Object Manager
-* S3K Touch Response System
-* Subsprites in Sonic 1
+* [S3K Object Collision](S3K-Object-Collision)
+* [Subsprites](./Subsprites)
 
 # Design Changes
 * [Title Screen Adjustments](./Title-Screen-Adjustments)
