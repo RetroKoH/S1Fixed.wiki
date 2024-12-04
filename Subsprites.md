@@ -312,4 +312,10 @@ Once you are done, open SonLvl and insert an object with ID $10 into the start o
 # Converting Objects to the new system
 In the future, I'll be making specific guides for converting certain objects to this new system. Here's a list of the ones planned:
 * GHZ Bridge (Obj11)
-* GHZ Bridge (Obj11)
+* Swinging Platform Objects in GHZ, MZ, SLZ, and SBZ2 (Obj15)
+* Spiked Log Helix (Obj17)
+* Invincibility Stars
+* Eggman's Wrecking Ball (Obj48)
+* LZ Spiked Ball & Chain (Obj57)
+
+Each of these objects require multiple instances of the object to work together to render a multi-sprite construct. Condensing these down to anywhere from one to three objects not only saves object RAM, but greatly reduces the workload required to render the sprites required.
