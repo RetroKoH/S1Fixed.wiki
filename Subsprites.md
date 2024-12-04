@@ -308,3 +308,8 @@ OT_NoSubSprs:
 ```
 
 Once you are done, open SonLvl and insert an object with ID $10 into the start of your first level, and boot up your game. You should see it right away. If you don't, go back and see what you need to fix.
+
+# Converting Objects to the new system
+In the future, I'll be making specific guides for converting certain objects to this new system. Here's a list of the ones planned:
+* GHZ Bridge (Obj11)
+* GHZ Bridge (Obj11)
