@@ -1,6 +1,6 @@
 _(Credit: MarkeyJester, Kramlat/kram1024, Clownacy, RetroKoH)_  
 Source: [GitHub Repo](https://github.com/sonicretro/s1disasm/tree/ProjectSonic1TwoEight)  
-Commit: [3f2082a](https://github.com/RetroKoH/S1Fixed/commit/3f2082af12b8c088ce1cf3dc0badd5149288749a)
+Commit: [3f2082a](../commit/3f2082af12b8c088ce1cf3dc0badd5149288749a)
 
 S1Fixed uses the Sonic One: Two-Eight disassembly as a base. This means that level metatiles (chunks) are 128x128 pixels in size, as opposed to 256x256 pixels like in the original Sonic 1. What does this mean however? Put simply, here are the key differences:
 
