@@ -1,6 +1,6 @@
 _(Credit: flamewing, MarkeyJester, MainMemory)_  
 Sources: [GitHub Repo](https://github.com/flamewing/ultra-dma-queue), [Sonic Retro thread](https://forums.sonicretro.org/index.php?threads/optimizing-the-dma-queue.33275/)  
-Commit: [9260e33](https://github.com/RetroKoH/S1Fixed/commit/9260e337c9983b0b5bb93423093f48a9e0552c1f)
+Commit: [9260e33](../commit/9260e337c9983b0b5bb93423093f48a9e0552c1f)
 
 S1Fixed utilizes the Ultra DMA Queue by flamewing and MarkeyJester to better incorporate dynamic art loading throughout the game. An earlier commit in this repo utilizes a DMA Queue ported from Sonic 2 by Mercury. If you would rather keep things simple, you can follow [this commit (b445229)](https://github.com/RetroKoH/S1Fixed/commit/b4452299679480251c55d838dfb227b932e2b46a) to use that function. To instead use UltraDMAQueue, go to the GitHub Repo above for installation instructions and further details. The code in this repo is located at **_inc/DMA Queue.asm**.
 
@@ -24,7 +24,11 @@ dplcEntry macro tiles,offset
 +	endif
 	endm
 ```
-Then, in your DPLC files (For example: **_maps/Sonic - Dynamic Gfx Script.asm**), place `dplcTiles := Art_Sonic` (Art_Sonic being the name of the art file, change it according to the relevant art file) at the very top of the file, and place `dplcTiles := 0` at the very end of the file. With this modification, if any DPLCs cross a 128K boundary within the ROM, you'll get a message during assembly:  
+Then, in _sonic.asm_, find where you include your DPLC files. (For example: `include    "_maps/Sonic - Dynamic Gfx Script.asm"`), place `dplcTiles := Art_Sonic` (Art_Sonic being the name of the art file, change it according to the relevant art file) just before the include line, and place `dplcTiles := 0` just after the include line. Here is an example:
+```asm
+dplcTiles := Art_Sonic			; MainMemory 128k Boundary Check for DPLCs
+		include	"_maps/Sonic - DPLCs.asm"
+dplcTiles := 0				; 128k Boundary Check for DPLCs End
+```
+With this modification, if any DPLCs cross a 128K boundary within the ROM, you'll get a message during assembly:  
 `(e.g. "Warning: DPLC crosses 128K boundary! line: 705 start: $7C8 count: $10 overflow: $60")`
-
-**NOTE: You'll need to temporarily remove these lines from your DPLC file when loading them into Flex2 for editing.**
