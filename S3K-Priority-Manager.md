@@ -3,8 +3,8 @@ _(Adapted and built upon by RetroKoH and Devon)_
 S2 Guide Source: [Sonic 2 SCHG Page](https://info.sonicretro.org/SCHG_How-to:Port_S3K_Priority_Manager_into_Sonic_2)  
 Initial S1 Guide Source: [Sonic Retro thread](https://forums.sonicretro.org/index.php?posts/757917/)  
 Commits:
-* [37f23cd](https://github.com/RetroKoH/S1Fixed/commit/2a5ca764611b844008234d63b27b49bd014bfb8b) (Initial S3K Manager Commit)  
-* [730ce38](https://github.com/RetroKoH/S1Fixed/commit/730ce384dd6fd3723c4578a68aafa41dbcc9f5b7) (Upgraded S3K+ Manager Commit)
+* [37f23cd](../commit/2a5ca764611b844008234d63b27b49bd014bfb8b) (Initial S3K Manager Commit)  
+* [730ce38](../commit/730ce384dd6fd3723c4578a68aafa41dbcc9f5b7) (Upgraded S3K+ Manager Commit)
 
 
 **NOTE:** The initial commit incorrectly labels this as the Sonic 2 Priority Manager. Please disregard any such incorrect labeling on my part.
