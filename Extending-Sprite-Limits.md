@@ -1,6 +1,6 @@
 _(Original guide by MarkeyJester)_  
 Source: [SCHG Page](https://info.sonicretro.org/SCHG_How-to:Extend_the_Sonic_1_sprite_mappings_and_art_limit)  
-Commit: [3f958d1](https://github.com/RetroKoH/S1Fixed/commit/3f958d1169eb2f4caa79e39c3701bedeb14171f1)
+Commit: [3f958d1](../commit/3f958d1169eb2f4caa79e39c3701bedeb14171f1)
 
 While editing Sonic's sprites for Sonic 1, you may have noticed a few issues in-game when Sonic has more than a certain number of sprites. By default, Sonic 1 has a sprite map limit of 127 ($7F) sprites, and several parts of the game engine will prevent you from having more. This becomes problematic if you wish to add sprites for new abilities, or additional frames to make animations smoother. This guide shows you how to expand that limit.
 
