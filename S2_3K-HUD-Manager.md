@@ -1,6 +1,6 @@
 _(Original guide by RetroKoH)_  
 Source: See commits  
-Original Commit: [9faa731](https://github.com/RetroKoH/S1Fixed/commit/9faa731bcf25595d343835443c56f61afda45630)  
+Original Commit: [9faa731](../commit/9faa731bcf25595d343835443c56f61afda45630)  
 
 All 3 classic Sonic games make use of a Heads-Up Display (HUD) in order to inform the player of their Score, Time Elapsed, Ring Count, and Lives Count, all in real time, but did you know that Sonic 1 does this in a different manner than Sonic 2 or Sonic 3K? Sonic 1 uses a dedicated object to set up and manage the HUD, which occupies a slot in object RAM that could be used for something else, if we wanted/needed. It also takes up an object ID, which you probably don't want if you plan on adding many new objects to the game. First, we are going to remove the HUD object, then we will set up a new HUD builder function that will run in the game's sprite builder.
 
