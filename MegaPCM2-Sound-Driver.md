@@ -1,6 +1,6 @@
 _(Credit: Vladikcomper)_  
 Source: [GitHub Repo](https://github.com/vladikcomper/MegaPCM)  
-Commit: [333519b](https://github.com/RetroKoH/S1Fixed/commit/333519b9b346a935f8e30326340b12b9a0b81612)
+Commit: [333519b](../commit/333519b9b346a935f8e30326340b12b9a0b81612)
 
 # What is MegaPCM2?
 _Description from Vladikcomper's GitHub page linked above._  
