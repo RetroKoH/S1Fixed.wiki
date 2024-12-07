@@ -33,5 +33,6 @@ This page will contain a list of guides for you to apply any of the various perm
 * VRAM Rearrangements and Dynamic Loading
 * Optimized Title Cards
 * [Optimized CalcAngle](./Optimized-CalcAngle)
+* [Optimized LZ Deformation](./Optimized-LZ-Deformation)
 
 More to come!
