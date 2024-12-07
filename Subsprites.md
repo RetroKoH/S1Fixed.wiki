@@ -1,6 +1,6 @@
 _(Original guide by Devon)_  
 Source: [Sonic Retro thread](https://forums.sonicretro.org/index.php?threads/sub-sprites-in-sonic-1.38187/)  
-Original Commit: [ce5167d](https://github.com/RetroKoH/S1Fixed/commit/ce5167d939eeb35506b92030fcfa1e7820114e8a)  
+Original Commit: [ce5167d](../commit/ce5167d939eeb35506b92030fcfa1e7820114e8a)  
 
 The purpose of this tutorial is to backport the sub-sprite (or 'child sprite') functionality to Sonic 1. Tutorials for converting actual objects to this new system will be covered separately.
 
