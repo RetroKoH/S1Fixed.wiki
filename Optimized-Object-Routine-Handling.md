@@ -1,6 +1,6 @@
 _(Credit: lavagaming1, RetroKoH)_  
 Source: See commits  
-Commits: [964a637](./commit/964a637ba0b8ace5bc9720d48bbae6a785892c26)
+Commits: [964a637](../commit/964a637ba0b8ace5bc9720d48bbae6a785892c26)
 
 # Optimal Routine Handler (Two Routines)
 As you may know if you are familiar with an object's Object Status Table, OST byte $24 is used as a routine counter. This routine counter is used at or near the start of an object's code as a form of program control, letting the game know how the object should be utilized at a given moment. Because this routine checking process runs once per frame, every frame, for every single object loaded in RAM that uses routines, having an inefficient process can eat tons of cycles. We can provide quite the optimization if we were to fix this up a bit. But how do we do that? Well, let's look at the GHZ Purple Rock as an example:
