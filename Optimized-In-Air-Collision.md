@@ -1,6 +1,6 @@
 _(Original Guide by Devon)_  
 Source: [Sonic Retro thread](https://forums.sonicretro.org/index.php?threads/some-changes-fixes-for-sonic-1.29751/page-8#post-1061060)  
-Commit: [2a5ca76](https://github.com/RetroKoH/S1Fixed/commit/2a5ca764611b844008234d63b27b49bd014bfb8b)
+Commit: [2a5ca76](../commit/2a5ca764611b844008234d63b27b49bd014bfb8b)
 
 This change is one that came about from a discussion Devon and myself had regarding in-air terrain detection, and the way it was handled in **Orbinaut Framework** on Game Maker. He noted that it completely omitted any manner of angle calculation, and subsequently realized that the same behavior could be applied to the actual Sonic engine. This guide, written by him and edited by myself, is based on his findings and developments.
 
