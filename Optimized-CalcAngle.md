@@ -1,6 +1,6 @@
 _(Original Guide by Devon)_  
 Source: [MDDC thread](https://board.mddc.dev/threads/optimized-calcangle-atan2-function.75/#post-446)  
-Commit: [6683d64](https://github.com/RetroKoH/S1Fixed/commit/6683d64dbc4dae32b62fc254824787017e9162ea)
+Commit: [6683d64](../commit/6683d64dbc4dae32b62fc254824787017e9162ea)
 
 Devon provided an optimized version of **CalcAngle** that I first saw used in the WoolooEngine, and have since implemented into S1Fixed. Devon provides some insight into the development of this function at the source thread linked above, but here is the code that you'll want to insert into __incObj/sub CalcAngle_, replacing all prior contents:
 
