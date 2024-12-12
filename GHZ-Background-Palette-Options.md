@@ -1,6 +1,6 @@
 _(Original guide by RetroKoH)_  
 Source: See commits  
-Original Commit: [e4281dc](https://github.com/RetroKoH/S1Fixed/commit/e4281dcdef4b02b49aaa92a31aebbeb10699b15e)  
+Original Commit: [e4281dc](../commit/e4281dcdef4b02b49aaa92a31aebbeb10699b15e)  
 This mod can be toggled in S1Fixed by setting **GHZForeverPal** to 0 or 1.
 
 This is a simple mod that changes the background color entry for Green Hill Zone's palette. This change is based on the Sonic 1 (2013) mod Sonic 1 Forever. Here are both palettes as shown in SonLvl:
