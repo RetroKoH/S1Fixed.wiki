@@ -1,6 +1,6 @@
 _(Original guide by RetroKoH)_  
 Source: [Sonic Retro thread](https://forums.sonicretro.org/index.php?posts/702542/)  
-Commit: [2cea14f](https://github.com/RetroKoH/S1Fixed/commit/2cea14f512b69495114712e487927d98ef63a220)  
+Commit: [2cea14f](../commit/2cea14f512b69495114712e487927d98ef63a220)  
 This mod can be toggled in S1Fixed by setting **ObjectsFreeze** to 0 or 1.
 
 So, in every classic Sonic game except for Sonic CD, enemies and objects freeze in place when Sonic dies, but in Sonic CD, they don't! Frankly, I like that they don't. If you do too, let's make that change!
