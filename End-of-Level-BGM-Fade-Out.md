@@ -1,6 +1,6 @@
 _(Original guide by RetroKoH)_  
 Source: See commits  
-Original Commit: [f1283cb](https://github.com/RetroKoH/S1Fixed/commit/f1283cbda9406afe4ab87c9de37667ffbeae8b3c)  
+Original Commit: [f1283cb](../commit/f1283cbda9406afe4ab87c9de37667ffbeae8b3c)  
 This mod can be toggled in S1Fixed by setting **EndLevelFadeMusic** to 0 or 1.
 
 In the Sonic remakes, the level music would fade out as the level ended. This was not in the original games, despite the fact that it is possible, and is quite easy to do! This is a really small change compared to the originals, but if you want to apply this change, here's how you do it!
