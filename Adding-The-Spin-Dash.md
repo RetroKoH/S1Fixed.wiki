@@ -102,9 +102,9 @@ Sonic_UpdateSpindash:
 		; Notably, the faster Sonic goes, the less the camera lags.
 		; This is seemingly to prevent Sonic from going off-screen.
 		move.b	obInertia(a0),d0
-		subq.b	#8,d0	; $800 is the lowest spin dash speed
+		subq.b	#8,d0			; $800 is the lowest spin dash speed
 		add.b	d0,d0
-		andi.b	#$1F,d0 ; unnecessary: none of the removed bits are ever set in the first place
+		andi.b	#$1F,d0
 		neg.w	d0
 		addi.b	#$20,d0
 		move.b	d0,($FFFFEED0).w	; camera lag value in RAM
@@ -167,6 +167,6 @@ loc_1AD8C:
 		bsr.w	Sonic_LevelBound
 		bra.w	Sonic_AnglePos
 ```
-We've made adaptations to the code to take into account naming conventions, as well as certain aspects that aren't present in Sonic 1, such as Super Sonic (though you can re-add them with the SuperMod). With that, let's give this a try:  
+This code is quite similar to that of Sonic 2, though we've made adaptations to the code to take into account naming conventions, as well as certain aspects that aren't present in Sonic 1, such as Super Sonic (though you can re-add them with the SuperMod). With that, let's give this a try:  
 ![image](https://github.com/user-attachments/assets/8f6df0dc-7fda-4726-aeaa-8eccff516ab0)  
 It works! The rolling sound works fine for now, and the animation looks similar to the CD Spin Dash. Now, while this is ok, there are a few bugs that we have to resolve.
