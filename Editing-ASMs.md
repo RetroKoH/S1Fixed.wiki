@@ -13,7 +13,7 @@ _Variables.asm_ - Here are labels that represent RAM addresses used by the game.
 __screens_ - This folder contains code for every screen mode in the game.  
 __player_ - This folder contains nearly all code pertaining to Sonic and/or any other playable character(s) that may exist in the disassembly, along with relevant subroutines.  
 __incObj_ - This folder contains object code for every non-player object in the game, along with a vast majority of the subroutines they call upon.  
-_inc_ - This is a miscellaneous folder containing important code and data that doesn't really fit into the other folders.  
+__inc_ - This is a miscellaneous folder containing important code and data that doesn't really fit into the other folders.  
 __maps_ - This folder contains sprite map files. Because S1Fixed uses MainMemory's MapMacros, these can be edited with relative ease, straight from the text file, though you are still encouraged to use Flex2 for such a task.  
 __anims_ - This folder contains animation scripts used by various objects in the game. These need to be edited via text, as there is currently no dedicated animation editor available.
 
