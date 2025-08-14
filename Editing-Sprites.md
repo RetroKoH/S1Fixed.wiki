@@ -14,4 +14,5 @@ Each mapping is 5 bytes long, taking the form `TTTT TTTT 0000 WWHH PCCY XAAA AAA
 * X is the x-flip-flag. If X is set, the mapping will be flipped horizontally.  
 * Y is the y-flip-flag. If Y is set, the mapping will be flipped vertically.  
 * AAA AAAA AAAA is the tile index.  
+
 The VRAM offset specified in an object's SST will be added to the PCCY XAAA AAAA AAAA word.
