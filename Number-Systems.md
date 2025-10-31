@@ -1,7 +1,15 @@
-Whether modifying .asm text files or binary files (Either with a hex editor or a specialized tool), it's important to have at least a basic understanding of how number systems work. We all use at least one number system in our daily life: decimal! Even though computers don't use decimal, understanding how decimal works will help us understand the other number systems that we'll need to use.
+When you’re working with assembly files or binary data in a hex editor, it really helps to understand how number systems work. Don’t worry though, it’s not as scary as it sounds! We already use one number system every day: decimal (**base 10**). Computers don’t use decimal, but knowing how it works makes it easier to understand the systems that computers do use.
 
-Every number system uses what's called a number base, the number of possible values that one digit can use to represent part of a number. Each of the number systems covered below use a different number base, each for a different, equally important reason. For each number system, we use this equation to understand the value of a digit in a given number, like so:  
-```Value * Base^Place```  
+Every number system is built on a **base**. The **base** tells you how many unique digits the system has.
+* **Decimal** has 10 digits (0–9).  
+* **Binary** has 2 digits (0 and 1).  
+* **Hexadecimal** has 16 digits (0–9 and A–F).
+
+In every number system, the value of a number comes from multiplying each digit by the base raised to its position (starting from 0 on the right).  
+
+Here is the equation: ```Value * Base^Place```  
+and is an example:  
+```345 = (3 * 10²) + (4 * 10¹) + (5 * 10⁰)```  
 **Note that the first place (far-right digit) is place 0.**
 
 ***
