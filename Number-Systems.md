@@ -8,14 +8,25 @@ Every number system is built on a **base**. The **base** tells you how many uniq
 In every number system, the value of a number comes from multiplying each digit by the base raised to its position (starting from 0 on the right).  
 
 Here is the equation: ```Value * Base^Place```  
-and is an example:  
+and here is an example:  
 ```345 = (3 * 10²) + (4 * 10¹) + (5 * 10⁰)```  
 **Note that the first place (far-right digit) is place 0.**
 
 ***
 
 * **Decimal (Base 10)**
-This is the standard number system that people use every day to denote integer (11) and non-integer (8.5) numbers. With a number base of 10, there are 10 possible values that every digit in a number could possibly be. These are: 0, 1, 2, 3, 4, 5, 6, 7, 8, and 9. When we begin counting from 0, we add 1 to our number, only counting with a single digit until we reach 9. Once we reach 9, and try to add one more, the 9 loops back to 0, and the value carries over to the next digit to the left. This means that `09` becomes `10`. This pattern is always carried out as higher numbers are attained. Using the above noted formula, let's figure out the value of the given number 4,631:  
+The decimal system is the number system we all use every day. It’s how we write both whole numbers (like 11) and fractions (like 8.5).  
+Decimal is called base 10 because each digit uses one of 10 unique values:  
+0, 1, 2, 3, 4, 5, 6, 7, 8, 9.  
+
+Here’s how counting works in decimal:  
+* We start at 0 and go up one number at a time.  
+* Once we reach 9, we’ve run out of single numbers.  
+* Adding 1 more makes the 9 “roll over” to 0, and we carry 1 to the next place on the left.  
+* Now that we have a two-digit number `10`, we continue onward.
+* That’s why after 9 comes 10, after 19 comes 20, after 99 comes 100, and so on.
+
+Using the previously noted formula, let's figure out the value of the given number 4,631:  
 ```
 (4 * 10^3) + (6 * 10^2) + (3 * 10^1) + (1 * 10^0)
 (4 * 1000) + (6 * 100) + (3 * 10) + (1 * 1)
