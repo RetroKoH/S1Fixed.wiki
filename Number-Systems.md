@@ -35,11 +35,17 @@ Let’s break down the number **4,631** using our equation:
 ```
 So the number 4,631 is really just a sum of each digit multiplied by its place value. Pretty straightforward, right? Good, because binary and hexadecimal follow the same exact rules, only with different bases.
 
-
 ***
 
 # Binary (Base 2)
-This is the number system used by all computers, old and new, simple and complex. In this system, the digits are referred to as "bits". With a number base of 2, there are only 2 possible values that a bit could be: 0 or 1; on or off. Many of the instructions used in M68K assembly, namely those that perform bitwise operations such as AND, OR, and bit-shifting, require an understanding of the binary system. Let's pull a number from the Sonic 1 disassembly and figure out its decimal equivalent using our formula. We'll handle a small one: %0111 1111. We can omit the far-left 0 for this exercise.
+The binary system is the language of all computers, old or new, simple or complex.  
+
+Binary is called **base 2** because it only has two possible digits:  
+```0 and 1```.  
+Each binary digit is called a **bit**, and you can think of bits like little light switches: **on** (1) or **off** (0).  
+Computers use billions of these on/off switches to store and process information.  
+
+Just like decimal uses powers of 10, binary uses powers of 2. Each place in a binary number represents a power of 2, starting from the rightmost digit (place 0). Let's try to break down a small number that I pulled from the Sonic 1 disassembly: %0111 1111. We can ignore the leading zero.
 ```
 (1 * 2^6) + (1 * 2^5) + (1 * 2^4) + (1 * 2^3) + (1 * 2^2) + (1 * 2^1) + (1 * 2^0)
 (1 * 64) + (1 * 32) + (1 * 16) + (1 * 8) + (1 * 4) + (1 * 2) + (1 * 1)
@@ -50,9 +56,47 @@ As you can see with just this example, even small binary numbers can become long
 ***
 
 # Hexadecimal (Base 16)
-Hexadecimal is a number system with a number base of 16, meaning that each digit has one of 16 possible values: 0-9, followed by the letters A, B, C, D, E, and F, each representing the numbers 10 through 15. The big advantage of using hexadecimal is that larger numbers can be represented with smaller values.
+The hexadecimal number system (or **hex**, for short) is the programmer’s middle ground for working with binary.
+
+Hex is called **base 16** because each digit uses one of 16 unique values:  
+```0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F.```  
+Here, the letters represent values beyond 9:
+* A = 10
+* B = 11
+* C = 12
+* D = 13
+* E = 14
+* F = 15
+After F, the hex value `10` is equal to 16.
+
+Just like decimal uses powers of 10 and binary uses powers of 2, hex uses powers of 16. For example, let’s break down the hex number 2F:  
+```
+(2 * 16^1) + (F * 16^0)
+(2 * 16) + (15 * 1)
+32 + 15 = 47
+```
+As you can see, 2F in hex = 47 in decimal. Remember that hex character `F` = 15, hence why we used that number.
 
 ***
+
+# Why use Hex?
+There are multiple reasons why we use hex in programming:  
+* **Compact**: One hex digit equals 4 binary digits:
+    * Example: 1111₂ = F₁₆ .
+* **Readable**: Instead of writing 11111111₂ , you can just write FF₁₆ .
+    * both of these values are equal to 255 in decimal.
+* **Practical**: Memory addresses, machine code, and even web colors use hex because it’s short and maps directly to binary.
+
+Here is a real-world example. Open any image editing tool (for example, Paint). Select the color picker, and opt for a custom color. Most apps nowadays will include a hex readout along with the color wheel, that looks something like this: `#FF0000`. In this case, the first two hex digits are for red (RR), the second pair of digits are for green (GG), and the last two digits are for blue (BB). This means that the color is (255,0,0), or pure red!
+
+You'll see more than your fair share of hex values in S1Fixed, or in any Sonic disassembly for that matter. Hex values will be denoted with a `$` symbol like so:
+```asm
+	move.w	#$64,d0		; moves 100 to register d0
+```
+The `#` indicates that it is a number, and `$` indicates that it is hex. Without `$`, the computer would think we wanted to move 64 to register d0, instead of 100. That would likely cause problems!
+
+***
+Here is an image reference of the three number systems, and how they relate to one another.
 
 Image Credit: [TechTarget](https://www.techtarget.com/whatis/definition/hexadecimal)
 ![Number Systems](https://cdn.ttgtmedia.com/rms/onlineimages/binary_vs_decimal_vs_hexadecimal_numbering-f.png)
