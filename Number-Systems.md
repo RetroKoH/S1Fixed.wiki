@@ -14,7 +14,7 @@ and here is an example:
 
 ***
 
-* **Decimal (Base 10)**
+# Decimal (Base 10)
 The decimal system is the number system we all use every day. It’s how we write both whole numbers (like 11) and fractions (like 8.5).  
 Decimal is called base 10 because each digit uses one of 10 unique values:  
 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.  
@@ -36,7 +36,7 @@ So far, this should be pretty self-explanatory. If so, good, because it's about 
 
 ***
 
-* **Binary (Base 2)**
+# Binary (Base 2)
 This is the number system used by all computers, old and new, simple and complex. In this system, the digits are referred to as "bits". With a number base of 2, there are only 2 possible values that a bit could be: 0 or 1; on or off. Many of the instructions used in M68K assembly, namely those that perform bitwise operations such as AND, OR, and bit-shifting, require an understanding of the binary system. Let's pull a number from the Sonic 1 disassembly and figure out its decimal equivalent using our formula. We'll handle a small one: %0111 1111. We can omit the far-left 0 for this exercise.
 ```
 (1 * 2^6) + (1 * 2^5) + (1 * 2^4) + (1 * 2^3) + (1 * 2^2) + (1 * 2^1) + (1 * 2^0)
@@ -47,7 +47,7 @@ As you can see with just this example, even small binary numbers can become long
 
 ***
 
-* **Hexadecimal (Base 16)**
+# Hexadecimal (Base 16)
 Hexadecimal is a number system with a number base of 16, meaning that each digit has one of 16 possible values: 0-9, followed by the letters A, B, C, D, E, and F, each representing the numbers 10 through 15. The big advantage of using hexadecimal is that larger numbers can be represented with smaller values.
 
 ***
