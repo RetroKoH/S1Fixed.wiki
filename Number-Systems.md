@@ -6,18 +6,17 @@ Every number system is built on a **base**. The **base** tells you how many uniq
 * **Hexadecimal** has 16 digits (0–9 and A–F).
 
 In every number system, the value of a number comes from multiplying each digit by the base raised to its position (starting from 0 on the right).  
-
 Here is the equation: ```Value * Base^Place```  
-and here is an example:  
-```345 = (3 * 10²) + (4 * 10¹) + (5 * 10⁰)```  
-**Note that the first place (far-right digit) is place 0.**
+
+Examples of this will be shown in each section below.
 
 ***
 
 # Decimal (Base 10)
 The decimal system is the number system we all use every day. It’s how we write both whole numbers (like 11) and fractions (like 8.5).  
-Decimal is called base 10 because each digit uses one of 10 unique values:  
-0, 1, 2, 3, 4, 5, 6, 7, 8, 9.  
+
+Decimal is called **base 10** because each digit uses one of 10 unique values:  
+```0, 1, 2, 3, 4, 5, 6, 7, 8, 9.```  
 
 Here’s how counting works in decimal:  
 * We start at 0 and go up one number at a time.  
@@ -26,13 +25,16 @@ Here’s how counting works in decimal:
 * Now that we have a two-digit number `10`, we continue onward.
 * That’s why after 9 comes 10, after 19 comes 20, after 99 comes 100, and so on.
 
-Using the previously noted formula, let's figure out the value of the given number 4,631:  
+Each digit’s value depends on its position (or place) in the number. The rightmost digit is in the “ones” place, the next is the “tens” place, then “hundreds,” and so on. Mathematically, each place is a power of 10.  
+
+Let’s break down the number **4,631** using our equation:  
 ```
 (4 * 10^3) + (6 * 10^2) + (3 * 10^1) + (1 * 10^0)
 (4 * 1000) + (6 * 100) + (3 * 10) + (1 * 1)
 4000 + 600 + 30 + 1 = 4631
 ```
-So far, this should be pretty self-explanatory. If so, good, because it's about to get a little more complicated.
+So the number 4,631 is really just a sum of each digit multiplied by its place value. Pretty straightforward, right? Good, because binary and hexadecimal follow the same exact rules, only with different bases.
+
 
 ***
 
