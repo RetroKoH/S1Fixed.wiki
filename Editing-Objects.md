@@ -1,29 +1,92 @@
-Objects in Sonic 1 are pretty straight-forward to modify once you get the hang of ASM editing. In stock Sonic 1, Object RAM starts at $FFFFD000, and each object consists of $40 (64) bytes of RAM. This guide will introduce you to the basics of where to find objects, and how to understand the basics of how they work.
+Objects in Sonic 1 are pretty straight-forward to modify once you get the hang of ASM editing. Object RAM starts at $FFFFD000, and each object consists of $40 (64) bytes of RAM. This guide will introduce you to the basics of where to find objects, and how to understand the basics of how they work.
 
 # Object Pointers
-A file containing a list of pointers to every single object in the game can be found in __inc/Object Pointers.asm_. Each object is tied to a single-byte index number ranging from 00-FF (though only $8C indices are used in stock Sonic 1). If you are editing the base game, it's important to note that the following object ID values are either unused, point to objects that can be removed, or point to objects that go unused in the final game. These pointers can be used for new objects that you may either want to create on your own, or port over from other games.  
-| Index Number  | Notes |
-| ------------- | ------------- |
-| 02 | Unused (Used for Tails in later games)  |
-| 03 | Unused (Used for the Collision Swapper in later games, and in One Two-Eight)  |
-| 04 | Unused |
-| 04 | Unused |
-| 04 | Unused |
-| 04 | Unused |
-| 10 | Unused (Used in the prototype for animation testing. Only an `rts` in the final. |
-| 19 | Unused (Used in the prototype for the GHZ Checkered Ball. Only an `rts` in the final. |
-| 1D | "Magic Switch" (Unused in the final game) |
-| 21 | HUD (If using the HUD Manager, you can remove this) |
-| 24 | Buzz Bomber Missile Explosion (Unused in the final game) |
-| 25 | Rings (If you are using a Rings Manager and plan to remove Debug Mode, this object is not needed) |
-| 29 | Points (If you want to free VRAM or even remove score, you can replace this object) |
-| 3F | Boss/Bomb Explosion (This could be a subtype of the standard explosion if you need an object index) |
-| 45 | Sideways Stomper (Unused in the final game) |
-| 4A | Special Stage Entry Effect (Unused in the final game) |
-| 4F | Unused (Used in the prototype for the Splats badnik. Only an `rts` in the final. |
-| 7C | Giant Ring Flash (This could be integrated into the Giant Ring object (Obj4B) if you need an object index) |
+A file containing a list of pointers to every single object in the game can be found in __inc/Object Pointers.asm_. Each object is tied to a single-byte index number ranging from 00-FF. It's important to note that not every object ID value is used, and some point to objects that go unused in the built game. These pointers can be used for new objects that you may either want to create on your own, or port over from other games.
 
-There may be others. I'll update this list as I go on.
+**This object list is for S1Fixed. A note regarding stock Sonic 1 will be made as well.**  
+
+| Index Number  | Object Name | Notes |
+| ------------- | --------------- | ----- |
+| 01 | SonicPlayer | ... |
+| 02 | Unused | This ID slot is used for Tails in Sonic 2. |
+| 03 | Path Swapper | ID slot unused in stock S1. In later games, 03 is also the Path Swapper object. |
+| 04 | Auto Roll Tag | ID slot unused in stock S1. This object was back-ported from Sonic 2. |
+| 05 | Unused | ... |
+| 06 | Special Stage Cursor | This is a new object used in the new Special Stage Debug feature. |
+| 07 | Dust Effects | This object was back-ported from Sonic 2.  |
+| 08 | Water Splash | ... |
+| 09 | Special Stage Sonic | ... |
+| 0A | Drown Countdown | This object currently has a (rare) bug in S1Fixed that leads to a crash. |
+| 0B | LZ Breakable Pole | ... |
+| 0C | LZ Flapping Door | This object has been modified to work correctly from both sides (Credit: Hivebrain) |
+| 0D | Signpost | This object has seen significant changes, including dynamic art loading. |
+| 0E | Title Screen Sonic | This object now uses dynamic art loading. |
+| 0F | Press Start/TM | The sprite blocker has been improved (Kilo), and a menu routine has been added for SaveProgressMod. |
+| 10 | Subsprite Test | Created by Devon to demonstrate the subsprites system. |
+| 11 | GHZ Bridge | This object now uses subsprites, like its Sonic 2 variant. |
+| 12 | SYZ Light | This object now uses sync animations, and will be amalgamated with the Scenery object in the future. |
+| 13 | Fireball Maker | ... |
+| 14 | Fireball | This object has been slightly optimized by Hivebrain. |
+| 15 | Swinging Platforms | RAM usage has been altered slightly to accomodate the changes made to Obj48. |
+| 16 | LZ Harpoon | This object has been reworked by Hivebrain and RetroKoH for increased functionality. |
+| 17 | Spiked Log Helix | This object has been reworked by RetroKoH to use subsprites. Increased functionality is planned. |
+| 18 | Platforms | ... |
+| 19 | GHZ Giant Ball | Absent in the final game; Restored from the prototype. Still incomplete. |
+| 1A | Collapsing Ledge | This object has been optimized by RetroKoH. Shares some functionality with Obj53. |
+| 1B | Water Surface | This object will see improvements, along with alternate sprites in a mod. |
+| 1C | Scenery | This object displays the GHZ Bridge stump and the SLZ Cannon. The SYZ Light and LZ Wheel will be incorporated into this object. |
+| 1D | "Magic Switch" | (Unused in the final game) |
+| 1E | Ball Hog badnik | The prototype version will be restored. |
+| 1F | Crabmeat badnik | ... |
+| 20 | Ball Hog's Cannonball | A variant will be added for the prototype Ball Hog. |
+| 21 | Invincibility Stars | This ID slot was originally for the HUD. It's now for the inv. stars, which habe been split from the Shield object, and given dynamic art loading AND subsprite functionality. |
+| 22 | Buzz Bomber badnik | ... |
+| 23 | Buzz Bomber Missile | ... |
+| 24 | Buzz Bomber Missile Explosion | Unused in the final game, will be re-implemented as a mod. |
+| 25 | Rings | Due to the Rings Manager, this object is Debug-exclusive. Users planning to remove Debug Mode   can replace this object. |
+| 26 | Monitor | Solidity improvements by RetroKoH. Further improvements to be made. |
+| 27 | Item Explosion | ... |
+| 28 | Animals | Additions and Improvements to this object are planned. |
+| 29 | Points | If you want to free VRAM or even remove score, you can remove/replace this object. |
+| 2A | SBZ Small Door | ... |
+| 2B | Chopper Badnik | ... |
+| 2C | Jaws Badnik | ... |
+| 2D | Burrobot badnik | ... |
+| 2E | Monitor Contents | This object has seen improvements and additions by RetroKoH. |
+| 2F | MZ Large Grassy Platforms | ... |
+| 30 | MZ Green Glass Blocks | This object currently has a minor priority bug. |
+| 31 | Chained Stompers | This object currently has one minor visual bug with the longest variant. |
+| 32 | Button | This object will see improved functionality (Credit: Malachi) |
+| 33 | Pushable Blocks | ... |
+| 34 | Title Cards | This object interferes less with level art due to improved art loading. (Credit: Kilo, TheBlad768, RetroKoH) |
+| 35 | Burning Grass | ... |
+| 36 | Spikes | This object will see enhancements in the future. |
+| 37 | Lost Rings | This object has seen a massive overhaul from numerous editors, and now includes magnetic and badnik functionality. |
+| 38 | Shield(s) | This object now loads its art dynamically, and can include all Sonic 3K shields. |
+| 39 | GAME OVER | This object has received minor improvements and a minor bugfix (Credit: RetroKoH) |
+| 3A | Got Through Card | This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
+| 3B | Purple Rock | This object will receive push and break functionality in the future. |
+| 3C | Smashable Wall | This object has been slightly optimized, and breaks for Flame Shields and Super Sonic. |
+| 3D | Green Hill Boss | Code cleanup and dynamic art incoming. |
+| 3E | Prison Capsule | ... |
+| 3F | Boss/Bomb Explosion | This could be a subtype of Obj27 if you need an object index. |
+| 40 | Moto Bug badnik | This object might(?) receive a new subtype in the future. |
+| 41 | Springs | Air Collision for side springs will be added as a mod. Diagonal Springs MIGHT be added. |
+| 42 | Newtron badnik | Green badnik will be fixed so that it can reappear. |
+| 43 | Roller badnik | ... |
+| 44 | GHZ Edge Walls | ... |
+| 45 | MZ Sideways Stompers | Absent in the final game; Restored from leftover code. Still incomplete. |
+| 46 | MZ Bricks | Slight improvements will be made to their falling movement to remove popping. |
+| 47 | SYZ Bumper | ... |
+| 48 | Eggman's Swinging Ball | The ball now rotates as it swings (Credit: RetroKoH). |
+| 49 | Waterfall Sound | ... |
+| 4A | Special Stage Entry Effect | Unused in the final game. |
+| 4B | Giant Ring | This object now includes the Flash as a routine, and loads art dynamically. |
+| 4C | MZ Lava Geyser | ... |
+| 4D | MZ Lava Fall | ... |
+| 4E | MZ Wall of Lava | This will be improved upon. |
+| 4F | Splats Badnik | Absent in the final game; Restored from the prototype. Still incomplete. |
+
 
 # Object Status Table (Object RAM)
 Every object in RAM in stock Sonic 1 (and S1Fixed) consists of $40 (64) bytes of data. Each byte serves a different purpose as it relates to how the object functions in the game. Some of the bytes' purposes are identical across all objects, while others are not. Many objects also have a slew of "scratch RAM" that you can make use of to add greater functionality to them.
