@@ -32,7 +32,7 @@ A file containing a list of pointers to every single object in the game can be f
 | 17 | Spiked Log Helix | This object has been reworked by RetroKoH to use subsprites. Increased functionality is planned. |
 | 18 | Platforms | ... |
 | 19 | GHZ Giant Ball | Absent in the final game; Restored from the prototype. Still incomplete. |
-| 1A | Collapsing Ledge | This object has been optimized by RetroKoH. Shares some functionality with Obj53. |
+| 1A | Collapsing Ledge | Optimized by RetroKoH. Shares some functionality with Obj53. |
 | 1B | Water Surface | This object will see improvements, along with alternate sprites in a mod. |
 | 1C | Scenery | This object displays the GHZ Bridge stump and the SLZ Cannon. The SYZ Light and LZ Wheel will be incorporated into this object. |
 | 1D | "Magic Switch" | (Unused in the final game) |
@@ -67,7 +67,7 @@ A file containing a list of pointers to every single object in the game can be f
 | 3A | Got Through Card | This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
 | 3B | Purple Rock | This object will receive push and break functionality in the future. |
 | 3C | Smashable Wall | This object has been slightly optimized, and breaks for Flame Shields and Super Sonic. |
-| 3D | Green Hill Boss | Code cleanup and dynamic art incoming. |
+| 3D | Boss - Green Hill Zone | Code cleanup and dynamic art incoming. |
 | 3E | Prison Capsule | ... |
 | 3F | Boss/Bomb Explosion | This could be a subtype of Obj27 if you need an object index. |
 | 40 | Moto Bug badnik | This object might(?) receive a new subtype in the future. |
@@ -86,7 +86,70 @@ A file containing a list of pointers to every single object in the game can be f
 | 4D | MZ Lava Fall | ... |
 | 4E | MZ Wall of Lava | This will be improved upon. |
 | 4F | Splats Badnik | Absent in the final game; Restored from the prototype. Still incomplete. |
-
+| 50 | Yadrin badnik | ... |
+| 51 | Smashable Green Block | Smashing has been optimized. |
+| 52 | Moving Blocks (MZ, LZ, SBZ) | ... |
+| 53 | Collapsing Floors (MZ, SLZ, SBZ) | Optimized by RetroKoH. Shares some functionality with Obj1A. |
+| 54 | Lava Tag | I might make an alternate version of this object that triggers death. |
+| 55 | Basaran badnik | ... |
+| 56 | Floating Blocks (SYZ/SLZ) and Doors (LZ) | I might split this into different objects. |
+| 57 | Spiked Ball and Chain (SYZ and LZ) | ... |
+| 58 | SYZ Big Spiked Ball | ... |
+| 59 | SLZ Elevator | ... |
+| 5A | SLZ Circular Platforms | ... |
+| 5B | SLZ Staircase Blocks | ... |
+| 5C | SLZ Pylon | ... |
+| 5D | SLZ Fan | ... |
+| 5E | SLZ Seesaw | ... |
+| 5F | Bomb badnik | Shrapnel spawning optimized by RetroKoH. |
+| 60 | Orbinaut badnik | ... |
+| 61 | LZ Blocks | ... |
+| 62 | LZ Gargoyle & Fireball | ... |
+| 63 | LZ Conveyor Platforms | Might make the wheel a Scenery subtype. |
+| 64 | Bubbler & Air Bubbles | ... |
+| 65 | LZ Waterfalls | ... |
+| 66 | SBZ Rotating Junction | ... |
+| 67 | SBZ Convex Wheel (Running Disc) | ... |
+| 68 | SBZ Conveyor Belt | ... |
+| 69 | SBZ Spinning Platforms | ... |
+| 6A | SBZ Buzzsaws | ... |
+| 6B | SBZ Stomper and Door | ... |
+| 6C | SBZ Vanishing Platforms | ... |
+| 6D | SBZ Flamethrower | ... |
+| 6E | SBZ Electric Orb | ... |
+| 6F | SBZ Spinning Conveyor Platforms | ... |
+| 70 | SBZ Girder | ... |
+| 71 | Invisible Solid Barrier | ... |
+| 72 | SBZ Teleporter | ... |
+| 73 | Boss - Marble Zone | Code cleanup and dynamic art incoming. |
+| 74 | Marble Boss Fire | ... |
+| 75 | Boss - Spring Yard Zone | Code cleanup and dynamic art incoming. |
+| 76 | Spring Yard Boss Blocks | ... |
+| 77 | Boss - Labyrinth Zone | Code cleanup and dynamic art incoming. |
+| 78 | Caterkiller badnik | Collision bugs fixed |
+| 79 | Lamppost | ... |
+| 7A | Boss - Star Light Zone | Code cleanup and dynamic art incoming. |
+| 7B | Star Light Boss Spikeballs | ... |
+| 7C | Ring Flash | This object has been integrated into Obj4B, and no longer exists. |
+| 7D | Hidden Bonus Flags | ... |
+| 7E | Special Stage Results | ... |
+| 7F | SS Results Chaos Emeralds | Could this be subsprites of Obj7E? |
+| 80 | Continue Screen Elements | ... |
+| 81 | Continue Screen Sonic | Add alternate Peelout version if the move is enabled. |
+| 82 | SBZ2 Eggman | ... |
+| 83 | SBZ2 Eggman's Crumbling Floor | ... |
+| 84 | Final Boss Cylinders | ... |
+| 85 | Boss - Final | Code cleanup and dynamic art incoming. |
+| 86 | Final Boss Plasma Launcher | ... |
+| 87 | Ending Sonic | ... |
+| 88 | Ending Emeralds | ... |
+| 89 | Ending Logo | ... |
+| 8A | Credits Text | This will be removed in favor of either Enigma mappings or ASCII text. |
+| 8B | Post-Credits Eggman | ... |
+| 8C | Post-Credits Emeralds | ... |
+| 8D | Super Sonic Stars | Backported from Sonic 2 |
+| 8E | After-Images | Backported from S3K |
+| 8F | Goggles | In-progress restoration. |
 
 # Object Status Table (Object RAM)
 Every object in RAM in stock Sonic 1 (and S1Fixed) consists of $40 (64) bytes of data. Each byte serves a different purpose as it relates to how the object functions in the game. Some of the bytes' purposes are identical across all objects, while others are not. Many objects also have a slew of "scratch RAM" that you can make use of to add greater functionality to them.
