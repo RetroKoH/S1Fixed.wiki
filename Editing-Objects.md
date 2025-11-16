@@ -7,7 +7,7 @@ A file containing a list of pointers to every single object in the game can be f
 
 | Index Number  | Object Name | Notes |
 | ------------- | --------------- | ----- |
-| 01 | SonicPlayer | ... |
+| 01 | Sonic | ... |
 | 02 | Unused | This ID slot is used for Tails in Sonic 2. |
 | 03 | Path Swapper | ID slot unused in stock S1. In later games, 03 is also the Path Swapper object. |
 | 04 | Auto Roll Tag | ID slot unused in stock S1. This object was back-ported from Sonic 2. |
