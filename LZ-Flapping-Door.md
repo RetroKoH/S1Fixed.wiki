@@ -1,3 +1,5 @@
+<img width="320" height="240" alt="S1Fixed_000" src="https://github.com/user-attachments/assets/6d568aa7-100c-43a8-9f96-e4b35ff61e8e" />
+
 The Flapping Door is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. It appears just before water tunnels, opening and closing at timed intervals. When closed, the water tunnel is disabled. When it opens, the tunnel is enabled, resulting in Sonic being dragged into the tunnel if he is within range. The object is solid, and can be pushed, as well as stood upon (though the latter is not possible in normal gameplay).
 
 # Subtypes
