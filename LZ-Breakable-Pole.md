@@ -14,7 +14,7 @@ This object's subtype dictates how long Sonic can hold onto it before it snaps. 
 | **3x** | GrabTime | GrabTime | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
 # Code File
-[_incObj/0B Pole That Breaks](../S1Fixed/blob/S1F-StockDriver/_incObj/0B%20Pole%20that%20Breaks.asm)
+[_incObj/0B Pole That Breaks](../blob/S1F-StockDriver/_incObj/0B%20Pole%20that%20Breaks.asm)
 
 # Changes from Sonic 1
 * Word-length obPriority pointer due to the new Priority Manager.
