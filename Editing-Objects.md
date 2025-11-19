@@ -18,7 +18,7 @@ A file containing a list of pointers to every single object in the game can be f
 | 09 | Special Stage Sonic | ... |
 | 0A | Drown Countdown | This object currently has a (rare) bug in S1Fixed that leads to a crash. |
 | 0B | [LZ Breakable Pole](./LZ-Breakable-Pole) | ... |
-| 0C | LZ Flapping Door | This object has been modified to work correctly from both sides (Credit: Hivebrain) |
+| 0C | [LZ Flapping Door](./LZ-Flapping-Door) | This object has been modified to work correctly from both sides (Credit: Hivebrain) |
 | 0D | Signpost | This object has seen significant changes, including dynamic art loading. |
 | 0E | Title Screen Sonic | This object now uses dynamic art loading. |
 | 0F | Press Start/TM | The sprite blocker has been improved (Kilo), and a menu routine has been added for SaveProgressMod. |
