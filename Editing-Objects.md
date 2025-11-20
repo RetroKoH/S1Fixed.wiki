@@ -36,24 +36,24 @@ A file containing a list of pointers to every single object in the game can be f
 | 1B | [Water Surface](./Water-Surface) | This object will see improvements, along with alternate sprites in a mod. |
 | 1C | [Scenery](./Scenery) | This object displays the GHZ Bridge stump and the SLZ Cannon. The SYZ Light and LZ Wheel will be incorporated into this object. |
 | 1D | ["Magic Switch"](./Unused-Magic-Switch) | (Unused in the final game) |
-| 1E | [Ball Hog badnik](./Ball-Hog-Badnik) | The prototype version will be restored. |
-| 1F | [Crabmeat badnik](./Crabmeat) | ... |
+| 1E | [Ball Hog Badnik](./Ball-Hog-Badnik) | The prototype version will be restored. |
+| 1F | [Crabmeat Badnik](./Crabmeat-Badnik) | ... |
 | 20 | [Ball Hog's Cannonball](./Cannonball) | A variant will be added for the prototype Ball Hog. |
-| 21 | Invincibility Stars | This ID slot was originally for the HUD. It's now for the inv. stars, which habe been split from the Shield object, and given dynamic art loading AND subsprite functionality. |
-| 22 | Buzz Bomber badnik | ... |
-| 23 | Buzz Bomber Missile | ... |
-| 24 | Buzz Bomber Missile Explosion | Unused in the final game, will be re-implemented as a mod. |
-| 25 | Rings | Due to the Rings Manager, this object is Debug-exclusive. Users planning to remove Debug Mode   can replace this object. |
-| 26 | Monitor | Solidity improvements by RetroKoH. Further improvements to be made. |
-| 27 | Item Explosion | ... |
-| 28 | Animals | Additions and Improvements to this object are planned. |
-| 29 | Points | If you want to free VRAM or even remove score, you can remove/replace this object. |
-| 2A | SBZ Small Door | ... |
-| 2B | Chopper Badnik | ... |
-| 2C | Jaws Badnik | ... |
-| 2D | Burrobot badnik | ... |
-| 2E | Monitor Contents | This object has seen improvements and additions by RetroKoH. |
-| 2F | MZ Large Grassy Platforms | ... |
+| 21 | [Invincibility Stars](./Invinc-Stars) | This ID slot was originally for the HUD. It's now for the inv. stars, which habe been split from the Shield object, and given dynamic art loading AND subsprite functionality. |
+| 22 | [Buzz Bomber Badnik](./Buzz-Bomber-Badnik) | ... |
+| 23 | [Buzz Bomber Missile](./Buzz-Bomber-Missile) | ... |
+| 24 | [Buzz Bomber Missile Explosion](./Unused-Missile-Explosion) | Unused in the final game, will be re-implemented as a mod. |
+| 25 | [Rings](./Debug-Rings) | Due to the Rings Manager, this object is Debug-exclusive. Users planning to remove Debug Mode   can replace this object. |
+| 26 | [Monitor](./Monitor) | Solidity improvements by RetroKoH. Further improvements to be made. |
+| 27 | [Item Explosion](./Item-Explosion) | ... |
+| 28 | [Animals](./Animals) | Additions and Improvements to this object are planned. |
+| 29 | [Points](./Points) | If you want to free VRAM or even remove score, you can remove/replace this object. |
+| 2A | [SBZ Small Door](./SBZ-Small-Door) | ... |
+| 2B | [Chopper Badnik](./Chopper-Badnik) | ... |
+| 2C | [Jaws Badnik](./Jaws-Badnik) | ... |
+| 2D | [Burrobot Badnik](./Burrobot-Badnik) | ... |
+| 2E | [Monitor Contents](./Monitor-Contents) | This object has seen improvements and additions by RetroKoH. |
+| 2F | [MZ Large Grassy Platforms](./MZ-Large-Grassy-Platforms) | ... |
 | 30 | MZ Green Glass Blocks | This object currently has a minor priority bug. |
 | 31 | Chained Stompers | This object currently has one minor visual bug with the longest variant. |
 | 32 | Button | This object will see improved functionality (Credit: Malachi) |
