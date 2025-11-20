@@ -54,102 +54,102 @@ A file containing a list of pointers to every single object in the game can be f
 | 2D | [Burrobot Badnik](./Burrobot-Badnik) | ... |
 | 2E | [Monitor Contents](./Monitor-Contents) | This object has seen improvements and additions by RetroKoH. |
 | 2F | [MZ Large Grassy Platforms](./MZ-Large-Grassy-Platforms) | ... |
-| 30 | MZ Green Glass Blocks | This object currently has a minor priority bug. |
-| 31 | Chained Stompers | This object currently has one minor visual bug with the longest variant. |
-| 32 | Button | This object will see improved functionality (Credit: Malachi) |
-| 33 | Pushable Blocks | ... |
-| 34 | Title Cards | This object interferes less with level art due to improved art loading. (Credit: Kilo, TheBlad768, RetroKoH) |
-| 35 | Burning Grass | ... |
-| 36 | Spikes | This object will see enhancements in the future. |
-| 37 | Lost Rings | This object has seen a massive overhaul from numerous editors, and now includes magnetic and badnik functionality. |
-| 38 | Shield(s) | This object now loads its art dynamically, and can include all Sonic 3K shields. |
-| 39 | GAME OVER | This object has received minor improvements and a minor bugfix (Credit: RetroKoH) |
-| 3A | Got Through Card | This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
-| 3B | Purple Rock | This object will receive push and break functionality in the future. |
-| 3C | Smashable Wall | This object has been slightly optimized, and breaks for Flame Shields and Super Sonic. |
-| 3D | Boss - Green Hill Zone | Code cleanup and dynamic art incoming. |
-| 3E | Prison Capsule | ... |
-| 3F | Boss/Bomb Explosion | This could be a subtype of Obj27 if you need an object index. |
-| 40 | Moto Bug badnik | This object might(?) receive a new subtype in the future. |
-| 41 | Springs | Air Collision for side springs will be added as a mod. Diagonal Springs MIGHT be added. |
-| 42 | Newtron badnik | Green badnik will be fixed so that it can reappear. |
-| 43 | Roller badnik | ... |
-| 44 | GHZ Edge Walls | ... |
-| 45 | MZ Sideways Stompers | Absent in the final game; Restored from leftover code. Still incomplete. |
-| 46 | MZ Bricks | Slight improvements will be made to their falling movement to remove popping. |
-| 47 | SYZ Bumper | ... |
-| 48 | Eggman's Swinging Ball | The ball now rotates as it swings (Credit: RetroKoH). |
-| 49 | Waterfall Sound | ... |
-| 4A | Special Stage Entry Effect | Unused in the final game. |
-| 4B | Giant Ring | This object now includes the Flash as a routine, and loads art dynamically. |
-| 4C | MZ Lava Geyser | ... |
-| 4D | MZ Lava Fall | ... |
-| 4E | MZ Wall of Lava | This will be improved upon. |
-| 4F | Splats Badnik | Absent in the final game; Restored from the prototype. Still incomplete. |
-| 50 | Yadrin badnik | ... |
-| 51 | Smashable Green Block | Smashing has been optimized. |
-| 52 | Moving Blocks (MZ, LZ, SBZ) | ... |
-| 53 | Collapsing Floors (MZ, SLZ, SBZ) | Optimized by RetroKoH. Shares some functionality with Obj1A. |
-| 54 | Lava Tag | I might make an alternate version of this object that triggers death. |
-| 55 | Basaran badnik | ... |
-| 56 | Floating Blocks (SYZ/SLZ) and Doors (LZ) | I might split this into different objects. |
-| 57 | Spiked Ball and Chain (SYZ and LZ) | ... |
-| 58 | SYZ Big Spiked Ball | ... |
-| 59 | SLZ Elevator | ... |
-| 5A | SLZ Circular Platforms | ... |
-| 5B | SLZ Staircase Blocks | ... |
-| 5C | SLZ Pylon | ... |
-| 5D | SLZ Fan | ... |
-| 5E | SLZ Seesaw | ... |
-| 5F | Bomb badnik | Shrapnel spawning optimized by RetroKoH. |
-| 60 | Orbinaut badnik | ... |
-| 61 | LZ Blocks | ... |
-| 62 | LZ Gargoyle & Fireball | ... |
-| 63 | LZ Conveyor Platforms | Might make the wheel a Scenery subtype. |
-| 64 | Bubbler & Air Bubbles | ... |
-| 65 | LZ Waterfalls | ... |
-| 66 | SBZ Rotating Junction | ... |
-| 67 | SBZ Convex Wheel (Running Disc) | ... |
-| 68 | SBZ Conveyor Belt | ... |
-| 69 | SBZ Spinning Platforms | ... |
-| 6A | SBZ Buzzsaws | ... |
-| 6B | SBZ Stomper and Door | ... |
-| 6C | SBZ Vanishing Platforms | ... |
-| 6D | SBZ Flamethrower | ... |
-| 6E | SBZ Electric Orb | ... |
-| 6F | SBZ Spinning Conveyor Platforms | ... |
-| 70 | SBZ Girder | ... |
-| 71 | Invisible Solid Barrier | ... |
-| 72 | SBZ Teleporter | ... |
-| 73 | Boss - Marble Zone | Code cleanup and dynamic art incoming. |
-| 74 | Marble Boss Fire | ... |
-| 75 | Boss - Spring Yard Zone | Code cleanup and dynamic art incoming. |
-| 76 | Spring Yard Boss Blocks | ... |
-| 77 | Boss - Labyrinth Zone | Code cleanup and dynamic art incoming. |
-| 78 | Caterkiller badnik | Collision bugs fixed |
-| 79 | Lamppost | ... |
-| 7A | Boss - Star Light Zone | Code cleanup and dynamic art incoming. |
-| 7B | Star Light Boss Spikeballs | ... |
-| 7C | Ring Flash | This object has been integrated into Obj4B, and no longer exists. |
-| 7D | Hidden Bonus Flags | ... |
-| 7E | Special Stage Results | ... |
-| 7F | SS Results Chaos Emeralds | Could this be subsprites of Obj7E? |
-| 80 | Continue Screen Elements | ... |
-| 81 | Continue Screen Sonic | Add alternate Peelout version if the move is enabled. |
-| 82 | SBZ2 Eggman | ... |
-| 83 | SBZ2 Eggman's Crumbling Floor | ... |
-| 84 | Final Boss Cylinders | ... |
-| 85 | Boss - Final | Code cleanup and dynamic art incoming. |
-| 86 | Final Boss Plasma Launcher | ... |
-| 87 | Ending Sonic | ... |
-| 88 | Ending Emeralds | ... |
-| 89 | Ending Logo | ... |
-| 8A | Credits Text | This will be removed in favor of either Enigma mappings or ASCII text. |
-| 8B | Post-Credits Eggman | ... |
-| 8C | Post-Credits Emeralds | ... |
-| 8D | Super Sonic Stars | Backported from Sonic 2 |
-| 8E | After-Images | Backported from S3K |
-| 8F | Goggles | In-progress restoration. |
+| 30 | [MZ Green Glass Blocks](./MZ-Green-Glass-Blocks) | This object currently has a minor priority bug. |
+| 31 | [Chained Stompers](./Chained-Stompers) | This object currently has one minor visual bug with the longest variant. |
+| 32 | [Button](./Button) | This object will see improved functionality (Credit: Malachi) |
+| 33 | [Pushable Blocks](./Pushable-Blocks) | ... |
+| 34 | [Title Cards](./Title-Cards) | This object interferes less with level art due to improved art loading. (Credit: Kilo, TheBlad768, RetroKoH) |
+| 35 | [Burning Grass](./Burning-Grass) | ... |
+| 36 | [Spikes](./Spikes) | This object will see enhancements in the future. |
+| 37 | [Lost Rings](./Lost-Rings) | This object has seen a massive overhaul from numerous editors, and now includes magnetic and badnik functionality. |
+| 38 | [Shield(s)](./Shield(s)) | This object now loads its art dynamically, and can include all Sonic 3K shields. |
+| 39 | [GAME OVER](./GAME-OVER) | This object has received minor improvements and a minor bugfix (Credit: RetroKoH) |
+| 3A | [Got Through Card](./Got-Through-Card) | This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
+| 3B | [Purple Rock](./Purple-Rock) | This object will receive push and break functionality in the future. |
+| 3C | [Smashable Wall](./Smashable-Wall) | This object has been slightly optimized, and breaks for Flame Shields and Super Sonic. |
+| 3D | [Boss - Green Hill Zone](./Boss-GHZ) | Code cleanup and dynamic art incoming. |
+| 3E | [Prison Capsule](./Prison-Capsule) | ... |
+| 3F | [Boss/Bomb Explosion](./Boss/Bomb-Explosion) | This could be a subtype of Obj27 if you need an object index. |
+| 40 | [Moto Bug Badnik](./Moto-Bug-Badnik) | This object might(?) receive a new subtype in the future. |
+| 41 | [Springs](./Springs) | Air Collision for side springs will be added as a mod. Diagonal Springs MIGHT be added. |
+| 42 | [Newtron badnik](./Newtron-Badnik) | Green badnik will be fixed so that it can reappear. |
+| 43 | [Roller badnik](./Roller-Badnik) | ... |
+| 44 | [GHZ Edge Walls](./GHZ-Edge-Walls) | ... |
+| 45 | [MZ Sideways Stompers](./MZ-Sideways-Stompers) | Absent in the final game; Restored from leftover code. Still incomplete. |
+| 46 | [MZ Bricks](./MZ-Bricks) | Slight improvements will be made to their falling movement to remove popping. |
+| 47 | [SYZ Bumper](./SYZ-Bumper) | ... |
+| 48 | [Eggman's Swinging Ball](./Eggman's-Swinging-Ball) | The ball now rotates as it swings (Credit: RetroKoH). |
+| 49 | [Waterfall Sound](./Waterfall-Sound) | ... |
+| 4A | [Special Stage Entry Effect](./Special-Stage-Entry-Effect) | Unused in the final game. |
+| 4B | [Giant Ring](./Giant-Ring) | This object now includes the Flash as a routine, and loads art dynamically. |
+| 4C | [MZ Lava Geyser](./MZ-Lava-Geyser) | ... |
+| 4D | [MZ Lava Fall](./MZ-Lava-Fall) | ... |
+| 4E | [MZ Wall of Lava](./MZ-Wall-of-Lava) | This will be improved upon. |
+| 4F | [Splats Badnik](./Splats-Badnik) | Absent in the final game; Restored from the prototype. Still incomplete. |
+| 50 | [Yadrin badnik](./Yadrin-badnik) | ... |
+| 51 | [Smashable Green Block](./Smashable-Green-Block) | Smashing has been optimized. |
+| 52 | [Moving Blocks (MZ, LZ, SBZ)](./Moving-Blocks) | ... |
+| 53 | [Collapsing Floors (MZ, SLZ, SBZ)](./Collapsing-Floors) | Optimized by RetroKoH. Shares some functionality with Obj1A. |
+| 54 | [Lava Tag](./Lava-Tag) | I might make an alternate version of this object that triggers death. |
+| 55 | [Basaran badnik](./Basaran-Badnik) | ... |
+| 56 | [Floating Blocks (SYZ/SLZ) and Doors (LZ)](./Floating-Blocks-and-Doors) | I might split this into different objects. |
+| 57 | [Spiked Ball and Chain (SYZ and LZ)](./Spiked-Ball-and-Chain) | ... |
+| 58 | [SYZ Big Spiked Ball](./SYZ-Big-Spiked-Ball) | ... |
+| 59 | [SLZ Elevator](./SLZ-Elevator) | ... |
+| 5A | [SLZ Circular Platforms](./SLZ-Circular-Platforms) | ... |
+| 5B | [SLZ Staircase Blocks](./SLZ-Staircase-Blocks) | ... |
+| 5C | [SLZ Pylon](./SLZ-Pylon) | ... |
+| 5D | [SLZ Fan](./SLZ-Fan) | ... |
+| 5E | [SLZ Seesaw](./SLZ-Seesaw) | ... |
+| 5F | [Bomb badnik](./Bomb-Badnik) | Shrapnel spawning optimized by RetroKoH. |
+| 60 | [Orbinaut badnik](./Orbinaut-Badnik) | ... |
+| 61 | [LZ Blocks](./LZ-Blocks) | ... |
+| 62 | [LZ Gargoyle and Fireball](./LZ-Gargoyle-and-Fireball) | ... |
+| 63 | [LZ Conveyor Platforms](./LZ-Conveyor-Platforms) | Might make the wheel a Scenery subtype. |
+| 64 | [Bubbler and Air Bubbles](./Bubbler-and-Air-Bubbles) | ... |
+| 65 | [LZ Waterfalls](./LZ-Waterfalls) | ... |
+| 66 | [SBZ Rotating Junction](./SBZ-Rotating-Junction) | ... |
+| 67 | [SBZ Convex Wheel (Running Disc)](./SBZ-Convex-Wheel) | ... |
+| 68 | [SBZ Conveyor Belt](./SBZ-Conveyor-Belt) | ... |
+| 69 | [SBZ Spinning Platforms](./SBZ-Spinning-Platforms) | ... |
+| 6A | [SBZ Buzzsaws](./SBZ-Buzzsaws) | ... |
+| 6B | [SBZ Stomper and Door](./SBZ-Stomper-and-Door) | ... |
+| 6C | [SBZ Vanishing Platforms](./SBZ-Vanishing-Platforms) | ... |
+| 6D | [SBZ Flamethrower](./SBZ-Flamethrower) | ... |
+| 6E | [SBZ Electric Orb](./SBZ-Electric-Orb) | ... |
+| 6F | [SBZ Spinning Conveyor Platforms](./SBZ-Spinning-Conveyor-Platforms) | ... |
+| 70 | [SBZ Girder](./SBZ-Girder) | ... |
+| 71 | [Invisible Solid Barrier](./Invisible-Solid-Barrier) | ... |
+| 72 | [SBZ Teleporter](./SBZ-Teleporter) | ... |
+| 73 | [Boss - Marble Zone](./Boss-MZ) | Code cleanup and dynamic art incoming. |
+| 74 | [Marble Boss Fire](./Marble-Boss-Fire) | ... |
+| 75 | [Boss - Spring Yard Zone](./Boss-SYZ) | Code cleanup and dynamic art incoming. |
+| 76 | [Spring Yard Boss Blocks](./Spring-Yard-Boss-Blocks) | ... |
+| 77 | [Boss - Labyrinth Zone](./Boss-LZ) | Code cleanup and dynamic art incoming. |
+| 78 | [Caterkiller badnik](./Caterkiller-Badnik) | Collision bugs fixed |
+| 79 | [Lamppost](./Lamppost) | ... |
+| 7A | [Boss - Star Light Zone](./Boss-SLZ) | Code cleanup and dynamic art incoming. |
+| 7B | [Star Light Boss Spikeballs](./Star-Light-Boss-Spikeballs) | ... |
+| 7C | Unused | This object slot was once for the Ring Flash object, which has been integrated into Obj4B, and no longer exists. |
+| 7D | [Hidden Bonus Flags](./Hidden-Bonus-Flags) | ... |
+| 7E | [Special Stage Results](./Special-Stage-Results) | ... |
+| 7F | [SS Results Chaos Emeralds](./SS-Results-Chao-Emeralds) | Could this be subsprites of Obj7E? |
+| 80 | [Continue Screen Elements](./Continue-Screen-Elements) | ... |
+| 81 | [Continue Screen Sonic](./Continue-Screen-Sonic) | Add alternate Peelout version if the move is enabled. |
+| 82 | [SBZ2 Eggman](./SBZ2-Eggman) | ... |
+| 83 | [SBZ2 Eggman's Crumbling Floor](./SBZ2-Eggman's-Crumbling-Floor) | ... |
+| 84 | [Final Boss Cylinders](./Final-Boss-Cylinders) | ... |
+| 85 | [Boss - Final](./Boss-Final) | Code cleanup and dynamic art incoming. |
+| 86 | [Final Boss Plasma Launcher](./Final-Boss-Plasma-Launcher) | ... |
+| 87 | [Ending Sonic](./Ending-Sonic) | ... |
+| 88 | [Ending Emeralds](./Ending-Emeralds) | ... |
+| 89 | [Ending Logo](./Ending-Logo) | ... |
+| 8A | [Credits Text](./Credits-Text) | This will be removed in favor of either Enigma mappings or ASCII text. |
+| 8B | [Post-Credits Eggman](./Post-Credits-Eggman) | ... |
+| 8C | [Post-Credits Emeralds](./Post-Credits-Emeralds) | ... |
+| 8D | [Super Sonic Stars](./Super-Sonic-Stars) | Backported from Sonic 2 |
+| 8E | [After-Images](./After-Images) | Backported from S3K |
+| 8F | [Goggles](./Goggles) | In-progress restoration. |
 
 # Object Status Table (Object RAM)
 Every object in RAM in stock Sonic 1 (and S1Fixed) consists of $40 (64) bytes of data. Each byte serves a different purpose as it relates to how the object functions in the game. Some of the bytes' purposes are identical across all objects, while others are not. Many objects also have a slew of "scratch RAM" that you can make use of to add greater functionality to them.
