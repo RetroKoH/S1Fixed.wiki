@@ -1,0 +1,31 @@
+The Signpost is an object in Sonic the Hedgehog, appearing at the end of every first and second Act, marking the end of the level. When first seen, it sports Dr. Eggman's ugly mug, but when Sonic passes it, it will spin for a few times before stopping at his face.
+
+# Subtypes
+This object has no subtypes.
+
+# Object Status Table (Incomplete)
+|    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **0x** | ID | Render | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos | YPos | YPos |
+| **1x** | ~ | ~ | ~ | ~ | Respawn | Respawn | ~ | ~ | Priority | Priority | Frame | AniFrame | Anim | PrevAnim | FrameTime | DelayTime |
+| **2x** | ~ | ~ | ~ | DispWidth | Routine | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+
+# Code File
+[_incObj/0D Signpost](../blob/S1F-StockDriver/_incObj/0D%20Signpost.asm)
+
+# Changes from Sonic 1 (Incomplete)
+* Word-length obPriority pointer due to the new Priority Manager.
+* Word-Length obRespawnAddr added due to the S3K Object Manager.
+* Its art is loaded dynamically via the UltraDMAQueue.
+* It has an elective mod that allows it to float in the air when triggered.
+
+# Sprite Data (Incomplete)
+* **Art:** [_artunc/Signpost.unc](../blob/S1F-StockDriver/artunc/Signpost.bin) (xx tiles; Uncompressed)
+* **Sprite Mappings:** [__maps/Signpost.asm_](../blob/S1F-StockDriver/_maps/Signpost.asm)
+* **DPLC Script:** [__maps/Signpost - DPLCs.asm_](../blob/S1F-StockDriver/_maps/Signpost%20-%20DPLCs.asm)
+* **VRAM Location:** _ArtTile_Signpost_ ($680)
+* **Animation Script:** [__anim/Signpost.asm_](../blob/S1F-StockDriver/_anim/Signpost.asm)
+
+# Later Game Equivalents
+* ...
