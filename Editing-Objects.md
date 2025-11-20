@@ -7,38 +7,38 @@ A file containing a list of pointers to every single object in the game can be f
 
 | Index Number  | Object Name | Notes |
 | ------------- | --------------- | ----- |
-| 01 | Sonic | ... |
+| 01 | [Sonic](./Sonic) | ... |
 | 02 | Unused | This ID slot is used for Tails in Sonic 2. |
-| 03 | Path Swapper | ID slot unused in stock S1. In later games, 03 is also the Path Swapper object. |
-| 04 | Auto Roll Tag | ID slot unused in stock S1. This object was back-ported from Sonic 2. |
+| 03 | [Path Swapper](./Path-Swapper) | ID slot unused in stock S1. In later games, 03 is also the Path Swapper object. |
+| 04 | [Auto Roll Tag](./Auto-Roll-Tag) | ID slot unused in stock S1. This object was back-ported from Sonic 2. |
 | 05 | Unused | ... |
-| 06 | Special Stage Cursor | This is a new object used in the new Special Stage Debug feature. |
-| 07 | Dust Effects | This object was back-ported from Sonic 2.  |
-| 08 | Water Splash | ... |
-| 09 | Special Stage Sonic | ... |
-| 0A | Drown Countdown | This object currently has a (rare) bug in S1Fixed that leads to a crash. |
+| 06 | [Special Stage Cursor](./Special-Stage-Cursor) | This is a new object used in the new Special Stage Debug feature. |
+| 07 | [Dust Effects](./Dust-Effects) | This object was back-ported from Sonic 2.  |
+| 08 | [Water Splash](./Water-Splash) | ... |
+| 09 | [Special Stage Sonic](./Special-Stage-Sonic)| ... |
+| 0A | [Drown Countdown](./Drown-Countdown) | This object currently has a (rare) bug in S1Fixed that leads to a crash. |
 | 0B | [LZ Breakable Pole](./LZ-Breakable-Pole) |   |
 | 0C | [LZ Flapping Door](./LZ-Flapping-Door) |   |
-| 0D | Signpost | This object has seen significant changes, including dynamic art loading. |
-| 0E | Title Screen Sonic | This object now uses dynamic art loading. |
-| 0F | Press Start/TM | The sprite blocker has been improved (Kilo), and a menu routine has been added for SaveProgressMod. |
-| 10 | Subsprite Test | Created by Devon to demonstrate the subsprites system. |
-| 11 | GHZ Bridge | This object now uses subsprites, like its Sonic 2 variant. |
-| 12 | SYZ Light | This object now uses sync animations, and will be amalgamated with the Scenery object in the future. |
-| 13 | Fireball Maker | ... |
-| 14 | Fireball | This object has been slightly optimized by Hivebrain. |
-| 15 | Swinging Platforms | RAM usage has been altered slightly to accomodate the changes made to Obj48. |
-| 16 | LZ Harpoon | This object has been reworked by Hivebrain and RetroKoH for increased functionality. |
-| 17 | Spiked Log Helix | This object has been reworked by RetroKoH to use subsprites. Increased functionality is planned. |
-| 18 | Platforms | ... |
-| 19 | GHZ Giant Ball | Absent in the final game; Restored from the prototype. Still incomplete. |
-| 1A | Collapsing Ledge | Optimized by RetroKoH. Shares some functionality with Obj53. |
-| 1B | Water Surface | This object will see improvements, along with alternate sprites in a mod. |
-| 1C | Scenery | This object displays the GHZ Bridge stump and the SLZ Cannon. The SYZ Light and LZ Wheel will be incorporated into this object. |
-| 1D | "Magic Switch" | (Unused in the final game) |
-| 1E | Ball Hog badnik | The prototype version will be restored. |
-| 1F | Crabmeat badnik | ... |
-| 20 | Ball Hog's Cannonball | A variant will be added for the prototype Ball Hog. |
+| 0D | [Signpost](./Signpost) | This object has seen significant changes, including dynamic art loading. |
+| 0E | [Title Screen Sonic](./Title-Screen-Sonic) | This object now uses dynamic art loading. |
+| 0F | [Press Start/TM](./PSBTM-Object) | The sprite blocker has been improved (Kilo), and a menu routine has been added for SaveProgressMod. |
+| 10 | [Subsprite Test](./Subsprite-Test-Object) | Created by Devon to demonstrate the subsprites system. |
+| 11 | [GHZ Bridge](./GHZ-Bridge) | This object now uses subsprites, like its Sonic 2 variant. |
+| 12 | [SYZ Light](./SYZ-Light) | This object now uses sync animations, and will be amalgamated with the Scenery object in the future. |
+| 13 | [Fireball Maker](./Fireball-Maker) | ... |
+| 14 | [Fireball](./Fireball) | This object has been slightly optimized by Hivebrain. |
+| 15 | [Swinging Platforms](./Swinging-Platforms) | RAM usage has been altered slightly to accomodate the changes made to Obj48. |
+| 16 | [LZ Harpoon](./LZ-Harpoon) | This object has been reworked by Hivebrain and RetroKoH for increased functionality. |
+| 17 | [Spiked Log Helix](./Spiked-Log-Helix) | This object has been reworked by RetroKoH to use subsprites. Increased functionality is planned. |
+| 18 | [Platforms](./Platforms) | ... |
+| 19 | [GHZ Giant Ball](./GHZ-Giant-Ball) | Absent in the final game; Restored from the prototype. Still incomplete. |
+| 1A | [Collapsing Ledge](./Collapsing-Ledge) | Optimized by RetroKoH. Shares some functionality with Obj53. |
+| 1B | [Water Surface](./Water-Surface) | This object will see improvements, along with alternate sprites in a mod. |
+| 1C | [Scenery](./Scenery) | This object displays the GHZ Bridge stump and the SLZ Cannon. The SYZ Light and LZ Wheel will be incorporated into this object. |
+| 1D | ["Magic Switch"](./Unused-Magic-Switch) | (Unused in the final game) |
+| 1E | [Ball Hog badnik](./Ball-Hog-Badnik) | The prototype version will be restored. |
+| 1F | [Crabmeat badnik](./Crabmeat) | ... |
+| 20 | [Ball Hog's Cannonball](./Cannonball) | A variant will be added for the prototype Ball Hog. |
 | 21 | Invincibility Stars | This ID slot was originally for the HUD. It's now for the inv. stars, which habe been split from the Shield object, and given dynamic art loading AND subsprite functionality. |
 | 22 | Buzz Bomber badnik | ... |
 | 23 | Buzz Bomber Missile | ... |
