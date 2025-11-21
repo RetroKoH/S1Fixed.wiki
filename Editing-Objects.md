@@ -43,7 +43,7 @@ A file containing a list of pointers to every single object in the game can be f
 | 22 | [Buzz Bomber Badnik](./Buzz-Bomber-Badnik) | ... |
 | 23 | [Buzz Bomber Missile](./Buzz-Bomber-Missile) | ... |
 | 24 | [Buzz Bomber Missile Explosion](./Unused-Missile-Explosion) | Unused in the final game, will be re-implemented as a mod. |
-| 25 | [Rings](./Debug-Rings) | Due to the Rings Manager, this object is Debug-exclusive. Users planning to remove Debug Mode   can replace this object. |
+| 25 | [Rings](./Debug-Rings) | Due to the Rings Manager, this object is Debug-exclusive. Users planning to remove Debug Mode can replace this object. |
 | 26 | [Monitor](./Monitor) | Solidity improvements by RetroKoH. Further improvements to be made. |
 | 27 | [Item Explosion](./Item-Explosion) | ... |
 | 28 | [Animals](./Animals) | Additions and Improvements to this object are planned. |
