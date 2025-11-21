@@ -69,7 +69,7 @@ A file containing a list of pointers to every single object in the game can be f
 | 3C | [Smashable Wall](./Smashable-Wall) | This object has been slightly optimized, and breaks for Flame Shields and Super Sonic. |
 | 3D | [Boss - Green Hill Zone](./Boss-GHZ) | Code cleanup and dynamic art incoming. |
 | 3E | [Prison Capsule](./Prison-Capsule) | ... |
-| 3F | [Boss/Bomb Explosion](./Boss/Bomb-Explosion) | This could be a subtype of Obj27 if you need an object index. |
+| 3F | [Boss Explosion](./Boss-Explosion) | This could be a subtype of Obj27 if you need an object index. |
 | 40 | [Moto Bug Badnik](./Moto-Bug-Badnik) | This object might(?) receive a new subtype in the future. |
 | 41 | [Springs](./Springs) | Air Collision for side springs will be added as a mod. Diagonal Springs MIGHT be added. |
 | 42 | [Newtron badnik](./Newtron-Badnik) | Green badnik will be fixed so that it can reappear. |
