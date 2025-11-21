@@ -1,3 +1,6 @@
+| <- $0C: [LZ Flapping Door](./LZ-Flapping-Door) | [Object List](./Editing-Objects#object-pointers) | $0E: [Title Screen Sonic](./Title-Screen-Sonic) -> |
+| :--- | :---: | ---: |
+
 <img width="320" height="240" alt="S1Fixed_000" src="https://github.com/user-attachments/assets/9ea67cc9-f5ab-4245-9784-a7e74a0f499e" />
 
 The Signpost is an object in Sonic the Hedgehog, appearing at the end of every first and second Act, marking the end of the level. When first seen, it sports Dr. Eggman's ugly mug, but when Sonic passes it, it will spin for a few times before stopping at his face.
