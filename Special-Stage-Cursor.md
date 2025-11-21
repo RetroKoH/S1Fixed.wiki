@@ -1,4 +1,4 @@
-| <- $04: ... | [Object List](./Editing-Objects#object-pointers) | $07: ... -> |
+| <- $04: [Auto Roll Tag](./Auto-Roll-Tag) | [Object List](./Editing-Objects#object-pointers) | $07: [Dust Effects](./Dust-Effects) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="S1Fixed_000" src="https://github.com/user-attachments/assets/420b0005-049d-4915-a822-fb81a1898067" />
