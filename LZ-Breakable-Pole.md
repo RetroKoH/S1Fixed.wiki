@@ -6,7 +6,9 @@
 The Breakable Pole is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. It appears in water tunnels, where Sonic can latch onto them and hang on for a short time. Pressing one of the jump buttons releases Sonic's hold on the pole. If the player doesn't press one of the jump buttons, the pole will snap. In either case, Sonic is sent further down the current of the water tunnel.
 
 # Subtypes
-This object's subtype dictates how long Sonic can hold onto it before it snaps. The formula is `subtype*60`.
+This object's subtype dictates how long Sonic can hold onto it before it snaps.  
+
+The formula is `subtype*60`.
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
