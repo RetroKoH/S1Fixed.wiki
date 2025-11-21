@@ -1,6 +1,8 @@
-| <- $10: [Subsprite Test](./Subsprite-Test-Object) | [Object List](./Editing-Objects#object-pointers) | $12: [SYZ Light](./SYZ-Light) -> |
+| <- $11: [GHZ Bridge](./GHZ-Bridge) | [Object List](./Editing-Objects#object-pointers) | $13: [Fireball Maker](./Fireball-Maker) -> |
 | :--- | :---: | ---: |
 
-<img width="320" height="240" alt="S1Fixed_000" src="https://github.com/user-attachments/assets/e7dbc4df-f6a8-44c4-a2d2-472c6899757d" />
+<img width="320" height="240" alt="S1Fixed_001" src="https://github.com/user-attachments/assets/66771f23-0a9d-4e94-a384-6c402d30ba2b" />
 
-The Bridge is an object in Sonic the Hedgehog, appearing in Green Hill Zone. It is used to connect two masses of terrain, allowing Sonic to walk across. When Sonic walks across, the bridge dips down slightly. It always has two Scenery objects on either side of it, and is usually placed above areas where Chopper Badniks appear.
+The SYZ Light is an object in Sonic the Hedgehog, appearing in Spring Yard Zone. It is purely a visual object, having no manner of interaction with Sonic whatsoever. It isn't even solid, as the solid block that it is found in is merely part of the level's terrain, and the spotlight graphic is purely for decoration.
+
+**NOTE:** There may be plans to merge this object into the Scenery object, due to its decorative nature.
