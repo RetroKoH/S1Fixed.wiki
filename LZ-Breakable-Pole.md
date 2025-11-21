@@ -19,7 +19,7 @@ The formula is `subtype*60`.
 | **3x** | GrabTime | GrabTime | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
 # Code File
-_[_incObj/0B Pole That Breaks](../blob/S1F-StockDriver/_incObj/0B%20Pole%20that%20Breaks.asm)_
+_[_incObj/0B Pole That Breaks.asm](../blob/S1F-StockDriver/_incObj/0B%20Pole%20that%20Breaks.asm)_
 
 # Changes from Sonic 1
 * Word-length obPriority pointer due to the new Priority Manager.
