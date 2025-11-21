@@ -1,3 +1,6 @@
+| <- $0A: [Drowning Countdown](./Drowning-Countdown) | [Object List](./Editing-Objects#object-pointers) | $0C: [LZ Flapping Door](./LZ-Flapping-Door) -> |
+| :--- | :---: | ---: |
+
 <img width="320" height="240" alt="S1Fixed_002" src="https://github.com/user-attachments/assets/01d81f78-624f-4ea6-acff-2d0042d9ec2d" />
 
 The Breakable Pole is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. It appears in water tunnels, where Sonic can latch onto them and hang on for a short time. Pressing one of the jump buttons releases Sonic's hold on the pole. If the player doesn't press one of the jump buttons, the pole will snap. In either case, Sonic is sent further down the current of the water tunnel.
