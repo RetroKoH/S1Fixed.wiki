@@ -8,7 +8,7 @@ The Signpost is an object in Sonic the Hedgehog, appearing at the end of every f
 # Subtypes
 This object has no subtypes.
 
-# Object Status Table (Incomplete)
+# Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | ID | Render | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos | YPos | YPos |
