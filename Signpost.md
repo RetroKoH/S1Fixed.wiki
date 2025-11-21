@@ -29,12 +29,13 @@ This object has no subtypes.
 * ELECTIVE MOD: It floats in the air when triggered.
 * ELECTIVE MOD: Post-spin Control Lock is "fixed".
 
-# Sprite Data (Incomplete)
-* **Art:** [_artunc/Signpost.unc](../blob/S1F-StockDriver/artunc/Signpost.bin) (xx tiles; Uncompressed)
+# Sprite Data
+* **Art:** [_artunc/Signpost.unc](../blob/S1F-StockDriver/artunc/Signpost.bin) (58 tiles; Uncompressed)
 * **Sprite Mappings:** [__maps/Signpost.asm_](../blob/S1F-StockDriver/_maps/Signpost.asm)
 * **DPLC Script:** [__maps/Signpost - DPLCs.asm_](../blob/S1F-StockDriver/_maps/Signpost%20-%20DPLCs.asm)
 * **VRAM Location:** _ArtTile_Signpost_ ($680)
 * **Animation Script:** [__anim/Signpost.asm_](../blob/S1F-StockDriver/_anim/Signpost.asm)
+**NOTE:** There are changes to sprite data if using alternate visual styles. They'll be noted later.
 
 # Later Game Equivalents
 * ...
