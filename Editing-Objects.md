@@ -16,7 +16,7 @@ A file containing a list of pointers to every single object in the game can be f
 | 07 | [Dust Effects](./Dust-Effects) | This object was back-ported from Sonic 2.  |
 | 08 | [Water Splash](./Water-Splash) | ... |
 | 09 | [Special Stage Sonic](./Special-Stage-Sonic)| ... |
-| 0A | [Drown Countdown](./Drown-Countdown) | This object currently has a (rare) bug in S1Fixed that leads to a crash. |
+| 0A | [Drowning Countdown](./Drowning-Countdown) | This object currently has a (rare) bug in S1Fixed that leads to a crash. |
 | 0B | [LZ Breakable Pole](./LZ-Breakable-Pole) |   |
 | 0C | [LZ Flapping Door](./LZ-Flapping-Door) |   |
 | 0D | [Signpost](./Signpost) | This object has seen significant changes, including dynamic art loading. |
