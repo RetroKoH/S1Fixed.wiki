@@ -9,9 +9,9 @@ This object has no subtypes.
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | ID | Render | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos | YPos | YPos |
-| **1x** | ~ | ~ | ~ | ~ | Respawn | Respawn | ~ | ~ | Priority | Priority | Frame | AniFrame | Anim | PrevAnim | FrameTime | DelayTime |
-| **2x** | ~ | ~ | ~ | DispWidth | Routine | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | ~ | ~ | VelY | VelY | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | AniFrame | Anim | PrevAnim | FrameTime | DelayTime |
+| **2x** | ~ | ~ | ~ | DispWid | Routine | 2ndRout | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | SpinTime | SpinTime | SparkleTime | SparkleTime | SparkleCount | ~ | StartY | StartY | ~ | ~ | ~ | ~ | ~ | ~ | ~ | PrevFrame |
 
 # Code File
 [_incObj/0D Signpost](../blob/S1F-StockDriver/_incObj/0D%20Signpost.asm)
@@ -24,13 +24,14 @@ This object has no subtypes.
 * Optimized Title Card art loading.
 * Faster time/ring bonus calculations.
 * BUGFIX: Giant Ring soft-lock fixed.
+* BUGFIX: Speed Shoes are removed once signpost is triggered, preventing end-of-level music from being sped up.
 * ELECTIVE MOD: Signpost now comes in one of 3 visual styles (Classic, CD, Hybrid).
 * ELECTIVE MOD: The background music fades out after it finishes spinning.
 * ELECTIVE MOD: It floats in the air when triggered.
 * ELECTIVE MOD: Post-spin Control Lock is "fixed".
 
 # Sprite Data
-* **Art:** [_artunc/Signpost.unc](../blob/S1F-StockDriver/artunc/Signpost.bin) (58 tiles; Uncompressed)
+* **Art:** [_artunc/Signpost.unc](../blob/S1F-StockDriver/artunc/Signpost.unc) (58 tiles; Uncompressed)
 * **Sprite Mappings:** [__maps/Signpost.asm_](../blob/S1F-StockDriver/_maps/Signpost.asm)
 * **DPLC Script:** [__maps/Signpost - DPLCs.asm_](../blob/S1F-StockDriver/_maps/Signpost%20-%20DPLCs.asm)
 * **VRAM Location:** _ArtTile_Signpost_ ($680)
@@ -38,4 +39,5 @@ This object has no subtypes.
 **NOTE:** There are changes to sprite data if using alternate visual styles. They'll be noted later.
 
 # Later Game Equivalents
-* ...
+* _Obj0D_ - Sonic 2
+* _Obj_EndSign_ - Sonic 3 & Knuckles
