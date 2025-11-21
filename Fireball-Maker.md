@@ -1,6 +1,6 @@
-| <- $13: [Fireball Maker](./Fireball-Maker) | [Object List](./Editing-Objects#object-pointers) | $15: [Swinging Platforms](./Swinging-Platforms) -> |
+| <- $12: [SYZ Light](./SYZ-Light) | [Object List](./Editing-Objects#object-pointers) | $14: [Fireball](./Fireball) -> |
 | :--- | :---: | ---: |
 
-<img width="320" height="240" alt="S1Fixed_003" src="https://github.com/user-attachments/assets/ea8ece95-18eb-4116-9290-5f6313b9d718" />
+<img width="320" height="240" alt="S1Fixed_002" src="https://github.com/user-attachments/assets/028c48c3-e204-4d17-8109-bf2112120554" />
 
-The Fireball is an object in Sonic the Hedgehog, present in Marble and Star Light Zone. It is spawned from a Fireball Maker, and can be launched up, down, left, or right. If it collides with a wall tile, it will crash into said wall, and disappear. It damages Sonic if it hits him, and its location and movement can sometimes make it tricky to avoid, especially when multiple fireballs are present.
+The Fireball Maker is an object in Sonic the Hedgehog, present in Marble and Star Light Zone. It is not visible, nor can it be interacted with directly. Its purpose is to spawn Fireball objects into the air, which pose as harmful obstacles for Sonic.
