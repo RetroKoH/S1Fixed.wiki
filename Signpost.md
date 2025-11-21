@@ -17,7 +17,7 @@ This object has no subtypes.
 | **3x** | SpinTime | SpinTime | SparkleTime | SparkleTime | SparkleCount | ~ | StartY | StartY | ~ | ~ | ~ | ~ | ~ | ~ | ~ | PrevFrame |
 
 # Code File
-[_incObj/0D Signpost](../blob/S1F-StockDriver/_incObj/0D%20Signpost.asm)
+_[_incObj/0D Signpost.asm](../blob/S1F-StockDriver/_incObj/0D%20Signpost.asm)_
 
 # Changes from Sonic 1
 * Word-length obPriority pointer due to the new Priority Manager.
