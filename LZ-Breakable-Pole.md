@@ -17,7 +17,7 @@ This object's subtype dictates how long Sonic can hold onto it before it snaps. 
 | **3x** | GrabTime | GrabTime | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
 # Code File
-[_incObj/0B Pole That Breaks](../blob/S1F-StockDriver/_incObj/0B%20Pole%20that%20Breaks.asm)
+_[_incObj/0B Pole That Breaks](../blob/S1F-StockDriver/_incObj/0B%20Pole%20that%20Breaks.asm)_
 
 # Changes from Sonic 1
 * Word-length obPriority pointer due to the new Priority Manager.
@@ -26,7 +26,7 @@ This object's subtype dictates how long Sonic can hold onto it before it snaps. 
 * Routine 02: _Pole_Action_ has had the logic for handling Sonic grabbing onto and hanging from it split off into their own separate routines: _Pole_Grab_ and _Pole_Hang_, respectively. This reduces the amount of processing the object does on a given frame. _Pole_Action_ now only runs _RememberState_. Sonic's object collision handling has been modified so that when he collides with the pole, the pole's routine will advance to _Pole_Grab_, which then immediately falls through to _Pole_Hang_.
 
 # Sprite Data
-* **Art Tiles:** [_artnem/LZ Breakable Pole.asm_](../blob/S1F-StockDriver/artnem/LZ%20Breakable%20Pole.nem) (8 tiles; Nemesis-compressed)
+* **Art Tiles:** [_artnem/LZ Breakable Pole.nem_](../blob/S1F-StockDriver/artnem/LZ%20Breakable%20Pole.nem) (8 tiles; Nemesis-compressed)
 * **Sprite Mappings:** [__maps/Pole that Breaks.asm_](../blob/S1F-StockDriver/_maps/Pole%20that%20Breaks.asm)
 * **VRAM Location:** _ArtTile_LZ_Pole_ ($445)
 
