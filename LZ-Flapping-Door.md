@@ -1,3 +1,6 @@
+| <- $0B: [LZ Breakable Pole](./LZ-Breakable-Pole) | [Object List](./Editing-Objects#object-pointers) | $0D: [Signpost](./Signpost) -> |
+| -- | -- | -- |
+
 <img width="320" height="240" alt="S1Fixed_000" src="https://github.com/user-attachments/assets/6d568aa7-100c-43a8-9f96-e4b35ff61e8e" />
 
 The Flapping Door is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. It appears just before water tunnels, opening and closing at timed intervals. When closed, the water tunnel is disabled. When it opens, the tunnel is enabled, resulting in Sonic being dragged into the tunnel if he is within range. The object is solid, and can be pushed, as well as stood upon (though the latter is not possible in normal gameplay).
@@ -10,7 +13,7 @@ This object's subtype dictates how long it waits before opening/closing. The for
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | ID | Render | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos | YPos | YPos |
 | **1x** | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | AniFrame | Anim | PrevAnim | FrameTime | DelayTime |
-| **2x** | ~ | ~ | ~ | DispWidth | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **2x** | ~ | ~ | ~ | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 | **3x** | Wait | Wait | Time | Time | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
 # Code File
