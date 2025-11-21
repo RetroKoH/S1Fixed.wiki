@@ -19,7 +19,7 @@ The formula is `subtype*60`.
 | **3x** | Wait | Wait | Time | Time | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
 # Code File
-[_incObj/0C Flapping Door](../blob/S1F-StockDriver/_incObj/0C%20Flapping%20Door.asm)
+_[_incObj/0C Flapping Door.asm](../blob/S1F-StockDriver/_incObj/0C%20Flapping%20Door.asm)_
 
 # Changes from Sonic 1
 * Word-length obPriority pointer due to the new Priority Manager.
@@ -29,7 +29,7 @@ The formula is `subtype*60`.
 * The object has been completely reworked so that it is solid on both sides, and works correctly if mirrored horizontally. The animation script was also altered slightly as a part of this rework. (Credit: Hivebrain).
 
 # Sprite Data
-* **Art Tiles:** [_artnem/LZ Breakable Pole.asm_](../blob/S1F-StockDriver/artnem/LZ%20Flapping%20Door.nem) (32 tiles; Nemesis-compressed)
+* **Art Tiles:** [_artnem/LZ Breakable Pole.nem_](../blob/S1F-StockDriver/artnem/LZ%20Flapping%20Door.nem) (32 tiles; Nemesis-compressed)
 * **Sprite Mappings:** [__maps/Flapping Door.asm_](../blob/S1F-StockDriver/_maps/Flapping%20Door.asm)
 * **VRAM Location:** _ArtTile_LZ_Pole_ ($445)
 * **Animation Script:** [__anim/Flapping Door.asm_](../blob/S1F-StockDriver/_anim/Flapping%20Door.asm)
