@@ -1,0 +1,4 @@
+| <- $76: [Spring Yard Boss Blocks](./Spring-Yard-Boss-Blocks) | [Object List](./Editing-Objects#object-pointers) | $78: [Caterkiller badnik](./Caterkiller-Badnik) -> |
+| :--- | :---: | ---: |
+
+The Labyrinth Zone Boss is an object in Sonic the Hedgehog, serving as one of 6 boss fight objects in the game. It is comprised of 3 parts: Eggman's ship, Eggman's face, and the exhaust flame in the back of the ship. Unlike other bosses, this boss doesn't have any additional weapons or objects, aside from the zone-specific obstacles that make up the boss arena. Like all other bosses, this object, specifically the ship, is programmed to take 8 hits from Sonic before entering an [exploding](./Boss-Explosion) routine. The level ends as the boss flees, unlocking the screen and clearing the way for the [Prison Capsule](./Prison-Capsule).
