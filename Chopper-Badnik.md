@@ -1,0 +1,4 @@
+| <- $2A: [SBZ Small Door](./SBZ-Small-Door) | [Object List](./Editing-Objects#object-pointers) | $2C: [Jaws Badnik](./Jaws-Badnik) -> |
+| :--- | :---: | ---: |
+
+The Chopper Badnik is an object in Sonic the Hedgehog, appearing in Green Hill Zone. Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. The Chopper appears from underneath [bridges](./GHZ-Bridge), leaping up and gnashing at the air, before falling back down below.
