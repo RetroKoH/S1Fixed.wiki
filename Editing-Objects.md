@@ -62,7 +62,7 @@ A file containing a list of pointers to every single object in the game can be f
 | 35 | [Burning Grass](./Burning-Grass) | ... |
 | 36 | [Spikes](./Spikes) | This object will see enhancements in the future. |
 | 37 | [Lost Rings](./Lost-Rings) | This object has seen a massive overhaul from numerous editors, and now includes magnetic and badnik functionality. |
-| 38 | [Shield(s)](./Shield(s)) | This object now loads its art dynamically, and can include all Sonic 3K shields. |
+| 38 | [Shield(s)](./Shield) | This object now loads its art dynamically, and can include all Sonic 3K shields. |
 | 39 | [GAME OVER](./GAME-OVER) | This object has received minor improvements and a minor bugfix (Credit: RetroKoH) |
 | 3A | [Got Through Card](./Got-Through-Card) | This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
 | 3B | [Purple Rock](./Purple-Rock) | This object will receive push and break functionality in the future. |
