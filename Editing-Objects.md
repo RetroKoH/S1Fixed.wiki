@@ -67,7 +67,7 @@ A file containing a list of pointers to every single object in the game can be f
 | 3A | [Got Through Card](./Got-Through-Card) | This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
 | 3B | [Purple Rock](./Purple-Rock) | This object will receive push and break functionality in the future. |
 | 3C | [Smashable Wall](./Smashable-Wall) | This object has been slightly optimized, and breaks for Flame Shields and Super Sonic. |
-| 3D | [Boss - Green Hill Zone](./Boss-GHZ) | Code cleanup and dynamic art incoming. |
+| 3D | [Boss - Green Hill Zone](./Green-Hill-Boss) | Code cleanup and dynamic art incoming. |
 | 3E | [Prison Capsule](./Prison-Capsule) | ... |
 | 3F | [Boss Explosion](./Boss-Explosion) | This could be a subtype of Obj27 if you need an object index. |
 | 40 | [Moto Bug Badnik](./Moto-Bug-Badnik) | This object might(?) receive a new subtype in the future. |
