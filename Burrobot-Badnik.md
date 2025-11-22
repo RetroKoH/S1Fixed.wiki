@@ -1,0 +1,4 @@
+| <- $2B: [Jaws Badnik](./Jaws-Badnik) | [Object List](./Editing-Objects#object-pointers) | $2E: [Monitor Contents](./Monitor-Contents) -> |
+| :--- | :---: | ---: |
+
+The Burrobot Badnik is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. as well as Scrap Brain Zone Act 3. Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. Burrobot hides within the ground, its drill nose barely visible as it lies in wait. When Sonic approaches, it pops up into the air to attack. It then moves along the ground, sometimes hopping into the air.
