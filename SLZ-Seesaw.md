@@ -1,0 +1,4 @@
+| <- $5D: [SLZ Fan](./SLZ-Fan) | [Object List](./Editing-Objects#object-pointers) | $5F: [Bomb badnik](./Bomb-Badnik) -> |
+| :--- | :---: | ---: |
+
+The Seesaw is an object in Sonic the Hedgehog, found in Star Light Zone. It functions as a top-solid platform with three "modes": Down-to-Up, Up-to-Down, and Flat. Its mode changes either as Sonic walks along it, or if Sonic (or an accompanying spikeball) land on one side. When Sonic jumps onto one side, he launches the spikeball on the other end into the air. It flies up in an arc, before coming down on the side that Sonic was on when it was launched up. Sonic can use this to launch himself high into the air.
