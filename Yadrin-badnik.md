@@ -1,0 +1,4 @@
+| <- $4F: [Splats Badnik](./Splats-Badnik) | [Object List](./Editing-Objects#object-pointers) | $51: [Smashable Green Block](./Smashable-Green-Block) -> |
+| :--- | :---: | ---: |
+
+The Yadrin Badnik is an object in Sonic the Hedgehog, appearing in Spring Yard Zone. Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. Yadrin behaves similarly to the [Moto Bug](./Moto-Bug-Badnik), patrolling the area, and turning when it reaches a ledge. Unlike the Moto Bug, it has harmful spikes on its back, so Sonic should roll into it to defeat it.
