@@ -1,0 +1,4 @@
+| <- $4E: [MZ Wall of Lava](./MZ-Wall-of-Lava) | [Object List](./Editing-Objects#object-pointers) | $50: [GHZ Edge Walls](./GHZ-Edge-Walls) -> |
+| :--- | :---: | ---: |
+
+The Splats Badnik is a restored beta object in Sonic the Hedgehog, appearing in Spring Yard Zone via Debug Mode. Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. Splats hops forward on its pogo stick, damaging Sonic if he stays in its movement path. There are plans to implement multiple types based on both the prototype, and Sonic 1 (2013).
