@@ -1,0 +1,4 @@
+| <- $5F: [Bomb badnik](./Bomb-Badnik) | [Object List](./Editing-Objects#object-pointers) | $61: [LZ Blocks](./LZ-Blocks) -> |
+| :--- | :---: | ---: |
+
+The Orbinaut Badnik is an object in Sonic the Hedgehog, appearing in Labyrinth and Star Light Zone. Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. Orbinauts come in two colors, and their behavior depends on their color. Blue and Red Orbinauts will throw their spikeballs at Sonic, while Green and Yellow Orbinauts keep its spikeballs close, in a defensive manner.
