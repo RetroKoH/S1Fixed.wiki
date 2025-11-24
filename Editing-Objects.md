@@ -104,7 +104,7 @@ A file containing a list of pointers to every single object in the game can be f
 | 5F | [Bomb badnik](./Bomb-Badnik) | Shrapnel spawning optimized by RetroKoH. |
 | 60 | [Orbinaut badnik](./Orbinaut-Badnik) | ... |
 | 61 | [LZ Blocks](./LZ-Blocks) | ... |
-| 62 | [LZ Gargoyle and Fireball](./LZ-Gargoyle-and-Fireball) | ... |
+| 62 | [LZ Gargoyle (and Fireball)](./LZ-Gargoyle) | ... |
 | 63 | [LZ Conveyor Platforms](./LZ-Conveyor-Platforms) | Might make the wheel a Scenery subtype. |
 | 64 | [Bubbler and Air Bubbles](./Bubbler-and-Air-Bubbles) | ... |
 | 65 | [LZ Waterfalls](./LZ-Waterfalls) | ... |
