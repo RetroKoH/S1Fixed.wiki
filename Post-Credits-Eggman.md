@@ -5,3 +5,6 @@ Post-Credits Eggman is an object in Sonic the Hedgehog, appearing just after the
 
 If all emeralds were obtained, he will stomp down on a piece of text saying "END".  
 If all emeralds were not obtained, he will juggle the remaining [emeralds](./Post-Credits-Emeralds) in his hands, with text saying "TRY AGAIN".
+
+# Subtypes
+This object has no subtypes.
