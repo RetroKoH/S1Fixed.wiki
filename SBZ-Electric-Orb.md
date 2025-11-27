@@ -3,7 +3,7 @@
 
 <img width="320" height="240" alt="S1Fixed_001" src="https://github.com/user-attachments/assets/a67fc0a7-752e-406a-86d9-fe3e02b1e58f" />
 
-The Electric Orb is an object in Sonic the Hedgehog, appearing in Scrap Brain Zone Acts 1 and 2. It starts out inactive, appearing only as an orb. After a set period of time, it emits sparks which can damage Sonic. The subtype determines how quickly it emanates sparks.
+The Electric Orb is an object in Sonic the Hedgehog, appearing in Scrap Brain Zone Acts 1 and 2. It starts out inactive, appearing only as an orb. After a set period of time, it emits sparks which can damage Sonic.
 
 # Subtypes
 This object's subtype, capped at $F, determines the bitmask applied to the frame timer to determine when the object should emit sparks.  
