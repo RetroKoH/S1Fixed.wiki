@@ -32,7 +32,7 @@ _[_incObj/6D Flamethrower.asm](../blob/S1F-StockDriver/_incObj/6D%20Flamethrower
 * ELECTIVE MOD: Negated by the Flame Shield if S3KShields are enabled.
 
 # Sprite Data
-* **Art Tiles:** [_artnem/SBZ Flamethrower.nem_](../blob/S1F-StockDriver/artnem/SBZ%20Flamethrower.nem) (20 tiles; Nemesis-compressed)
+* **Art Tiles:** [_artnem/SBZ Flamethrower.nem_](../blob/S1F-StockDriver/artnem/SBZ%20Flamethrower.nem) (28 tiles; Nemesis-compressed)
 * **Sprite Mappings:** [__maps/Flamethrower.asm_](../blob/S1F-StockDriver/_maps/Flamethrower.asm)
 * **VRAM Location:** _ArtTile_SBZ_Flamethrower_ ($47E)
 * **Animation Script:** [__anim/Flamethrower.asm_](../blob/S1F-StockDriver/_anim/Flamethrower.asm)
