@@ -1,5 +1,8 @@
 In most older-generation video games, a **sprite** is a graphic made of art tiles that can move around the screen. The combination and arrangement of tiles is referred to as a **sprite mapping**. Sprites are often a visual representation of an object they are associated with, though this is not always the case. On the Sega Mega Drive, sprites consist of one or more **sprite map pieces**. Each map piece can be 1–4 tiles wide or tall (so anywhere from 1 to 16 tiles total). By combining map pieces, you can create more complex sprites.  
 
+# S1Fixed Sprite Directory
+A full directory for every sprite in the game can be found [here](./Sprite-Directory).
+
 # What are map pieces?
 A sprite mapping piece includes the following data:
 * X and Y position values (Relative to the base position of the sprite (usually its object))
