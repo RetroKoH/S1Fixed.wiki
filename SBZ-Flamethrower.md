@@ -28,6 +28,7 @@ _[_incObj/6D Flamethrower.asm](../blob/S1F-StockDriver/_incObj/6D%20Flamethrower
 * Word-Length obRespawnAddr added due to the S3K Object Manager.
 * Optimal Animation loading (changed addressing mode).
 * The object has been slightly rewritten to more efficiently handle animations and collision properties. (Credit: Hivebrain).
+* BUGFIX: Flamethrower now plays SFX the first time it emits fire after being spawned (Credit: Hivebrain).
 * ELECTIVE MOD: Negated by the Flame Shield if S3KShields are enabled.
 
 # Sprite Data
