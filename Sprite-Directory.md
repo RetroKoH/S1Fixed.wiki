@@ -28,3 +28,22 @@ Here is a complete directory of every sprite in S1Fixed. They are sorted in alph
 | [Shield (Bubble)](./Sprite:-Bubble-Shield) | ... |
 | [Shield (Flame)](./Sprite:-Flame-Shield) | ... |
 | [Shield (Lightning)](./Sprite:-Lightning-Shield) | ... |
+
+# Badniks
+| Sprite Name | Notes |
+| ------------- | ----- |
+| [Ball Hog Badnik](./Sprite:-Ball-Hog) | SBZ |
+| [Basaran Badnik](./Sprite:-Basaran) | MZ |
+| [Bomb Badnik](./Sprite:-Bomb) | SLZ, SBZ |
+| [Burrobot Badnik](./Sprite:-Burrobot) | LZ |
+| [Buzz Bomber Badnik](./Sprite:-Buzz-Bomber) | GHZ, MZ, SYZ |
+| [Caterkiller Badnik](./Sprite:-Burrobot) | MZ, SYZ*, SBZ |
+| [Chopper Badnik](./Sprite:-Chopper) | GHZ |
+| [Crabmeat Badnik](./Sprite:-Chopper) | GHZ, SYZ |
+| [Jaws Badnik](./Sprite:-Jaws) | LZ |
+| [Moto Bug Badnik](./Sprite:-Moto-Bug) | GHZ |
+| [Newtron Badnik](./Sprite:-Newtron) | GHZ |
+| [Orbinaut Badnik](./Sprite:-Orbinaut) | LZ, SLZ, SBZ* |
+| [Roller Badnik](./Sprite:-Roller) | SYZ |
+| [Yadrin Badnik](./Sprite:-Yadrin) | MZ*, SYZ |
+
