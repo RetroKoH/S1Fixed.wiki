@@ -1,0 +1,20 @@
+Here is a complete directory of every sprite in S1Fixed. They are sorted in alphabetical order, according to their name in the S1Fixed disassembly's Flex2 INI. Every sprite mapping will be broken down in the universal MapMacros format utilized in the disassembly. Information regarding associated art tiles, VRAM location, DPLCs, and animations will be included in the page, along with a visual breakdown.
+
+# Common
+| Sprite Name | Notes |
+| ------------- | ----- |
+| [Dust Effects](./Sprite:-Dust-Effects) | ... |
+| [Explosion (Item)](./Sprite:-Item-Explosion) | ... |
+| [Giant Ring](./Sprite:-Giant-Ring) | ... |
+| [Goggles](./Sprite:-Goggles) | Incomplete |
+| [Hidden Points Bonus](./Sprite:-Hidden-Points-Bonus) | ... |
+| [Invisible Solid Block](./Sprite:-Invisible-Solid-Block) | ... |
+| [Lamppost](./Sprite:-Lamppost) | ... |
+| [Monitors](./Sprite:-Monitors) | Includes S3K Monitor Data |
+| [Prison Capsule](./Sprite:-Prison-Capsule) | ... |
+| [Ring](./Sprite:-Ring) | ... |
+| [Signpost](./Sprite:-Signpost) | ... |
+| [Sonic](./Sprite:-Sonic) | Incomplete (walking mid-frames) |
+| [Sonic (Super)](./Sprite:-Super-Sonic) | Incomplete (walking mid-frames; Wall jump) |
+| [Spikes](./Sprite:-Spikes) | ... |
+| [Springs](./Sprite:-Springs) | ... |
