@@ -9,3 +9,32 @@ This object has two aesthetic forms: broken pipe and valve. Flamethrowers facing
 
 # Subtypes
 This object's subtype follows the following bit format: `%FFFFWWWW`.
+* FFFF - time flame is on (*32 frames)
+* WWWW - wait time between flames (*32 frames)
+
+# Object Status Table
+|    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **0x** | ID | Render | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos | YPos | YPos |
+| **1x** | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | AniFrame | Anim | PrevAnim | FrameTime | DelayTime |
+| **2x** | ColType | ~ | ~ | DispWid | Routine | ~ | ~ | obShieldProp | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | FlameTime | FlameTime | FlameOn | FlameOn | FlameOff | FlameOff | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+
+# Code File
+_[_incObj/6D Flamethrower.asm](../blob/S1F-StockDriver/_incObj/6D%20Flamethrower.asm)_
+
+# Changes from Sonic 1
+* Word-length obPriority pointer due to the new Priority Manager.
+* Word-Length obRespawnAddr added due to the S3K Object Manager.
+* Optimal Animation loading (changed addressing mode).
+* The object has been slightly rewritten to more efficiently handle animations and collision properties. (Credit: Hivebrain).
+* ELECTIVE MOD: Negated by the Flame Shield if S3KShields are enabled.
+
+# Sprite Data
+* **Art Tiles:** [_artnem/SBZ Flamethrower.nem_](../blob/S1F-StockDriver/artnem/SBZ%20Flamethrower.nem) (20 tiles; Nemesis-compressed)
+* **Sprite Mappings:** [__maps/Flamethrower.asm_](../blob/S1F-StockDriver/_maps/Flamethrower.asm)
+* **VRAM Location:** _ArtTile_SBZ_Flamethrower_ ($47E)
+* **Animation Script:** [__anim/Flamethrower.asm_](../blob/S1F-StockDriver/_anim/Flamethrower.asm)
+
+# Later Game Equivalents
+* ???
