@@ -1,4 +1,4 @@
-Here is a complete directory of every sprite in S1Fixed. They are sorted in alphabetical order, according to their name in the S1Fixed disassembly's Flex2 INI. Every sprite mapping will be broken down in the universal MapMacros format utilized in the disassembly. Information regarding associated art tiles, VRAM location, DPLCs, and animations will be included in the page, along with a visual breakdown.
+Here is a complete directory of every sprite in S1Fixed. They are sorted in alphabetical order, according to their name in the S1Fixed disassembly's Flex2 INI. Every sprite mapping will be broken down in the universal MapMacros format utilized in the disassembly. Information regarding associated art tiles, VRAM location, DPLCs, and animations will be included in the page.
 
 # Common
 | Sprite Name | Notes |
@@ -18,3 +18,13 @@ Here is a complete directory of every sprite in S1Fixed. They are sorted in alph
 | [Sonic (Super)](./Sprite:-Super-Sonic) | Incomplete (walking mid-frames; Wall jump) |
 | [Spikes](./Sprite:-Spikes) | ... |
 | [Springs](./Sprite:-Springs) | ... |
+
+# Shields
+| Sprite Name | Notes |
+| ------------- | ----- |
+| [InstaShield](./Sprite:-InstaShield) | ... |
+| [Invincibility](./Sprite:-Invincibility) | ... |
+| [Shield (Blue)](./Sprite:-Blue-Shield) | ... |
+| [Shield (Bubble)](./Sprite:-Bubble-Shield) | ... |
+| [Shield (Flame)](./Sprite:-Flame-Shield) | ... |
+| [Shield (Lightning)](./Sprite:-Lightning-Shield) | ... |
