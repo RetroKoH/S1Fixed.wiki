@@ -26,6 +26,7 @@ This page will contain a list of guides for you to apply any of the various perm
 * [Reimplementing Unused Monitors](./Reimplementing-Unused-Monitors)
 
 # Optimizations
+* [Micro-Optimizations](./Micro-Optimizations)
 * [Optimized Object Movement](./Optimized-Object-Movement)
 * [Optimized In-Air Collision](./Optimized-In-Air-Collision)
 * [Optimal Data Compression](./Optimal-Data-Compression)
