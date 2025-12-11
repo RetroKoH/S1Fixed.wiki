@@ -6,6 +6,7 @@ This page will contain a list of guides for you to apply any of the various elec
 * [Air Roll](./Adding-The-Air-Roll)
 * [Drop Dash](./Adding-The-Drop-Dash)
 * [S3K Shield Abilities](./Adding-S3K-Shields)
+* Wall Jump
 * [Super Sonic (Adds a 7th Emerald)](./Adding-Super-Sonic)
 
 # Special Stages
