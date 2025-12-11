@@ -30,6 +30,22 @@ This page will contain a list of guides for you to apply any of the various elec
 * [Faster/Instant Score Tally](./Faster-Instant-Score-Tally)
 * [Random Monitors](./Random-Monitors)
 * [Cool Bonus](./Cool-Bonus)
+* Perfect Bonus
+
+# Enemy Mods
+* Alter Motobug Movement Behavior
+* Implement Buzz Bomber's Missile Explosion
+* Make Choppers Flip Over When Jumping
+* Make Green Newtrons Reappear
+* Alter Caterkiller Length
+* Make Jaws Pursue Sonic
+* Make Green Orbinaut Expand Orbs
+* Make Active Bombs Follow Sonic
+
+# Boss Mods
+* Make GHZ Eggman Untouchable At Start
+* Make Swinging Ball Rotate
+* Change Number of Pistons Moving in Final
 
 # Prototype Elements
 * [Prototype Sonic Palette](./Prototype-Sonic-Palette)
