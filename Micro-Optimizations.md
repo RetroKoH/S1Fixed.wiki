@@ -1,6 +1,8 @@
 _(Compilation Guide by RetroKoH)_  
 The following is a collection of micro-optimizations made throughout S1Fixed. Credit for each one is attributed based on where and how I learned about said method when applying it to S1Fixed.
 
+In-depth information on potential optimizations can be found [at this page](https://gist.github.com/flamewing/ad17bf22875be36ad4ae26f159a94f8b). (Credit: flamewing)
+
 # Quick Moves
 _Credit: Filter_  
 Throughout your disassembly, you'll find instructions moving number values to data registers (d0-d7). Here is one example that we will focus on for the purposes of this guide:
