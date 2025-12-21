@@ -13,7 +13,7 @@ This object has no subtypes.
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | ID | Render | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos | YPos | YPos |
 | **1x** | VelX | VelX | VelY | VelY | ~ | ~ | Height | Width | Priority | Priority | Frame | AniFrame | Anim | PrevAnim | FrameTime | DelayTime |
-| **2x** | Inertia | Inertia | Status | DispWid | Routine | DblJumpProp* | Angle | ~ | WallJump* | WallJump* | AutoRollFlag+ | ~ | ~ | ~ | ~ | DblJumpFlag* |
+| **2x** | Inertia | Inertia | Status | DispWid | Routine | ~ | Angle | ~ | WallJump* | WallJump* | AutoRollFlag+ | ~ | ~ | ~ | DblJumpFlag* | DblJumpProp* |
 | **3x** | Invuln | Invinc | Shoes | ~ | ~ | CtrlLock** | FrontAngle | RearAngle | OnWheel | Status2nd* | RestartTimer | RestartTimer | Jumping | LRLock | PlatformAddr | PlatformAddr |
 * (+) This is the default function of this RAM byte, but also serves as the SpinDashFlag, if the relevant elective mod is enabled.
 * (*) These OST variables are only used if certain elective mods are active.
