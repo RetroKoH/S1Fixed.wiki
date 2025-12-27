@@ -24,3 +24,16 @@ Rock_Solid:	; Routine 2
 	bsr.w	SolidObject	; check for Sonic's collision
 ```
 The result is the exact same, AND it clears out the entire register when loading the value, which can be quite helpful. Do note that the moveq instruction only works on immediate number vales and data registers, hence why we didn't change the 4th instruction. Also, we are limited to a range of $00-$7F when using this instruction.
+
+# Quicker AND Instructions
+_Credit: TheBlad768_
+It is quite common that you will want to use an AND instruction to isolate specific bits of a value to test for certain conditions. This is most commonly done with the `obSubtype` and `obStatus` OST bytes. This often looks something like:  
+```asm
+	move.b	obSubtype(a0),d0
+	andi.b	#$1F,d0
+```
+Note that it's possible to see `moveq	#0,d0` above these instructions in order to clear the register. Now, this works, and there is absolutely nothing wrong with it, but we can optimize this, AND remove the need for a potential third clearing instruction by doing this instead:
+```asm
+	moveq	#$1F,d0
+	and.b	obSubtype(a0),d0
+```
