@@ -1,13 +1,15 @@
-Objects in Sonic 1 are pretty straight-forward to modify once you get the hang of ASM editing. Object RAM starts at $FFFFD000, and each object consists of $40 (64) bytes of RAM. This guide will introduce you to the basics of where to find objects, and how to understand the basics of how they work.
+Objects in S1Fixed are fairly straight-forward to modify once you get the hang of ASM editing. Object RAM starts at $FFFFD000, and each object consists of $40 (64) bytes of RAM. This guide will introduce you to the basics of where to find object code within the disassembly, how it works.
 
-# Object Pointers
-A file containing a list of pointers to every single object in the game can be found in __inc/Object Pointers.asm_. Each object is tied to a single-byte index number ranging from 00-FF. It's important to note that not every object ID value is used, and some point to objects that go unused in the built game. These pointers can be used for new objects that you may either want to create on your own, or port over from other games.
+For the purposes of this guide, I will assign one of two classifications to every object in the game: static objects, and dynamic objects. **Static** is the classification given to objects which are hard-coded into the object position layouts of each stage, loaded by **ObjPosLoad**. **Dynamic** is the classification given to objects that are dynamically spawned into the game at various points, either by pre-existing objects, Dynamic Level Events, Game Mode routines, or other means.
 
-**This object list is for S1Fixed. A note regarding stock Sonic 1 will be made as well.**  
+# Static Objects
+A file containing a list of pointers to every single static object in the game can be found in __inc/Object Pointers.asm_. Every static object is tied to a single-byte index number ranging from 01-FF. This index number is used to get the address of the start of the object's code, which then gets loaded into object RAM. It's important to note that not every object ID value is used, and some point to objects that go unused in the game. These pointers can be used for new objects that you may either want to create on your own, or port over from other games.
+
+**NOTE: This object list is for S1Fixed. Sonic 1's object pointer list will vary, though differences will be kept fairly minimal.**  
 
 | Index Number  | Object Name | Notes |
 | ------------- | --------------- | ----- |
-| 01 | [Sonic](./Sonic) | ... |
+| 01 | Unused | This ID slot is used for Sonic in Sonic 1 and Sonic 2. |
 | 02 | Unused | This ID slot is used for Tails in Sonic 2. |
 | 03 | [Path Swapper](./Path-Swapper) | ID slot unused in stock S1. In later games, 03 is also the Path Swapper object. |
 | 04 | [Auto Roll Tag](./Auto-Roll-Tag) | ID slot unused in stock S1. This object was back-ported from Sonic 2. |
@@ -150,6 +152,13 @@ A file containing a list of pointers to every single object in the game can be f
 | 8D | [Super Sonic Stars](./Super-Sonic-Stars) | Backported from Sonic 2 |
 | 8E | [After-Images](./After-Images) | Backported from S3K |
 | 8F | [Goggles](./Goggles) | In-progress restoration. |
+
+# Dynamic Objects
+These objects do not have an index number, due to not being loaded in by the Object Manager, and therefore not needing one. This allows users to make greater use of the limited slots available for static objects, which is vital if users wish to create new levels with new objects. Dynamic Objects can be found in the _**_incObj**_ folder, with a _--_ at the start of their filename. They are sorted here in alphabetical order.
+
+| Object Name | Notes |
+| --------------- | ----- |
+| [Sonic](./Sonic) | Formerly Object $01 |
 
 # Object Status Table (Object RAM)
 Every object in RAM in stock Sonic 1 (and S1Fixed) consists of $40 (64) bytes of data. Each byte serves a different purpose as it relates to how the object functions in the game. Some of the bytes' purposes are identical across all objects, while others are not. Many objects also have a slew of "scratch RAM" that you can make use of to add greater functionality to them.
