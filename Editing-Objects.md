@@ -176,15 +176,14 @@ Every object in RAM in stock Sonic 1 (and S1Fixed) consists of $40 (64) bytes of
 These OST bytes serve the same purpose across every object in the game, and shouldn't be used outside of their intended purpose. Doing so can cause significant issues.
 
 <details>
-<summary>$01-03 - obAddr</summary>
-This is the index number of the object. In _sonic.asm_, there is a function called **ExecuteObjects** that goes through the entirety of Object RAM and runs the code of every object loaded in RAM. To do so, it checks for these ID numbers. If it reads 00, it assumes there is no object, and moves on to the next space. Otherwise it pulls this value and runs a check against the Object Pointers list noted above, to find the address of the code to run. If an objects index number is changed at any point, either through a coded instruction or in real-time via RAM modding, it will begin running completely different code. In some instances, this may be desired, but in most cases, this can be troublesome.
-</details>
-
-<details>
-<summary>$01 - obRender</summary>
+<summary>$00 - obRender</summary>
 This is a bitfield which tells the game whether or not this object's sprite should be rendered on-screen or not, and how it should do so. Each bit provides a different function. I'll break this down in the future, but do note that this changes across games, and functionality in S1Fixed is slightly different than in stock Sonic 1.
 </details>
 
+<details>
+<summary>$01-03 - obAddr</summary>
+This is the starting address for the code of the object. In _sonic.asm_, there is a function called **ExecuteObjects** that goes through the entirety of Object RAM and runs the code of every object loaded in RAM. To do so, it checks for this address. If it reads `00 00 00 00`, it assumes there is no object, and moves on to the next space. Otherwise, the game jumps to this address to run the object's code. If an object's address is changed at any point, either through a coded instruction or in real-time via RAM modding, it will begin running different code. In most instances, this is desired, but in some cases, this can be troublesome, or even disastrous.
+</details>
 
 ### $02-03 - obGfx
 These two bytes tell the game where the object's starting art tile offset is in VRAM, as well as which palette line it should utilize for rendering. A full breakdown of this, along with the accompanying macro, is coming soon.
