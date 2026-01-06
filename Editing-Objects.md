@@ -176,25 +176,42 @@ Every object in RAM in stock Sonic 1 (and S1Fixed) consists of $40 (64) bytes of
 These OST bytes serve the same purpose across every object in the game, and shouldn't be used outside of their intended purpose. Doing so can cause significant issues.
 
 <details>
-<summary>$00 - obRender</summary>
-This is a bitfield which tells the game whether or not this object's sprite should be rendered on-screen or not, and how it should do so. Each bit provides a different function. I'll break this down in the future, but do note that this changes across games, and functionality in S1Fixed is slightly different than in stock Sonic 1.
+<summary><b>$00 - obRender</b></summary>
+This is a bitfield which tells the game whether or not this object's sprite should be rendered on-screen or not, and how it should be rendered, if so. Each bit provides a different function. I'll break this down in the future, but do note that this changes across games, and functionality in S1Fixed is slightly different than in stock Sonic 1.
 </details>
 
 <details>
-<summary>$01-03 - obAddr</summary>
+<summary><b>$01-03 - obAddr</b></summary>
 This is the starting address for the code of the object. In _sonic.asm_, there is a function called **ExecuteObjects** that goes through the entirety of Object RAM and runs the code of every object loaded in RAM. To do so, it checks for this address. If it reads `00 00 00 00`, it assumes there is no object, and moves on to the next space. Otherwise, the game jumps to this address to run the object's code. If an object's address is changed at any point, either through a coded instruction or in real-time via RAM modding, it will begin running different code. In most instances, this is desired, but in some cases, this can be troublesome, or even disastrous.
+
+**NOTE: The hardware MUST read all 4 bytes, from 00-04. The top byte is never used when a ROM address is loaded, hence why we use that byte for render flags. Special measures are taken to preserve the obRender byte whenever we change the code address.**
 </details>
 
-### $02-03 - obGfx
+<details>
+<summary><b>$04-05 - obGfx</b></summary>
 These two bytes tell the game where the object's starting art tile offset is in VRAM, as well as which palette line it should utilize for rendering. A full breakdown of this, along with the accompanying macro, is coming soon.
-### $04-07 - obMap
+</details>
+
+<details>
+<summary><b>$06-09 - obMap</b></summary>
 These four bytes contain a full address pointing to the location of this object's sprite mappings. Unless your object will NEVER be displayed on screen in some manner, it's not advised to change this value during runtime. Only set this in the object's code to a label pointing to sprite mappings.
-### $08-09 - obX
+</details>
+
+<details>
+<summary><b>$0A-0B - obX</b></summary>
 These two bytes are the integer portion of the object's current x-position within the "room" you are currently in. Said "room" almost always refers to the stage you're currently playing in, though there are exceptions.
-### $0A-0B - obXSub
+</details>
+
+<details>
+<summary><b>$0C-0D - obXSub</b></summary>
 These two bytes are the fraction, or subpixel, portion of the object's current x-position. Now, numbers in this game do not use actual floating point numbers, so the way that fractions work is like so. Let's say obX is set to $0014 (20 in decimal), and obXSub is set to $4000. Because obXSub is 2 bytes, it ranges from $0000 to $FFFF, for $10000 possible values. Now, $4000/$10000 is equal to 1/4, or 0.25. Therefore, when we combine all 4 bytes into $00144000, that means the object's x-position is equal to 20.25. The subpixel value is not used when placing the object on screen, but as it is incremented and it overflows, the integer portion gets incremented as a result, allowing it to work like a fraction.
-### $0C-0D - obY
+</details>
+
+<details>
+<summary><b>$0E-0F - obY</b></summary>
 These two bytes are the integer portion of the object's current y-position within the "room".
+</details>
+
 ### $0E-0F - obYSub
 These two bytes are the fraction, or subpixel, portion of the object's current y-position. The prior explanation applies here too.
 ### $18 - obPriority
