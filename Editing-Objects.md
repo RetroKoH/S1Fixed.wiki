@@ -7,6 +7,9 @@ A file containing a list of pointers to every single static object in the game c
 
 **NOTE: This object list is for S1Fixed. Sonic 1's object pointer list will vary, though differences will be kept fairly minimal.**  
 
+<details>
+<summary>Object Index List</summary>
+
 | Index Number  | Object Name | Notes |
 | ------------- | --------------- | ----- |
 | 01 | Unused | This ID slot is used for Sonic in Sonic 1 and Sonic 2. |
@@ -152,6 +155,8 @@ A file containing a list of pointers to every single static object in the game c
 | 8D | [Super Sonic Stars](./Super-Sonic-Stars) | Backported from Sonic 2 |
 | 8E | [After-Images](./After-Images) | Backported from S3K |
 | 8F | [Goggles](./Goggles) | In-progress restoration. |
+
+</details>
 
 # Dynamic Objects
 These objects do not have an index number, due to not being loaded in by the Object Manager, and therefore not needing one. This allows users to make greater use of the limited slots available for static objects, which is vital if users wish to create new levels with new objects. Dynamic Objects can be found in the _**_incObj**_ folder, with a _--_ at the start of their filename. They are sorted here in alphabetical order.
