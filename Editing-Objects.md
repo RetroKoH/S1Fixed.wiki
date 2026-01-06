@@ -161,9 +161,14 @@ A file containing a list of pointers to every single static object in the game c
 # Dynamic Objects
 These objects do not have an index number, due to not being loaded in by the Object Manager, and therefore not needing one. This allows users to make greater use of the limited slots available for static objects, which is vital if users wish to create new levels with new objects. Dynamic Objects can be found in the _**_incObj**_ folder, with a _--_ at the start of their filename. They are sorted here in alphabetical order.
 
+<details>
+<summary>Object List</summary>
+
 | Object Name | Notes |
 | --------------- | ----- |
 | [Sonic](./Sonic) | Formerly Object $01 |
+
+</details>
 
 # Object Status Table (Object RAM)
 Every object in RAM in stock Sonic 1 (and S1Fixed) consists of $40 (64) bytes of data. Each byte serves a different purpose as it relates to how the object functions in the game. Some of the bytes' purposes are identical across all objects, while others are not. Many objects also have a slew of "scratch RAM" that you can make use of to add greater functionality to them.
