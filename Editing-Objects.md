@@ -8,7 +8,7 @@ A file containing a list of pointers to every single static object in the game c
 **NOTE: This object list is for S1Fixed. Sonic 1's object pointer list will vary, though differences will be kept fairly minimal.**  
 
 <details>
-<summary>Object Index List</summary>
+<summary><b>Object Index List<b></summary>
 
 | Index Number  | Object Name | Notes |
 | ------------- | --------------- | ----- |
@@ -17,21 +17,21 @@ A file containing a list of pointers to every single static object in the game c
 | 03 | [Path Swapper](./Path-Swapper) | ID slot unused in stock S1. In later games, 03 is also the Path Swapper object. |
 | 04 | [Auto Roll Tag](./Auto-Roll-Tag) | ID slot unused in stock S1. This object was back-ported from Sonic 2. |
 | 05 | Unused | ... |
-| 06 | [Special Stage Cursor](./Special-Stage-Cursor) | This is a new object used in the new Special Stage Debug feature. |
-| 07 | [Dust Effects](./Dust-Effects) | This object was back-ported from Sonic 2.  |
-| 08 | [Water Splash](./Water-Splash) | ... |
-| 09 | [Special Stage Sonic](./Special-Stage-Sonic) | ... |
-| 0A | [Drowning Countdown](./Drowning-Countdown) | This object currently has a (rare) bug in S1Fixed that leads to a crash. |
-| 0B | [LZ Breakable Pole](./LZ-Breakable-Pole) |   |
-| 0C | [LZ Flapping Door](./LZ-Flapping-Door) |   |
+| 06 | Unused | ... |
+| 07 | Unused | ... |
+| 08 | Unused | ... |
+| 09 | Unused | ... |
+| 0A | Unused | ... |
+| 0B | [LZ Breakable Pole](./LZ-Breakable-Pole) | ... |
+| 0C | [LZ Flapping Door](./LZ-Flapping-Door) | ... |
 | 0D | [Signpost](./Signpost) | This object has seen significant changes, including dynamic art loading. |
-| 0E | [Title Screen Sonic](./Title-Screen-Sonic) | This object now uses dynamic art loading. |
-| 0F | [Press Start/TM](./PSBTM-Object) | The sprite blocker has been improved (Kilo), and a menu routine has been added for SaveProgressMod. |
-| 10 | [Subsprite Test](./Subsprite-Test-Object) | Created by Devon to demonstrate the subsprites system. |
+| 0E | Unused | ... |
+| 0F | Unused | ... |
+| 10 | Unused | ... |
 | 11 | [GHZ Bridge](./GHZ-Bridge) | This object now uses subsprites, like its Sonic 2 variant. |
 | 12 | [SYZ Light](./SYZ-Light) | This object now uses sync animations, and will be amalgamated with the Scenery object in the future. |
-| 13 | [Fireball Maker](./Fireball-Maker) | ... |
-| 14 | [Fireball](./Fireball) | This object has been slightly optimized by Hivebrain. |
+| 13 | [Fireball Maker](./Fireball-Maker) | The actual fireballs have been incorporated into this object. |
+| 14 | Unused | ... |
 | 15 | [Swinging Platforms](./Swinging-Platforms) | RAM usage has been altered slightly to accomodate the changes made to Obj48. |
 | 16 | [LZ Harpoon](./LZ-Harpoon) | This object has been reworked by Hivebrain and RetroKoH for increased functionality. |
 | 17 | [Spiked Log Helix](./Spiked-Log-Helix) | This object has been reworked by RetroKoH to use subsprites. Increased functionality is planned. |
@@ -43,38 +43,38 @@ A file containing a list of pointers to every single static object in the game c
 | 1D | ["Magic Switch"](./Unused-Magic-Switch) | (Unused in the final game) |
 | 1E | [Ball Hog Badnik](./Ball-Hog-Badnik) | The prototype version will be restored. |
 | 1F | [Crabmeat Badnik](./Crabmeat-Badnik) | ... |
-| 20 | [Ball Hog's Cannonball](./Cannonball) | A variant will be added for the prototype Ball Hog. |
-| 21 | [Invincibility Stars](./Invinc-Stars) | This ID slot was originally for the HUD. It's now for the inv. stars, which habe been split from the Shield object, and given dynamic art loading AND subsprite functionality. |
+| 20 | Unused | ... |
+| 21 | Unused | This ID slot was originally for the HUD. It was later repurposed for the invincibility stars. |
 | 22 | [Buzz Bomber Badnik](./Buzz-Bomber-Badnik) | ... |
-| 23 | [Buzz Bomber Missile](./Buzz-Bomber-Missile) | ... |
-| 24 | [Buzz Bomber Missile Explosion](./Unused-Missile-Explosion) | Unused in the final game, will be re-implemented as a mod. |
-| 25 | [Rings (Debug)](./Debug-Rings) | Due to the Rings Manager, this object is Debug-exclusive. Users planning to remove Debug Mode can replace this object. |
+| 23 | Unused | ... |
+| 24 | Unused | ... |
+| 25 | Unused | ... |
 | 26 | [Monitor](./Monitor) | Solidity improvements by RetroKoH. Further improvements to be made. |
-| 27 | [Item Explosion](./Item-Explosion) | ... |
+| 27 | Unused | ... |
 | 28 | [Animals](./Animals) | Additions and Improvements to this object are planned. |
-| 29 | [Points](./Points) | If you want to free VRAM or even remove score, you can remove/replace this object. |
+| 29 | Unused | ... |
 | 2A | [SBZ Small Door](./SBZ-Small-Door) | ... |
 | 2B | [Chopper Badnik](./Chopper-Badnik) | ... |
 | 2C | [Jaws Badnik](./Jaws-Badnik) | ... |
 | 2D | [Burrobot Badnik](./Burrobot-Badnik) | ... |
-| 2E | [Monitor Contents](./Monitor-Contents) | This object has seen improvements and additions by RetroKoH. |
+| 2E | Unused | ... |
 | 2F | [MZ Large Grassy Platforms](./MZ-Large-Grassy-Platforms) | ... |
 | 30 | [MZ Green Glass Blocks](./MZ-Green-Glass-Blocks) | This object currently has a minor priority bug. |
 | 31 | [Chained Stompers](./Chained-Stompers) | This object currently has one minor visual bug with the longest variant. |
 | 32 | [Button](./Button) | This object will see improved functionality (Credit: Malachi) |
 | 33 | [Pushable Blocks](./Pushable-Blocks) | ... |
-| 34 | [Title Cards](./Title-Cards) | This object interferes less with level art due to improved art loading. (Credit: Kilo, TheBlad768, RetroKoH) |
+| 34 | Unused | ... |
 | 35 | [Burning Grass](./Burning-Grass) | ... |
 | 36 | [Spikes](./Spikes) | This object will see enhancements in the future. |
-| 37 | [Lost Rings](./Lost-Rings) | This object has seen a massive overhaul from numerous editors, and now includes magnetic and badnik functionality. |
-| 38 | [Shield(s)](./Shield) | This object now loads its art dynamically, and can include all Sonic 3K shields. |
-| 39 | [GAME OVER](./GAME-OVER) | This object has received minor improvements and a minor bugfix (Credit: RetroKoH) |
-| 3A | [Got Through Card](./Got-Through-Card) | This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
+| 37 | Unused | ... |
+| 38 | Unused | ... |
+| 39 | Unused | ... |
+| 3A | Unused | ... |
 | 3B | [Purple Rock](./Purple-Rock) | This object will receive push and break functionality in the future. |
 | 3C | [Smashable Wall](./Smashable-Wall) | This object has been slightly optimized, and breaks for Flame Shields and Super Sonic. |
 | 3D | [Boss - Green Hill Zone](./Green-Hill-Boss) | Code cleanup and dynamic art incoming. |
 | 3E | [Prison Capsule](./Prison-Capsule) | ... |
-| 3F | [Boss Explosion](./Boss-Explosion) | This could be a subtype of Obj27 if you need an object index. |
+| 3F | Unused | ... |
 | 40 | [Moto Bug Badnik](./Moto-Bug-Badnik) | This object might(?) receive a new subtype in the future. |
 | 41 | [Springs](./Springs) | Air Collision for side springs will be added as a mod. Diagonal Springs MIGHT be added. |
 | 42 | [Newtron badnik](./Newtron-Badnik) | Green badnik will be fixed so that it can reappear. |
@@ -146,15 +146,6 @@ A file containing a list of pointers to every single static object in the game c
 | 84 | [Final Boss Cylinders](./Final-Boss-Cylinders) | ... |
 | 85 | [Boss - Final](./Boss-Final) | Code cleanup and dynamic art incoming. |
 | 86 | [Final Boss Plasma Launcher](./Final-Boss-Plasma-Launcher) | ... |
-| 87 | [Ending Sonic](./Ending-Sonic) | ... |
-| 88 | [Ending Emeralds](./Ending-Emeralds) | ... |
-| 89 | [Ending Logo](./Ending-Logo) | ... |
-| 8A | [Credits Text](./Credits-Text) | This will be removed in favor of either Enigma mappings or ASCII text. |
-| 8B | [Post-Credits Eggman](./Post-Credits-Eggman) | ... |
-| 8C | [Post-Credits Emeralds](./Post-Credits-Emeralds) | ... |
-| 8D | [Super Sonic Stars](./Super-Sonic-Stars) | Backported from Sonic 2 |
-| 8E | [After-Images](./After-Images) | Backported from S3K |
-| 8F | [Goggles](./Goggles) | In-progress restoration. |
 
 </details>
 
@@ -166,7 +157,40 @@ These objects do not have an index number, due to not being loaded in by the Obj
 
 | Object Name | Notes |
 | --------------- | ----- |
-| [Sonic](./Sonic) | Formerly Object $01 |
+| [After-Images](./After-Images) | Backported from S3K. Older versions of S1Fixed listed this as Object $8E. |
+| [Ball Hog's Cannonball](./Cannonball) | Formerly Object $20. A variant will be added for the prototype Ball Hog. |
+| [Boss Explosion](./Boss-Explosion) | Formerly Object $3F. This could be a subtype of Obj27 if you need an object index. |
+| [Buzz Bomber Missile](./Buzz-Bomber-Missile) | Formerly Object $23. |
+| [Buzz Bomber Missile Explosion](./Unused-Missile-Explosion) | Formerly Object $24. Unused in the final game, will be re-implemented as a mod. |
+| [Credits Text](./Credits-Text) | Formerly Object $8A. This will be removed in favor of either Enigma mappings or ASCII text. |
+| [Drowning Countdown](./Drowning-Countdown) | Formerly Object $0A. This object currently has a (rare) bug in S1Fixed that leads to a crash. |
+| [Dust Effects](./Dust-Effects) | This object was back-ported from Sonic 2. Older versions of S1Fixed listed this as Object $07. |
+| [Ending Emeralds](./Ending-Emeralds) | Formerly Object $88. |
+| [Ending Logo](./Ending-Logo) | Formerly Object $89. |
+| [Ending Sonic](./Ending-Sonic) | Formerly Object $87. |
+| [Fireball](./Fireball) | Formerly Object $14. |
+| [GAME OVER](./GAME-OVER) | Formerly Object $39. This object has received minor improvements and a minor bugfix (Credit: RetroKoH) |
+| [Goggles](./Goggles) | In-progress restoration. Older versions of S1Fixed listed this as Object $8F. |
+| [Got Through Card](./Got-Through-Card) | Formerly Object $3A. This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
+| [Invincibility Stars](./Invinc-Stars) | Split from the Shield object, and given dynamic art loading AND subsprite functionality. Older versions of S1Fixed listed this as Object $21. |
+| [Item Explosion](./Item-Explosion) | Formerly Object $27. |
+| [Lost Rings](./Lost-Rings) | Formerly Object $37. This object has seen a massive overhaul from numerous editors, and now includes magnetic and badnik functionality. |
+| [Monitor Contents](./Monitor-Contents) | Formerly Object $2E. This object has seen improvements and additions by RetroKoH. |
+| [Points](./Points) | Formerly Object $29. If you want to free VRAM or even remove score, you can remove/replace this object. |
+| [Post-Credits Eggman](./Post-Credits-Eggman) | Formerly Object $8B. |
+| [Post-Credits Emeralds](./Post-Credits-Emeralds) | Formerly Object $8C. |
+| [Rings (Debug)](./Debug-Rings) | Formerly Object $25. Due to the Rings Manager, this object is Debug-exclusive. Users planning to remove Debug Mode can remove this object. |
+| [Shield(s)](./Shield) | Formerly Object $38. This object now loads its art dynamically, and can include all Sonic 3K shields. |
+| [Sonic](./Sonic) | Formerly Object $01. |
+| [Special Stage Cursor](./Special-Stage-Cursor) | Older versions of S1Fixed listed this as Object $06. |
+| [Special Stage Sonic](./Special-Stage-Sonic) | Formerly Object $09. |
+| [Subsprite Test](./Subsprite-Test-Object) | Created by Devon to demonstrate the sub-sprites system. Older versions of S1Fixed listed this as Object $10. |
+| [Super Sonic Stars](./Super-Sonic-Stars) | Backported from Sonic 2. Older versions of S1Fixed listed this as Object $8D. |
+| [Title Cards](./Title-Cards) | Formerly Object $34. This object interferes less with level art due to improved art loading. (Credit: Kilo, TheBlad768, RetroKoH) |
+| [Title Screen Sonic](./Title-Screen-Sonic) | Formerly Object $0E. This object now uses dynamic art loading. |
+| [Press Start/TM](./PSBTM-Object) | Formerly Object $0F. The sprite blocker has been improved (Kilo), and a menu routine has been added for SaveProgressMod. |
+| [Water Splash](./Water-Splash) | Formerly Object $08. |
+| [Water Surface](./Water-Surface) | This object will see improvements, along with alternate sprites in a mod. |
 
 </details>
 
