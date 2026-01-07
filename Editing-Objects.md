@@ -97,7 +97,7 @@ A file containing a list of pointers to every single static object in the game c
 | 53 | [Collapsing Floors (MZ, SLZ, SBZ)](./Collapsing-Floors) | Optimized by RetroKoH. Shares some functionality with Obj1A. |
 | 54 | [Lava Tag](./Lava-Tag) | I might make an alternate version of this object that triggers death. |
 | 55 | [Basaran badnik](./Basaran-Badnik) | ... |
-| 56 | [Floating Blocks (SYZ/SLZ) and Doors (LZ)](./Floating-Blocks-and-Doors) | I might split this into different objects. |
+| 56 | [Floating Blocks (SYZ/SLZ) and Doors (LZ)](./Floating-Blocks-and-Doors) | I will split this into different objects. |
 | 57 | [Spiked Ball and Chain (SYZ and LZ)](./Spiked-Ball-and-Chain) | ... |
 | 58 | [SYZ Big Spiked Ball](./SYZ-Big-Spiked-Ball) | ... |
 | 59 | [SLZ Elevator](./SLZ-Elevator) | ... |
@@ -107,11 +107,11 @@ A file containing a list of pointers to every single static object in the game c
 | 5D | [SLZ Fan](./SLZ-Fan) | ... |
 | 5E | [SLZ Seesaw](./SLZ-Seesaw) | ... |
 | 5F | [Bomb badnik](./Bomb-Badnik) | Shrapnel spawning optimized by RetroKoH. |
-| 60 | [Orbinaut badnik](./Orbinaut-Badnik) | ... |
+| 60 | [Orbinaut badnik](./Orbinaut-Badnik) | The Orbinaut's orbiting spikeballs will be split off into a dynamic object. |
 | 61 | [LZ Blocks](./LZ-Blocks) | ... |
-| 62 | [LZ Gargoyle (and Fireball)](./LZ-Gargoyle) | ... |
+| 62 | [LZ Gargoyle (and Fireball)](./LZ-Gargoyle) | The Fireball will be split off into a dynamic object. |
 | 63 | [LZ Conveyor Platforms](./LZ-Conveyor-Platforms) | Might make the wheel a Scenery subtype. |
-| 64 | [Bubbler and Air Bubbles](./Bubbler-and-Air-Bubbles) | ... |
+| 64 | [Bubbler and Air Bubbles](./Bubbler-and-Air-Bubbles) | Bubbles will be split off from the Bubbler into a dynamic object. |
 | 65 | [LZ Waterfalls](./LZ-Waterfalls) | ... |
 | 66 | [SBZ Rotating Junction](./SBZ-Rotating-Junction) | ... |
 | 67 | [SBZ Convex Wheel (Running Disc)](./SBZ-Convex-Wheel) | ... |
@@ -137,8 +137,8 @@ A file containing a list of pointers to every single static object in the game c
 | 7B | [Star Light Boss Spikeballs](./Star-Light-Boss-Spikeballs) | ... |
 | 7C | Unused | This object slot was once for the Ring Flash object, which has been integrated into Obj4B, and no longer exists. |
 | 7D | [Hidden Bonus Flags](./Hidden-Bonus-Flags) | ... |
-| 7E | [Special Stage Results](./Special-Stage-Results) | ... |
-| 7F | [SS Results Chaos Emeralds](./SS-Results-Chao-Emeralds) | Could this be subsprites of Obj7E? |
+| 7E | Unused | ... |
+| 7F | Unused | ... |
 | 80 | [Continue Screen Elements](./Continue-Screen-Elements) | ... |
 | 81 | [Continue Screen Sonic](./Continue-Screen-Sonic) | Add alternate Peelout version if the move is enabled. |
 | 82 | [SBZ2 Eggman](./SBZ2-Eggman) | ... |
@@ -153,7 +153,7 @@ A file containing a list of pointers to every single static object in the game c
 These objects do not have an index number, due to not being loaded in by the Object Manager, and therefore not needing one. This allows users to make greater use of the limited slots available for static objects, which is vital if users wish to create new levels with new objects. Dynamic Objects can be found in the _**_incObj**_ folder, with a _--_ at the start of their filename. They are sorted here in alphabetical order.
 
 <details>
-<summary>Object List</summary>
+<summary><b>Object List</b></summary>
 
 | Object Name | Notes |
 | --------------- | ----- |
@@ -183,6 +183,8 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Shield(s)](./Shield) | Formerly Object $38. This object now loads its art dynamically, and can include all Sonic 3K shields. |
 | [Sonic](./Sonic) | Formerly Object $01. |
 | [Special Stage Cursor](./Special-Stage-Cursor) | Older versions of S1Fixed listed this as Object $06. |
+| [Special Stage Results](./Special-Stage-Results) | Formerly Object $7E. |
+| [Special Stage Results Chaos Emeralds](./SS-Results-Chao-Emeralds) | Formerly Object $7F. Could this be subsprites of Obj7E? |
 | [Special Stage Sonic](./Special-Stage-Sonic) | Formerly Object $09. |
 | [Subsprite Test](./Subsprite-Test-Object) | Created by Devon to demonstrate the sub-sprites system. Older versions of S1Fixed listed this as Object $10. |
 | [Super Sonic Stars](./Super-Sonic-Stars) | Backported from Sonic 2. Older versions of S1Fixed listed this as Object $8D. |
