@@ -302,7 +302,7 @@ This byte is used by nearly all objects as a means of program control. When an o
 This byte is used by many objects in subroutines involving angular movement. The most obvious example of this is Sonic, who runs and rolls along all manner of slopes throughout the game. Some objects use this byte in different manners.
 </details>
 
-## OST Bytes tied to animations
+## OST Bytes used by animated objects
 These OST bytes are used by the animation system.
 
 <details>
@@ -353,6 +353,45 @@ This byte is like a secondary obID value, so much so that this value is stored n
 <details>
 <summary><b>Scrapped OSTs</b></summary>
 <b>obSolid:</b> This byte was used in stock Sonic 1 as a status flag for solid objects. S1Fixed does away with this variable completely, following suit with Sonic 2 and Sonic 3K.
+</details>
+
+## OST Bytes used by boss objects
+These OST bytes are shared between boss objects.
+
+<details>
+<summary><b>$2F - obBoss_AttackFlag</b></summary>
+This byte serves as a flag to tell the face sub-object to initiate laughing animation.
+</details>
+
+<details>
+<summary><b>$30-31 - obBoss_BufferX</b></summary>
+This pair of bytes stores the boss' X-axis position, pre-movement.
+</details>
+
+<details>
+<summary><b>$32-33 - obBoss_BufferY</b></summary>
+This pair of bytes stores the boss' Y-axis position, pre-movement.
+</details>
+
+<details>
+<summary><b>$34-35 - obBoss_DelayTime</b></summary>
+This pair of bytes serves as a delay timer for various purposes.
+</details>
+
+<details>
+<summary><b>$36 - obBoss_FlashFrames</b></summary>
+This byte dictates how long the boss' ship should flash when hit. This also tells the face sub-object to display the "hurt" expression.
+</details>
+
+<details>
+<summary><b>$37 - obBoss_HoverAngle</b></summary>
+This byte is fed, similar to an angle, to CalcSine, to determine Y-axis positioning for the hover effect seen in some boss fights, such as Spring Yard Zone's boss.</details>
+
+<details>
+<summary><b>Scrapped OSTs</b></summary>
+<b>obBoss_3rdRout:</b> This byte shared the same RAM slot with `obSubtype` (a practice also seen in a select few other objects) and was used in stock Sonic 1 as a tertiary routine counter for some bosses in certain instances. Implementing obAddr allowed for this OST to be removed, with its function being passed over to Ob2ndRout, and the latter's function being passed to obRoutine.
+
+<b>obBoss_Parent:</b> In the original game, the sub-objects of the bosses (face, flame, and weapon) had 4 bytes of RAM dedicated to the address of the parent object, tbat being the ship. These sub-objects now only use two bytes for this purpose.
 </details>
 
 # Porting Objects to/from S1Fixed
