@@ -335,4 +335,4 @@ This byte is like a secondary obID value, so much so that this value is stored n
 There are a few things to make note of when porting objects to/from S1Fixed, and other engines, especially those built off of Sonic 2 or Sonic 3:
 * S1Fixed uses Sonic 2 format sprites (as of the time of writing). Adjustments to certain object mechanics such as crumbling ledges, as well as object sprite mappings, will need to be adjusted accordingly.
 * Aspects like Solidity only account for one player character, as opposed to two, like in Sonic 2 or Sonic 3K.
-* Objects use a single byte ID instead of an address. Certain aspects like subtypes and routine handling will be different in this engine compared to Sonic 3K.
+* Objects in RAM are headed by a reference address instead of a single byte ID. Certain aspects like subtypes and routine handling will be different in this engine compared to stock Sonic 1, or even Sonic 2.
