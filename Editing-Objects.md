@@ -259,8 +259,8 @@ The current sprite mapping frame being displayed.
 
 <details>
 <summary><b>$23 - obDispWid</b></summary>
-_This OST was named obActWid in the original disassembly._  
-Labeled as "action width" (now "display width") in the disassembly. I'll provide more info later.
+<i>This OST was named obActWid in the original disassembly.</i>  
+This OST byte signifies the intended width of the object's sprite. It is used in <b>BuildSprites</b> to determine whether or not the object's sprite is within the left or right side ofthe screen, and should be drawn. The engine cannot actively track the actual width of every individual frame at all times, so this value is used as a flat value to represent its visual width.
 </details>
 
 ## OST Bytes used by most objects, including Sonic
