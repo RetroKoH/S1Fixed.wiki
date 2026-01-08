@@ -57,14 +57,14 @@ A file containing a list of pointers to every single static object in the game c
 | 2B | [Chopper Badnik](./Chopper-Badnik) | ... |
 | 2C | [Jaws Badnik](./Jaws-Badnik) | ... |
 | 2D | [Burrobot Badnik](./Burrobot-Badnik) | ... |
-| 2E | Unused | ... |
-| 2F | [MZ Large Grassy Platforms](./MZ-Large-Grassy-Platforms) | ... |
+| 2E | [MZ Sinking Grassy Platforms](./MZ-Large-Grassy-Platforms) | Formerly a subtype of Obj2F. |
+| 2F | [MZ Large Grassy Platforms](./MZ-Large-Grassy-Platforms) | The sinking object has been split off into its own object. |
 | 30 | [MZ Green Glass Blocks](./MZ-Green-Glass-Blocks) | This object currently has a minor priority bug. |
 | 31 | [Chained Stompers](./Chained-Stompers) | This object currently has one minor visual bug with the longest variant. |
 | 32 | [Button](./Button) | This object will see improved functionality (Credit: Malachi) |
 | 33 | [Pushable Blocks](./Pushable-Blocks) | ... |
 | 34 | Unused | ... |
-| 35 | [Burning Grass](./Burning-Grass) | ... |
+| 35 | Unused | ... |
 | 36 | [Spikes](./Spikes) | This object will see enhancements in the future. |
 | 37 | Unused | ... |
 | 38 | Unused | ... |
@@ -105,9 +105,9 @@ A file containing a list of pointers to every single static object in the game c
 | 5B | [SLZ Staircase Blocks](./SLZ-Staircase-Blocks) | ... |
 | 5C | [SLZ Pylon](./SLZ-Pylon) | ... |
 | 5D | [SLZ Fan](./SLZ-Fan) | ... |
-| 5E | [SLZ Seesaw](./SLZ-Seesaw) | ... |
+| 5E | [SLZ Seesaw](./SLZ-Seesaw) | Spikeball split into its own sub-object. |
 | 5F | [Bomb badnik](./Bomb-Badnik) | Shrapnel spawning optimized by RetroKoH. |
-| 60 | [Orbinaut badnik](./Orbinaut-Badnik) | The Orbinaut's orbiting spikeballs will be split off into a dynamic object. |
+| 60 | [Orbinaut badnik](./Orbinaut-Badnik) | The Orbinaut's orbiting spikeballs are split off into a dynamic object. |
 | 61 | [LZ Blocks](./LZ-Blocks) | ... |
 | 62 | [LZ Gargoyle (and Fireball)](./LZ-Gargoyle) | The Fireball will be split off into a dynamic object. |
 | 63 | [LZ Conveyor Platforms](./LZ-Conveyor-Platforms) | Might make the wheel a Scenery subtype. |
@@ -139,13 +139,6 @@ A file containing a list of pointers to every single static object in the game c
 | 7D | [Hidden Bonus Flags](./Hidden-Bonus-Flags) | ... |
 | 7E | Unused | ... |
 | 7F | Unused | ... |
-| 80 | [Continue Screen Elements](./Continue-Screen-Elements) | ... |
-| 81 | [Continue Screen Sonic](./Continue-Screen-Sonic) | Add alternate Peelout version if the move is enabled. |
-| 82 | [SBZ2 Eggman](./SBZ2-Eggman) | ... |
-| 83 | [SBZ2 Eggman's Crumbling Floor](./SBZ2-Eggman's-Crumbling-Floor) | ... |
-| 84 | [Final Boss Cylinders](./Final-Boss-Cylinders) | ... |
-| 85 | [Boss - Final](./Boss-Final) | Code cleanup and dynamic art incoming. |
-| 86 | [Final Boss Plasma Launcher](./Final-Boss-Plasma-Launcher) | ... |
 
 </details>
 
@@ -160,8 +153,12 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [After-Images](./After-Images) | Backported from S3K. Older versions of S1Fixed listed this as Object $8E. |
 | [Ball Hog's Cannonball](./Cannonball) | Formerly Object $20. A variant will be added for the prototype Ball Hog. |
 | [Boss Explosion](./Boss-Explosion) | Formerly Object $3F. This could be a subtype of Obj27 if you need an object index. |
+| [Boss - Final](./Boss-Final) | Formerly Object $85. Code cleanup and dynamic art incoming. |
+| [Burning Grass](./Burning-Grass) | Formerly Object $35. Now spawned by Obj2E instead of Obj2F. |
 | [Buzz Bomber Missile](./Buzz-Bomber-Missile) | Formerly Object $23. |
 | [Buzz Bomber Missile Explosion](./Unused-Missile-Explosion) | Formerly Object $24. Unused in the final game, will be re-implemented as a mod. |
+| [Continue Screen Elements](./Continue-Screen-Elements) | Formerly Object $80. |
+| [Continue Screen Sonic](./Continue-Screen-Sonic) | Formerly Object $81. Add alternate Peelout version if the move is enabled. |
 | [Credits Text](./Credits-Text) | Formerly Object $8A. This will be removed in favor of either Enigma mappings or ASCII text. |
 | [Drowning Countdown](./Drowning-Countdown) | Formerly Object $0A. This object currently has a (rare) bug in S1Fixed that leads to a crash. |
 | [Dust Effects](./Dust-Effects) | This object was back-ported from Sonic 2. Older versions of S1Fixed listed this as Object $07. |
@@ -169,6 +166,9 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Ending Logo](./Ending-Logo) | Formerly Object $89. |
 | [Ending Sonic](./Ending-Sonic) | Formerly Object $87. |
 | [Fireball](./Fireball) | Formerly Object $14. |
+| [Final Zone Boss Cylinders](./Final-Boss-Cylinders) | Formerly Object $84. |
+| [Final Zone Plasma Balls](./Final-Boss-Plasma-Launcher) | Split off from the Spawner as its own object. |
+| [Final Zone Plasma Launcher](./Final-Boss-Plasma-Launcher) | Formerly Object $86. |
 | [GAME OVER](./GAME-OVER) | Formerly Object $39. This object has received minor improvements and a minor bugfix (Credit: RetroKoH) |
 | [Goggles](./Goggles) | In-progress restoration. Older versions of S1Fixed listed this as Object $8F. |
 | [Got Through Card](./Got-Through-Card) | Formerly Object $3A. This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
@@ -176,10 +176,13 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Item Explosion](./Item-Explosion) | Formerly Object $27. |
 | [Lost Rings](./Lost-Rings) | Formerly Object $37. This object has seen a massive overhaul from numerous editors, and now includes magnetic and badnik functionality. |
 | [Monitor Contents](./Monitor-Contents) | Formerly Object $2E. This object has seen improvements and additions by RetroKoH. |
+| [Orbinaut Spikeballs](./Orbinaut-Badnik) | Split off from Object $60. |
 | [Points](./Points) | Formerly Object $29. If you want to free VRAM or even remove score, you can remove/replace this object. |
 | [Post-Credits Eggman](./Post-Credits-Eggman) | Formerly Object $8B. |
 | [Post-Credits Emeralds](./Post-Credits-Emeralds) | Formerly Object $8C. |
 | [Rings (Debug)](./Debug-Rings) | Formerly Object $25. Due to the Rings Manager, this object is Debug-exclusive. Users planning to remove Debug Mode can remove this object. |
+| [SBZ2 Eggman](./SBZ2-Eggman) | Formerly Object $82. Switch Button split into a separate sub object. |
+| [SBZ2 Eggman's Crumbling Floor](./SBZ2-Eggman's-Crumbling-Floor) | Formerly Object $83. |
 | [Shield(s)](./Shield) | Formerly Object $38. This object now loads its art dynamically, and can include all Sonic 3K shields. |
 | [Sonic](./Sonic) | Formerly Object $01. |
 | [Special Stage Cursor](./Special-Stage-Cursor) | Older versions of S1Fixed listed this as Object $06. |
