@@ -126,15 +126,15 @@ A file containing a list of pointers to every single static object in the game c
 | 70 | [SBZ Girder](./SBZ-Girder) | ... |
 | 71 | [Invisible Solid Barrier](./Invisible-Solid-Barrier) | ... |
 | 72 | [SBZ Teleporter](./SBZ-Teleporter) | ... |
-| 73 | [Boss - Marble Zone](./Boss-MZ) | Code cleanup and dynamic art incoming. |
-| 74 | [Marble Boss Fire](./Marble-Boss-Fire) | ... |
-| 75 | [Boss - Spring Yard Zone](./Boss-SYZ) | Code cleanup and dynamic art incoming. |
-| 76 | [Spring Yard Boss Blocks](./Spring-Yard-Boss-Blocks) | ... |
-| 77 | [Boss - Labyrinth Zone](./Boss-LZ) | Code cleanup and dynamic art incoming. |
+| 73 | Unused | ... |
+| 74 | Unused | ... |
+| 75 | Unused | ... |
+| 76 | Unused | ... |
+| 77 | Unused | ... |
 | 78 | [Caterkiller badnik](./Caterkiller-Badnik) | Collision bugs fixed |
 | 79 | [Lamppost](./Lamppost) | ... |
-| 7A | [Boss - Star Light Zone](./Boss-SLZ) | Code cleanup and dynamic art incoming. |
-| 7B | [Star Light Boss Spikeballs](./Star-Light-Boss-Spikeballs) | ... |
+| 7A | Unused | ... |
+| 7B | Unused | ... |
 | 7C | Unused | This object slot was once for the Ring Flash object, which has been integrated into Obj4B, and no longer exists. |
 | 7D | [Hidden Bonus Flags](./Hidden-Bonus-Flags) | ... |
 | 7E | Unused | ... |
@@ -146,15 +146,13 @@ A file containing a list of pointers to every single static object in the game c
 These objects do not have an index number, due to not being loaded in by the Object Manager, and therefore not needing one. This allows users to make greater use of the limited slots available for static objects, which is vital if users wish to create new levels with new objects. Dynamic Objects can be found in the _**_incObj**_ folder, with a _--_ at the start of their filename. They are sorted here in alphabetical order.
 
 <details>
-<summary><b>Object List</b></summary>
+<summary><b>List of Dynamic Objects</b></summary>
 
 | Object Name | Notes |
 | --------------- | ----- |
 | [After-Images](./After-Images) | Backported from S3K. Older versions of S1Fixed listed this as Object $8E. |
 | [Ball Hog's Cannonball](./Cannonball) | Formerly Object $20. A variant will be added for the prototype Ball Hog. |
 | [Boss Explosion](./Boss-Explosion) | Formerly Object $3F. This could be a subtype of Obj27 if you need an object index. |
-| [Boss - Final](./Boss-Final) | Formerly Object $85. Code cleanup and dynamic art incoming. |
-| [Boss - Green Hill Zone](./Green-Hill-Boss) | Formerly Object $3D. Code cleanup and dynamic art incoming. |
 | [Burning Grass](./Burning-Grass) | Formerly Object $35. Now spawned by Obj2E instead of Obj2F. |
 | [Buzz Bomber Missile](./Buzz-Bomber-Missile) | Formerly Object $23. |
 | [Buzz Bomber Missile Explosion](./Unused-Missile-Explosion) | Formerly Object $24. Unused in the final game, will be re-implemented as a mod. |
@@ -167,9 +165,6 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Ending Logo](./Ending-Logo) | Formerly Object $89. |
 | [Ending Sonic](./Ending-Sonic) | Formerly Object $87. |
 | [Fireball](./Fireball) | Formerly Object $14. |
-| [Final Zone Boss Cylinders](./Final-Boss-Cylinders) | Formerly Object $84. |
-| [Final Zone Plasma Balls](./Final-Boss-Plasma-Launcher) | Split off from the Spawner as its own object. |
-| [Final Zone Plasma Launcher](./Final-Boss-Plasma-Launcher) | Formerly Object $86. |
 | [GAME OVER](./GAME-OVER) | Formerly Object $39. This object has received minor improvements and a minor bugfix (Credit: RetroKoH) |
 | [Goggles](./Goggles) | In-progress restoration. Older versions of S1Fixed listed this as Object $8F. |
 | [Got Through Card](./Got-Through-Card) | Formerly Object $3A. This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
@@ -198,6 +193,25 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Press Start/TM](./PSBTM-Object) | Formerly Object $0F. The sprite blocker has been improved (Kilo), and a menu routine has been added for SaveProgressMod. |
 | [Water Splash](./Water-Splash) | Formerly Object $08. |
 | [Water Surface](./Water-Surface) | This object will see improvements, along with alternate sprites in a mod. |
+
+</details>
+
+<details>
+<summary><b>List of Boss-Related Objects</b></summary>
+| Object Name | Notes |
+| --------------- | ----- |
+| [Boss - Final](./Boss-Final) | Formerly Object $85. Code cleanup and dynamic art incoming. |
+| [Boss - Green Hill Zone](./Green-Hill-Boss) | Formerly Object $3D. Code cleanup and dynamic art incoming. |
+| [Boss - Star Light Zone](./Boss-SLZ) | Formerly Object $7A. Code cleanup and dynamic art incoming. |
+| [Boss - Star Light Spikeballs](./Star-Light-Boss-Spikeballs) | Formerly Object $7B. |
+| [Boss - Marble Zone](./Boss-MZ) | Code cleanup and dynamic art incoming. |
+| [Marble Boss Fire](./Marble-Boss-Fire) | ... |
+| [Boss - Spring Yard Zone](./Boss-SYZ) | Code cleanup and dynamic art incoming. |
+| [Spring Yard Boss Blocks](./Spring-Yard-Boss-Blocks) | ... |
+| [Boss - Labyrinth Zone](./Boss-LZ) | Code cleanup and dynamic art incoming. |
+| [Final Zone Boss Cylinders](./Final-Boss-Cylinders) | Formerly Object $84. |
+| [Final Zone Plasma Balls](./Final-Boss-Plasma-Launcher) | Split off from the Spawner as its own object. |
+| [Final Zone Plasma Launcher](./Final-Boss-Plasma-Launcher) | Formerly Object $86. |
 
 </details>
 
