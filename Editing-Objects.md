@@ -138,7 +138,7 @@ A file containing a list of pointers to every single static object in the game c
 | 7C | Unused | This object slot was once for the Ring Flash object, which has been integrated into Obj4B, and no longer exists. |
 | 7D | [Hidden Bonus Flags](./Hidden-Bonus-Flags) | ... |
 | 7E | Unused | ... |
-| 7F | Unused | ... |
+| 7F | [SBZ3 Sliding Platform](./SBZ-Stomper-and-Door) | Formerly a subtype of Obj6B. Only seen in SBZ3, but can be placed in LZ. |
 
 </details>
 
