@@ -7,6 +7,21 @@ The Flamethrower is an object in Sonic the Hedgehog, appearing in Scrap Brain Zo
 
 This object has two aesthetic forms: broken pipe and valve. Flamethrowers facing up take the broken pipe appearance, while y-flipped flamethrowers facing down take the valve appearance.
 
+# Code
+**File:** _[_incObj/6D Flamethrower.asm](../blob/S1F-StockDriver/_incObj/6D%20Flamethrower.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-Length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Optimal Animation loading (changed addressing mode).</li>
+<li>The object has been slightly rewritten to more efficiently handle animations and collision properties. <i>(Credit: Hivebrain)</i>.</li>
+<li><b>BUGFIX:</b> Flamethrower now plays SFX the first time it emits fire after being spawned <i>(Credit: Hivebrain)</i>.</li>
+<li><b>ELECTIVE MOD:</b> Negated by the Flame Shield if S3KShields are enabled.</li>
+</ul>
+</details>
+
 # Subtypes
 This object's subtype follows the following bit format: `%FFFFWWWW`.
 * FFFF - time flame is on (*32 frames)
@@ -19,17 +34,6 @@ This object's subtype follows the following bit format: `%FFFFWWWW`.
 | **1x** | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | AniFrame | Anim | PrevAnim | FrameTime | DelayTime |
 | **2x** | ColType | ~ | ~ | DispWid | Routine | ~ | ~ | obShieldProp | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 | **3x** | FlameTime | FlameTime | FlameOn | FlameOn | FlameOff | FlameOff | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-
-# Code File
-_[_incObj/6D Flamethrower.asm](../blob/S1F-StockDriver/_incObj/6D%20Flamethrower.asm)_
-
-# Changes from Sonic 1
-* Word-length obPriority pointer due to the new Priority Manager.
-* Word-Length obRespawnAddr added due to the S3K Object Manager.
-* Optimal Animation loading (changed addressing mode).
-* The object has been slightly rewritten to more efficiently handle animations and collision properties. (Credit: Hivebrain).
-* BUGFIX: Flamethrower now plays SFX the first time it emits fire after being spawned (Credit: Hivebrain).
-* ELECTIVE MOD: Negated by the Flame Shield if S3KShields are enabled.
 
 # Sprite Data
 * **Art Tiles:** [_artnem/SBZ Flamethrower.nem_](../blob/S1F-StockDriver/artnem/SBZ%20Flamethrower.nem) (28 tiles; Nemesis-compressed)
