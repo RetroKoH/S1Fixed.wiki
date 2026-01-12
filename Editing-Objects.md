@@ -118,7 +118,7 @@ A file containing a list of pointers to every single static object in the game c
 | 68 | [SBZ Conveyor Belt](./SBZ-Conveyor-Belt) | ... |
 | 69 | [SBZ Spinning Platforms](./SBZ-Spinning-Platforms) | ... |
 | 6A | [SBZ Buzzsaws](./SBZ-Buzzsaws) | ... |
-| 6B | [SBZ Stomper and Door](./SBZ-Stomper-and-Door) | ... |
+| 6B | [SBZ Stomper](./SBZ-Stomper-and-Door) | ... |
 | 6C | [SBZ Vanishing Platforms](./SBZ-Vanishing-Platforms) | ... |
 | 6D | [SBZ Flamethrower](./SBZ-Flamethrower) | ... |
 | 6E | [SBZ Electric Orb](./SBZ-Electric-Orb) | ... |
@@ -133,7 +133,7 @@ A file containing a list of pointers to every single static object in the game c
 | 77 | Unused | ... |
 | 78 | [Caterkiller badnik](./Caterkiller-Badnik) | Collision bugs fixed |
 | 79 | [Lamppost](./Lamppost) | ... |
-| 7A | Unused | ... |
+| 7A | [SBZ Sliding Metal Bar](./SBZ-Stomper-and-Door) | Formerly a subtype of Obj6B. |
 | 7B | Unused | ... |
 | 7C | Unused | This object slot was once for the Ring Flash object, which has been integrated into Obj4B, and no longer exists. |
 | 7D | [Hidden Bonus Flags](./Hidden-Bonus-Flags) | ... |
