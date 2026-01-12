@@ -1,0 +1,25 @@
+| <- $6A: [SBZ Buzzsaws](./SBZ-Buzzsaws) | [Object List](./Editing-Objects#object-pointers) | $6C: [SBZ Vanishing Platforms](./SBZ-Vanishing-Platforms) -> |
+| :--- | :---: | ---: |
+
+<img width="320" height="240" alt="S1Fixed_005" src="https://github.com/user-attachments/assets/b3ef386c-28e6-45a2-8e20-f4abd76e8dd6" />
+
+The Stomper is an object in Sonic the Hedgehog, appearing in Scrap Brain Zone. It takes on one of two movement patterns. It either moves up and down swiftly, or it moves down swiftly before moving back up slowly.
+
+The Sliding Metal Bar was part of this object in Sonic 1, and has been split off into its own object in S1Fixed.
+
+# Code
+**File:** _[_incObj/6B Stomper.asm](../blob/S1F-StockDriver/_incObj/6B%20SBZ%20Stomper.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-Length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>The Sliding Metal Bar object that once shared the same object ID with the Stomper has been split off into its own object.</li>
+</ul>
+</details>
+
+# Sprite Data
+* **Art Tiles:** [_artnem/SBZ Stomper.nem_](../blob/S1F-StockDriver/artnem/SBZ%20Stomper.nem) (40 tiles; Nemesis-compressed)
+* **Sprite Mappings:** [__maps/SBZ Stomper.asm_](../blob/S1F-StockDriver/_maps/SBZ%20Stomper.asm)
+* **VRAM Location:** _ArtTile_SBZ_Moving_Block_Short_ ($2C1)
