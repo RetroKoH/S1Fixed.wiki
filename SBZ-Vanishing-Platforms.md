@@ -5,6 +5,19 @@
 
 The Vanishing Platform is an object in Sonic the Hedgehog, appearing in Scrap Brain Zone Acts 1 and 2. It starts out invisible, with no solidity. After a set period of time, it appears and becomes top-solid temporarily. After some time, it disappears again.
 
+# Code
+**File:** _[_incObj/6C SBZ Vanishing Platforms.asm](../blob/S1F-StockDriver/_incObj/6C%20SBZ%20Vanishing%20Platforms.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-Length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Optimal Animation loading (changed addressing mode).</li>
+<li>Minor Optimization w/ Subtype handling <i>(Credit: TheBlad768)</i>.</li>
+</ul>
+</details>
+
 # Subtypes
 This object's subtype follows the following bit format: `%SSSSTTTT`.
 * SSSS - synchronization value
@@ -19,15 +32,6 @@ The only subtypes actually used in the game are $00, $40, $80, $C0, $C6, $D6, an
 | **1x** | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | AniFrame | Anim | PrevAnim | FrameTime | DelayTime |
 | **2x** | ~ | ~ | Status | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 | **3x** | WaitTime | WaitTime | WaitMaster | WaitMaster | ~ | ~ | SyncDec | SyncDec | SyncBitMask | SyncBitMask | ~ | ~ | ~ | ~ | ~ | ~ |
-
-# Code File
-_[_incObj/6C SBZ Vanishing Platforms.asm](../blob/S1F-StockDriver/_incObj/6C%20SBZ%20Vanishing%20Platforms.asm)_
-
-# Changes from Sonic 1
-* Word-length obPriority pointer due to the new Priority Manager.
-* Word-Length obRespawnAddr added due to the S3K Object Manager.
-* Optimal Animation loading (changed addressing mode).
-* Minor Optimization w/ Subtype handling (Credit: TheBlad768).
 
 # Sprite Data
 * **Art Tiles:** [_artnem/SBZ Vanishing Block.nem_](../blob/S1F-StockDriver/artnem/SBZ%20Vanishing%20Block.nem) (28 tiles; Nemesis-compressed)
