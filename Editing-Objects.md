@@ -222,7 +222,20 @@ These OST bytes serve the same purpose across every object in the game, and shou
 
 <details>
 <summary><b>$00 - obRender</b></summary>
-This is a bitfield which tells the game whether or not this object's sprite should be rendered on-screen or not, and how it should be rendered, if so. Each bit provides a different function. I'll break this down in the future, but do note that this changes across games, and functionality in S1Fixed is slightly different than in stock Sonic 1.
+This is a bitfield which tells the game whether or not this object's sprite should be rendered on-screen or not, and how it should be rendered, if so. Each bit provides a different function, as outlined in the table below. Do note that this changes across games, and functionality in S1Fixed is slightly different than in stock Sonic 1.  
+
+<b>Byte format:</b> `OSRH BRYX`  
+
+| Bit | Key | Bitmask | Purpose |
+| ----- | ----- | ------ | ---------- |
+| 0 | X | $01 | X-Flip flag. If set, the object's sprite is flipped horizontally. |
+| 1 | Y | $02 | Y-Flip flag. If set, the object's sprite is flipped vertically. |
+| 2 | R | $04 | Relative screen flag. If set, the object's position is relative to the screen's position in the level. If clear, the object's position is absolute on the screen (e.g. the HUD in the original engine). |
+| 3 | B | $08 | Background align flag. If set, the object's position is aligned to the background. |
+| 4 | H | $10 | Explicit height flag. If set, the obHeight OST is used to decide if object is on-screen, otherwise the object's height is assumed to be $20 (this is used for larger objects). |
+| 5 | R | $20 | Raw mapping flag. If set, the object's sprite(s) use raw mappings, consisting of a single sprite instead of multipart sprite mappings (e.g. broken block fragments). |
+| 6 | S | $80 | Sub-sprites "multi-draw" flag. If set, this object uses a slightly different method of sprite rendering that accommodates sub-sprites. |
+| 7 | O | $80 | On-screen flag. If set, the object is considered on-screen. Setting this bit renders the value as "negative" ($80-FF). |
 </details>
 
 <details>
