@@ -72,9 +72,9 @@ A file containing a list of pointers to every single static object in the game c
 | 3A | Unused | ... |
 | 3B | [Purple Rock](./Purple-Rock) | This object will receive push and break functionality in the future. |
 | 3C | [Smashable Wall](./Smashable-Wall) | This object has been slightly optimized, and breaks for Flame Shields and Super Sonic. |
-| 3D | [Boss - Green Hill Zone](./Green-Hill-Boss) | Code cleanup and dynamic art incoming. |
+| 3D | [Vertical Door](./Floating-Blocks-and-Doors) | Formerly part of Obj56. |
 | 3E | [Prison Capsule](./Prison-Capsule) | ... |
-| 3F | Unused | ... |
+| 3F | [Large Horizontal Door](./Floating-Blocks-and-Doors) | Formerly part of Obj56. |
 | 40 | [Moto Bug Badnik](./Moto-Bug-Badnik) | This object might(?) receive a new subtype in the future. |
 | 41 | [Springs](./Springs) | Air Collision for side springs will be added as a mod. Diagonal Springs MIGHT be added. |
 | 42 | [Newtron badnik](./Newtron-Badnik) | Green badnik will be fixed so that it can reappear. |
@@ -97,13 +97,13 @@ A file containing a list of pointers to every single static object in the game c
 | 53 | [Collapsing Floors (MZ, SLZ, SBZ)](./Collapsing-Floors) | Optimized by RetroKoH. Shares some functionality with Obj1A. |
 | 54 | [Lava Tag](./Lava-Tag) | I might make an alternate version of this object that triggers death. |
 | 55 | [Basaran badnik](./Basaran-Badnik) | ... |
-| 56 | [Floating Blocks (SYZ/SLZ) and Doors (LZ)](./Floating-Blocks-and-Doors) | I will split this into different objects. |
+| 56 | [SYZ Floating Blocks](./Floating-Blocks-and-Doors) | I will split this into different objects. |
 | 57 | [Spiked Ball and Chain (SYZ and LZ)](./Spiked-Ball-and-Chain) | ... |
 | 58 | [SYZ Big Spiked Ball](./SYZ-Big-Spiked-Ball) | ... |
 | 59 | [SLZ Elevator](./SLZ-Elevator) | ... |
 | 5A | [SLZ Circular Platforms](./SLZ-Circular-Platforms) | ... |
 | 5B | [SLZ Staircase Blocks](./SLZ-Staircase-Blocks) | ... |
-| 5C | [SLZ Pylon](./SLZ-Pylon) | ... |
+| 5C | [SLZ Rotating Staircase](./Floating-Blocks-and-Doors) | Formerly part of Obj56. |
 | 5D | [SLZ Fan](./SLZ-Fan) | ... |
 | 5E | [SLZ Seesaw](./SLZ-Seesaw) | Spikeball split into its own sub-object. |
 | 5F | [Bomb badnik](./Bomb-Badnik) | Shrapnel spawning optimized by RetroKoH. |
@@ -154,6 +154,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Ball Hog's Cannonball](./Cannonball) | Formerly Object $20. A variant will be added for the prototype Ball Hog. |
 | [Boss Explosion](./Boss-Explosion) | Formerly Object $3F. This could be a subtype of Obj27 if you need an object index. |
 | [Boss - Final](./Boss-Final) | Formerly Object $85. Code cleanup and dynamic art incoming. |
+| [Boss - Green Hill Zone](./Green-Hill-Boss) | Formerly Object $3D. Code cleanup and dynamic art incoming. |
 | [Burning Grass](./Burning-Grass) | Formerly Object $35. Now spawned by Obj2E instead of Obj2F. |
 | [Buzz Bomber Missile](./Buzz-Bomber-Missile) | Formerly Object $23. |
 | [Buzz Bomber Missile Explosion](./Unused-Missile-Explosion) | Formerly Object $24. Unused in the final game, will be re-implemented as a mod. |
@@ -184,6 +185,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [SBZ2 Eggman](./SBZ2-Eggman) | Formerly Object $82. Switch Button split into a separate sub object. |
 | [SBZ2 Eggman's Crumbling Floor](./SBZ2-Eggman's-Crumbling-Floor) | Formerly Object $83. |
 | [Shield(s)](./Shield) | Formerly Object $38. This object now loads its art dynamically, and can include all Sonic 3K shields. |
+| [SLZ Pylon](./SLZ-Pylon) | Formerly Object $5C. |
 | [Sonic](./Sonic) | Formerly Object $01. |
 | [Special Stage Cursor](./Special-Stage-Cursor) | Older versions of S1Fixed listed this as Object $06. |
 | [Special Stage Results](./Special-Stage-Results) | Formerly Object $7E. |
