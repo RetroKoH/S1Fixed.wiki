@@ -6,7 +6,7 @@
 The Special Stage Cursor is an object in Sonic the Hedgehog, appearing only in the Special Stage when using Debug Mode. It is part of an all-new Debug Mode framework coded from scratch, based on the Debug Mode framework seen in the 2013 and Origins versions of Sonic the Hedgehog. This object is purely visual, meant to show the player where their selected item will be placed within the Special Stage.
 
 # Code
-**File:** _[_incObj/03 Collision Switcher.asm](../blob/S1F-StockDriver/_incObj/03%20Collision%20Switcher.asm)_
+**File:** _[_incObj/-- SS Debug Cursor.asm](../blob/S1F-StockDriver/_incObj--%20SS%20Debug%20Cursor.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
