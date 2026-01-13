@@ -1,4 +1,4 @@
-| <- $03: [Path Swapper](./Path-Swapper) | [Object List](./Editing-Objects#object-pointers) | $06: [Special Stage Cursor](./Special-Stage-Cursor) -> |
+| <- $03: [Path Swapper](./Path-Swapper) | [Object List](./Editing-Objects#object-pointers) | $0C: [LZ Breakable Pole](./LZ-Breakable-Pole) |
 | :--- | :---: | ---: |
 
 The Auto Roll Tag is an object in Sonic the Hedgehog, theoretically able to appear anywhere in the game where its necessary to force Sonic into a roll state, though it only appears in Green Hill Zone. The functionality of this object is what forces Sonic to roll through the S-shaped tunnels in Green Hill Zone.
