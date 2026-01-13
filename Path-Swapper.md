@@ -3,6 +3,8 @@
 
 The Path Swapper is an object in Sonic the Hedgehog, theoretically able to appear anywhere in the game where its necessary to change Sonic's collision path, though it only appears in Green Hill and Star Light Zones, positioned in and around the levels' loops. The functionality of this object is how Sonic is able to run through complex terrain, such as loop-de-loops.
 
+This object was backported from Sonic 2, removing the need for the dedicated subroutine found in **Sonic_Loops**.
+
 # Code
 **File:** _[_incObj/03 Collision Switcher.asm](../blob/S1F-StockDriver/_incObj/03%20Collision%20Switcher.asm)_
 
