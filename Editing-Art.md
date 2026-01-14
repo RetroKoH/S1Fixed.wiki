@@ -90,6 +90,46 @@ A majority of art tile files are compressed. Much of this art that is used for l
 <li><i>HUD - Life Counter Icon.nem</i> <b>[12 ($C) tiles]</b></li>
 <li><i>HUD.nem</i> <b>[22 ($16) tiles]</b></li>
 <li><i>Lamppost.nem</i> <b>[10 ($A) tiles]</b></li>
+<li><i>LZ 32x16 Block.nem</i> <b>[8 tiles]</b></li>
+<li><i>LZ 32x32 Block.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>LZ Blocks.nem</i> <b>[104 ($68) tiles]</b></li>
+<li><i>LZ Breakable Pole.nem</i> <b>[8 tiles]</b></li>
+<li><i>LZ Bubbles & Countdown.nem</i> <b>[116 ($74) tiles]</b></li>
+<li><i>LZ Conveyor Platform.nem</i> <b>[8 tiles]</b></li>
+<li><i>LZ Cork.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>LZ Flapping Door.nem</i> <b>[32 ($20) tiles]</b></li>
+<li><i>LZ Gargoyle & Fireball.nem</i> <b>[17 ($11) tiles]</b></li>
+<li><i>LZ Harpoon.nem</i> <b>[18 ($12) tiles]</b></li>
+<li><i>LZ Horizontal Door.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>LZ Rising Platform.nem</i> <b>[24 ($18) tiles]</b></li>
+<li><i>LZ Spiked Ball & Chain.nem</i> <b>[24 ($18) tiles]</b></li>
+<li><i>LZ Vertical Door.nem</i> <b>[8 tiles]</b></li>
+<li><i>LZ Water Surface.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>LZ Waterfall.nem</i> <b>[109 ($6D) tiles]</b></li>
+<li><i>Monitors - S3K.nem</i> <b>[72 ($48) tiles]</b></li>
+<li><i>Monitors.nem</i> <b>[60 ($3C) tiles]</b></li>
+<li><i>MZ Green Glass Block.nem</i> <b>[26 ($1A) tiles]</b></li>
+<li><i>MZ Green Pushable Block.nem</i> <b>[24 ($18) tiles]</b></li>
+<li><i>MZ Lava.nem</i> <b>[156 ($9C) tiles]</b></li>
+<li><i>MZ Metal Blocks.nem</i> <b>[69 ($45) tiles]</b></li>
+<li><i>MZ Switch.nem</i> <b>[8 tiles]</b></li>
+<li><i>Points.nem</i> <b>[9 tiles]</b></li>
+<li><i>Prison Capsule.nem</i> <b>[117 ($75) tiles]</b></li>
+<li><i>Ring Sparkles.nem</i> <b>[4 tiles]</b></li>
+<li><i>S2 Level Select Font.nem</i> <b>[85 ($55) tiles]</b></li>
+<li><i>S2 Level Select Icons.nem</i> <b>[120 ($78) tiles]</b></li>
+<li><i>SBZ Collapsing Floor.nem</i> <b>[4 tiles]</b></li>
+<li><i>SBZ Crushing Girder.nem</i> <b>[18 ($12) tiles]</b></li>
+<li><i>SBZ Electrocuter.nem</i> <b>[20 ($14) tiles]</b></li>
+<li><i>SBZ Flaming Pipe.nem</i> <b>[28 ($1C) tiles]</b></li>
+<li><i>SBZ Junction Wheel.nem</i> <b>[73 ($49) tiles]</b></li>
+<li><i>SBZ Large Horizontal Door.nem</i> <b>[15 ($F) tiles]</b></li>
+<li><i>SBZ Pizza Cutter.nem</i> <b>[36 ($24) tiles]</b></li>
+<li><i>SBZ Running Disc.nem</i> <b>[4 tiles]</b></li>
+<li><i>SBZ Sliding Floor Trap.nem</i> <b>[15 ($F) tiles]</b></li>
+<li><i>SBZ Small Vertical Door.nem</i> <b>[8 tiles]</b></li>
+<li><i>SBZ Spinning Platform.nem</i> <b>[48 ($30) tiles]</b></li>
+<li><i>SBZ Stomper.nem</i> <b>[40 ($28) tiles]</b></li>
 </ul>
 </details>
 
