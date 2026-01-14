@@ -1,5 +1,5 @@
-| <- $0E: [Title Screen Sonic](./Title-Screen-Sonic) | [Object List](./Editing-Objects#object-pointers) | $10: [Subsprite Test](./Subsprite-Test-Object) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 <img width="320" height="240" alt="S1Fixed_002" src="https://github.com/user-attachments/assets/e3c3de05-1eac-4d25-b776-068d8570a466" />
 
