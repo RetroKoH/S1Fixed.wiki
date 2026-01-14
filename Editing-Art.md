@@ -13,10 +13,10 @@ Each cluster of 4 digits is 2 bytes (Remember that 1 byte consists of 2 digits, 
 ```
 The color black is represented with **0000**, while the color white is represented with **0EEE**.
 
+You'll notice that there are 16 clusters. This means there are 16 colors in Sonic's palette, though the first color is never seen by the player. Sonic's palette is usually loaded into the first of 4 palette lines. These 4 palette lines mean that there are up to 64 palettes that can be displayed at one time (without the use of various techniques.) If you are simply editing palettes for characters or levels, you need not create a palette with more than 64 clusters/colors.
+
 # Color Palette Files
 ... A list will be added
-
-You'll notice that there are 16 clusters. This means there are 16 colors in Sonic's palette, though the first color is never seen by the player. Sonic's palette is usually loaded into the first of 4 palette lines. These 4 palette lines mean that there are up to 64 palettes that can be displayed at one time (without the use of various techniques.) If you are simply editing palettes for characters or levels, you need not create a palette with more than 64 clusters/colors.
 
 # Editing Art
 You're unlikely to ever need to edit art by hex, but once again, it's good to know how these things work, so let's get to it. Every art tile in a Sega Mega Drive/Genesis game is made up of 64 pixels (8x8 pixels). The actual art data does NOT contain any color data, however. Instead, it is composed of a series of indices ranging from 0 to $F (15). Each digit/nybble represents one pixel in an art tile, and the value points to the index in a color palette line that should be used to color in that pixel. Therefore, art tiles and color palettes are used in conjunction with one another to make the art we see on screen.
@@ -130,6 +130,65 @@ A majority of art tile files are compressed. Much of this art that is used for l
 <li><i>SBZ Small Vertical Door.nem</i> <b>[8 tiles]</b></li>
 <li><i>SBZ Spinning Platform.nem</i> <b>[48 ($30) tiles]</b></li>
 <li><i>SBZ Stomper.nem</i> <b>[40 ($28) tiles]</b></li>
+<li><i>SBZ Trapdoor.nem</i> <b>[49 ($31) tiles]</b></li>
+<li><i>SBZ Vanishing Block.nem</i> <b>[28 ($1C) tiles]</b></li>
+<li><i>SBZ3 Flapping Door.nem</i> <b>[48 ($30) tiles]</b></li>
+<li><i>SBZ3 Vertical Door.nem</i> <b>[8 tiles]</b></li>
+<li><i>Sega Logo.nem</i> <b>[125 ($7D) tiles]</b></li>
+<li><i>SLZ 32x32 Block.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>SLZ Breakable Wall.nem</i> <b>[8 tiles]</b></li>
+<li><i>SLZ Cannon.nem</i> <b>[8 tiles]</b></li>
+<li><i>SLZ Fan.nem</i> <b>[44 ($2C) tiles]</b></li>
+<li><i>SLZ Little Spikeball.nem</i> <b>[18 ($12) tiles]</b></li>
+<li><i>SLZ Pylon.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>SLZ Seesaw.nem</i> <b>[44 ($2C) tiles]</b></li>
+<li><i>SLZ Swinging Platform.nem</i> <b>[32 ($20) tiles]</b></li>
+<li><i>Special 1UP.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special Birds & Fish.nem</i> <b>[241 ($F1) tiles]</b></li>
+<li><i>Special Clouds.nem</i> <b>[81 ($51) tiles]</b></li>
+<li><i>Special Cursor.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special Delete.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special Emerald Twinkle.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special Emeralds.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>Special Ghost.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special Glass.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special GOAL.nem</i> <b>[18 ($12) tiles]</b></li>
+<li><i>Special R.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special Red-White.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special Result Emeralds.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>Special UP-DOWN.nem</i> <b>[27 ($1B) tiles]</b></li>
+<li><i>Special W.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special Walls.nem</i> <b>[249 ($F9) tiles]</b></li>
+<li><i>Special ZONE1.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special ZONE2.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special ZONE3.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special ZONE4.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special ZONE5.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special ZONE6.nem</i> <b>[9 tiles]</b></li>
+<li><i>Special ZONE7.nem</i> <b>[9 tiles]</b></li>
+<li><i>Spikes.nem</i> <b>[8 tiles]</b></li>
+<li><i>Springs Horizontal.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>Springs Vertical.nem</i> <b>[14 ($E) tiles]</b></li>
+<li><i>Switch.nem</i> <b>[8 tiles]</b></li>
+<li><i>SYZ Bumper.nem</i> <b>[22 ($16) tiles]</b></li>
+<li><i>SYZ Large Spikeball.nem</i> <b>[36 ($24) tiles]</b></li>
+<li><i>SYZ Small Spikeball.nem</i> <b>[4 tiles]</b></li>
+<li><i>Title Screen Foreground (Menu).nem</i> <b>[270 ($10E) tiles]</b></li>
+<li><i>Title Screen Foreground.nem</i> <b>[253 ($FD) tiles]</b></li>
+<li><i>Title Screen TM.nem</i> <b>[2 tiles]</b></li>
+<li><i>Unused - Eggman Ending.nem</i> <b>[47 ($2F) tiles]</b></li>
+<li><i>Unused - Explosion.nem</i> <b>[36 ($24) tiles]</b></li>
+<li><i>Unused - Fireball.nem</i> <b>[3 tiles]</b></li>
+<li><i>Unused - GHZ Block.nem</i> <b>[4 tiles]</b></li>
+<li><i>Unused - GHZ Log.nem</i> <b>[44 ($2C) tiles]</b></li>
+<li><i>Unused - GHZ Switch.nem</i> <b>[6 tiles]</b></li>
+<li><i>Unused - LZ Sonic.nem</i> <b>[15 ($F) tiles]</b></li>
+<li><i>Unused - MZ Background.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>Unused - SBZ3 Spiked Ball & Chain.nem</i> <b>[24 ($18) tiles]</b></li>
+<li><i>Unused - Smoke.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>Unused - SStage Flash.nem</i> <b>[59 ($3B) tiles]</b></li>
+<li><i>Unused - SYZ Sparkles.nem</i> <b>[3 tiles]</b></li>
+<li><i>Water Splash.nem</i> <b>[35 ($23) tiles]</b></li>
 </ul>
 </details>
 
