@@ -51,6 +51,32 @@ A majority of art tile files are compressed. Much of this art that is used for l
 <li><i>Continue Screen Stuff.nem</i> <b>[30 ($1E) tiles]</b></li>
 <li><i>Ending - Credits.nem</i> <b>[96 ($60) tiles]</b></li>
 <li><i>Ending - Emeralds.nem</i> <b>[28 ($1C) tiles]</b></li>
+<li><i>Ending - Flowers.nem</i> <b>[37 ($25) tiles]</b></li>
+<li><i>Ending - Sonic.nem</i> <b>[323 ($143) tiles]</b></li>
+<li><i>Ending - StH Logo.nem</i> <b>[48 ($30) tiles]</b></li>
+<li><i>Ending - Try Again.nem</i> <b>[139 ($8B) tiles]</b></li>
+<li><i>Enemy Ball Hog.nem</i> <b>[47 ($2F) tiles]</b></li>
+<li><i>Enemy Basaran.nem</i> <b>[41 ($29) tiles]</b></li>
+<li><i>Enemy Bomb.nem</i> <b>[41 ($29) tiles]</b></li>
+<li><i>Enemy Burrobot.nem</i> <b>[75 ($4B) tiles]</b></li>
+<li><i>Enemy Buzz Bomber.nem</i> <b>[55 ($37) tiles]</b></li>
+<li><i>Enemy Caterkiller.nem</i> <b>[16 ($10) tiles]</b></li>
+<li><i>Enemy Chopper.nem</i> <b>[32 ($20) tiles]</b></li>
+<li><i>Enemy Crabmeat.nem</i> <b>[68 ($44) tiles]</b></li>
+<li><i>Enemy Jaws.nem</i> <b>[32 ($20) tiles]</b></li>
+<li><i>Enemy Motobug.nem</i> <b>[29 ($1D) tiles]</b></li>
+<li><i>Enemy Newtron.nem</i> <b>[85 ($55) tiles]</b></li>
+<li><i>Enemy Orbinaut (SLZ).nem</i> <b>[31 ($1F) tiles]</b></li>
+<li><i>Enemy Orbinaut.nem</i> <b>[31 ($1F) tiles]</b></li>
+<li><i>Enemy Roller.nem</i> <b>[80 ($50) tiles]</b></li>
+<li><i>Enemy SBZ3 Burrobot.nem</i> <b>[75 ($4B) tiles]</b></li>
+<li><i>Enemy SBZ3 Jaws.nem</i> <b>[32 ($20) tiles]</b></li>
+<li><i>Enemy SBZ3 Orbinaut.nem</i> <b>[31 ($1F) tiles]</b></li>
+<li><i>Enemy Splats.nem</i> <b>[29 ($1D) tiles]</b></li>
+<li><i>Enemy Yadrin.nem</i> <b>[61 ($3D) tiles]</b></li>
+<li><i>Explosion.nem</i> <b>[96 ($60) tiles]</b></li>
+<li><i>Fireballs.nem</i> <b>[44 ($2C) tiles]</b></li>
+<li><i>Game Over.nem</i> <b>[28 ($1C) tiles]</b></li>
 </ul>
 </details>
 
