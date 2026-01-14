@@ -1,5 +1,5 @@
-| <- $08: [Water Splash](./Water-Splash) | [Object List](./Editing-Objects#object-pointers) | $0A: [Drowning Countdown](./Drowning-Countdown) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 <img width="320" height="240" alt="S1Fixed_003" src="https://github.com/user-attachments/assets/64bfc84b-8ea9-4815-bd3e-3b72e1213711" />
 
