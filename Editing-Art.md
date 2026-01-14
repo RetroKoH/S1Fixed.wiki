@@ -15,7 +15,7 @@ The color black is represented with **0000**, while the color white is represent
 
 You'll notice that there are 16 clusters. This means there are 16 colors in Sonic's palette, though the first color is never seen by the player. Sonic's palette is usually loaded into the first of 4 palette lines. These 4 palette lines mean that there are up to 64 palettes that can be displayed at one time (without the use of various techniques.) If you are simply editing palettes for characters or levels, you need not create a palette with more than 64 clusters/colors.
 
-# Color Palette Files
+## Color Palette Files
 ... A list will be added
 
 # Editing Art
@@ -25,7 +25,7 @@ If you are using Flex2 to edit art, you can draw out tiles by clicking the mappi
 
 **NOTE**: Be careful not to right-click and left-click together while in DRAWING MODE. This triggers a bug in which changes made to art tiles will not be reflected on screen. To fix this issue, immediately save the art (Files Tab) and then immediately reload the art.
 
-# Art Tile Files
+## Art Tile Files
 
 A majority of art tile files are compressed. Much of this art that is used for level objects is Nemesis-compressed. These are all located in the <i>artnem</i> folder.
 <details>
