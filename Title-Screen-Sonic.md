@@ -1,5 +1,5 @@
-| <- $0D: [Signpost](./Signpost) | [Object List](./Editing-Objects#object-pointers) | $0F: [Press Start/TM](./PSBTM-Object) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 <img width="320" height="240" alt="S1Fixed_001" src="https://github.com/user-attachments/assets/c176ddc3-cd32-49e5-95ab-a98f7e8aca31" />
 
