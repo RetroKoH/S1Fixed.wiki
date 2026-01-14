@@ -13,6 +13,9 @@ Each cluster of 4 digits is 2 bytes (Remember that 1 byte consists of 2 digits, 
 ```
 The color black is represented with **0000**, while the color white is represented with **0EEE**.
 
+# Color Palette Files
+... A list will be added
+
 You'll notice that there are 16 clusters. This means there are 16 colors in Sonic's palette, though the first color is never seen by the player. Sonic's palette is usually loaded into the first of 4 palette lines. These 4 palette lines mean that there are up to 64 palettes that can be displayed at one time (without the use of various techniques.) If you are simply editing palettes for characters or levels, you need not create a palette with more than 64 clusters/colors.
 
 # Editing Art
@@ -21,5 +24,34 @@ You're unlikely to ever need to edit art by hex, but once again, it's good to kn
 If you are using Flex2 to edit art, you can draw out tiles by clicking the mappings tab at the top, scrolling down, and selecting DRAWING MODE to begin drawing directly onto the art. Palette color menus can be found at the top right of the drawing field.
 
 **NOTE**: Be careful not to right-click and left-click together while in DRAWING MODE. This triggers a bug in which changes made to art tiles will not be reflected on screen. To fix this issue, immediately save the art (Files Tab) and then immediately reload the art.
+
+# Art Tile Files
+
+A majority of art tile files are compressed. Much of this art that is used for level objects is Nemesis-compressed. These are all located in the <i>artnem</i> folder.
+<details>
+<summary><b>List of Nemesis Art Files (Alphabetical Order)<b></summary>
+<ul>
+<li><i>Animal Chicken.nem</i> <b>[14 ($E) tiles]<b/></li>
+<li><i>Animal Flicky.nem</i> <b>[14 ($E) tiles]</b></li>
+<li><i>Animal Penguin.nem</i> <b>[18 ($12) tiles]</b></li>
+<li><i>Animal Pig.nem</i> <b>[18 ($12) tiles]</b></li>
+<li><i>Animal Rabbit.nem</i> <b>[18 ($12) tiles]</b></li>
+<li><i>Animal Seal.nem</i> <b>[14 ($E) tiles]</b></li>
+<li><i>Animal Squirrel.nem</i> <b>[18 ($12) tiles]</b></li>
+<li><i>Boss - Eggman after FZ Fight.nem</i> <b>[76 ($4C) tiles]</b></li>
+<li><i>Boss - Eggman in SBZ2 & FZ.nem</i> <b>[144 ($90) tiles]</b></li>
+<li><i>Boss - Exhaust Flame.nem</i>* <b>[17 ($11) tiles]</b> (To be Uncompressed)</li>
+<li><i>Boss - Final Zone.nem</i> <b>[156 ($9C) tiles]</b></li>
+<li><i>Boss - Main.nem</i> <b>[108 ($6C) tiles]</b></li>
+<li><i>Boss - Weapons - GHZ.nem</i> <b>[6 tiles]</b></li>
+<li><i>Boss - Weapons - MZ.nem</i> <b>[4 tiles]</b></li>
+<li><i>Boss - Weapons - SLZ.nem</i> <b>[6 tiles]</b></li>
+<li><i>Boss - Weapons - SYZ.nem</i> <b>[5 tiles]</b></li>
+<li><i>Continue Screen Sonic.nem</i> <b>[37 ($25) tiles]</b></li>
+<li><i>Continue Screen Stuff.nem</i> <b>[30 ($1E) tiles]</b></li>
+<li><i>Ending - Credits.nem</i> <b>[96 ($60) tiles]</b></li>
+<li><i>Ending - Emeralds.nem</i> <b>[28 ($1C) tiles]</b></li>
+</ul>
+</details>
 
 **Imagery will be added to this guide later.**
