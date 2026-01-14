@@ -1,4 +1,4 @@
-| <- $0A: [Drowning Countdown](./Drowning-Countdown) | [Object List](./Editing-Objects#object-pointers) | $0C: [LZ Flapping Door](./LZ-Flapping-Door) -> |
+| <- $04: [Auto Roll Tag](./Auto-Roll-Tag) | [Object List](./Editing-Objects#object-pointers) | $0C: [LZ Flapping Door](./LZ-Flapping-Door) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="S1Fixed_002" src="https://github.com/user-attachments/assets/01d81f78-624f-4ea6-acff-2d0042d9ec2d" />
