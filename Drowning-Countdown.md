@@ -1,5 +1,5 @@
-| <- $09: [Special Stage Sonic](./Special-Stage-Sonic) | [Object List](./Editing-Objects#object-pointers) | $0C: [LZ Breakable Pole](./LZ-Breakable-Pole) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 <img width="320" height="240" alt="S1Fixed_001" src="https://github.com/user-attachments/assets/7169bd46-bae4-4d85-a0be-10d84ad1d356" />
 
