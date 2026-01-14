@@ -1,5 +1,5 @@
-| <- $07: [Dust Effects](./Dust-Effects) | [Object List](./Editing-Objects#object-pointers) | $09: [Special Stage Sonic](./Special-Stage-Sonic) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 <img width="320" height="240" alt="S1Fixed_002" src="https://github.com/user-attachments/assets/8fd51acc-793b-49bf-b3b5-3182f203d4d9" />
 
