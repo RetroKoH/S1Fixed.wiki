@@ -1,4 +1,4 @@
-| <- $0C: [LZ Flapping Door](./LZ-Flapping-Door) | [Object List](./Editing-Objects#object-pointers) | $0E: [Title Screen Sonic](./Title-Screen-Sonic) -> |
+| <- $0C: [LZ Flapping Door](./LZ-Flapping-Door) | [Object List](./Editing-Objects#object-pointers) | $11: [GHZ Bridge](./GHZ-Bridge) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="S1Fixed_000" src="https://github.com/user-attachments/assets/9ea67cc9-f5ab-4245-9784-a7e74a0f499e" />
