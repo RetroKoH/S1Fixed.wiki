@@ -77,6 +77,19 @@ A majority of art tile files are compressed. Much of this art that is used for l
 <li><i>Explosion.nem</i> <b>[96 ($60) tiles]</b></li>
 <li><i>Fireballs.nem</i> <b>[44 ($2C) tiles]</b></li>
 <li><i>Game Over.nem</i> <b>[28 ($1C) tiles]</b></li>
+<li><i>GHZ Breakable Wall.nem</i> <b>[12 ($C) tiles]</b></li>
+<li><i>GHZ Bridge.nem</i> <b>[10 ($A) tiles]</b></li>
+<li><i>GHZ Edge Wall.nem</i> <b>[12 ($C) tiles]</b></li>
+<li><i>GHZ Flower Stalk.nem</i> <b>[4 tiles]</b></li>
+<li><i>GHZ Giant Ball.nem</i> <b>[38 ($26) tiles]</b></li>
+<li><i>GHZ Purple Rock.nem</i> <b>[24 ($18) tiles]</b></li>
+<li><i>GHZ Spiked Log.nem</i> <b>[18 ($12) tiles]</b></li>
+<li><i>GHZ Swinging Platform.nem</i> <b>[14 ($E) tiles]</b></li>
+<li><i>Hidden Bonuses.nem</i> <b>[36 ($24) tiles]</b></li>
+<li><i>Hidden Japanese Credits.nem</i> <b>[166 ($A6) tiles]</b></li>
+<li><i>HUD - Life Counter Icon.nem</i> <b>[12 ($C) tiles]</b></li>
+<li><i>HUD.nem</i> <b>[22 ($16) tiles]</b></li>
+<li><i>Lamppost.nem</i> <b>[10 ($A) tiles]</b></li>
 </ul>
 </details>
 
