@@ -201,18 +201,18 @@ These objects do not have an index number, due to not being loaded in by the Obj
 
 | Object Name | Notes |
 | --------------- | ----- |
-| [Boss - Final](./Boss-Final) | Formerly Object $85. Code cleanup and dynamic art incoming. |
 | [Boss - Green Hill Zone](./Green-Hill-Boss) | Formerly Object $3D. Code cleanup and dynamic art incoming. |
-| [Boss - Star Light Zone](./Boss-SLZ) | Formerly Object $7A. Code cleanup and dynamic art incoming. |
-| [Boss - Star Light Spikeballs](./Star-Light-Boss-Spikeballs) | Formerly Object $7B. |
 | [Boss - Marble Zone](./Boss-MZ) | Code cleanup and dynamic art incoming. |
-| [Marble Boss Fire](./Marble-Boss-Fire) | ... |
 | [Boss - Spring Yard Zone](./Boss-SYZ) | Code cleanup and dynamic art incoming. |
-| [Spring Yard Boss Blocks](./Spring-Yard-Boss-Blocks) | ... |
 | [Boss - Labyrinth Zone](./Boss-LZ) | Code cleanup and dynamic art incoming. |
-| [Final Zone Boss Cylinders](./Final-Boss-Cylinders) | Formerly Object $84. |
-| [Final Zone Plasma Balls](./Final-Boss-Plasma-Launcher) | Split off from the Spawner as its own object. |
-| [Final Zone Plasma Launcher](./Final-Boss-Plasma-Launcher) | Formerly Object $86. |
+| [Boss - Star Light Zone](./Boss-SLZ) | Formerly Object $7A. Code cleanup and dynamic art incoming. |
+| [Boss - Final](./Boss-Final) | Formerly Object $85. Code cleanup and dynamic art incoming. |
+| [Boss Weapon - Marble Fire](./Marble-Boss-Fire) | ... |
+| [Boss Weapon - Spring Yard Blocks](./Spring-Yard-Boss-Blocks) | ... |
+| [Boss Weapon - Star Light Spikeballs](./Star-Light-Boss-Spikeballs) | Formerly Object $7B. |
+| [Boss Weapon - Final Zone Cylinders](./Final-Boss-Cylinders) | Formerly Object $84. |
+| [Boss Weapon - Final Zone Plasma Launcher](./Final-Boss-Plasma-Launcher) | Formerly Object $86. |
+| [Boss Weapon - Final Zone Plasma Balls](./Final-Boss-Plasma-Launcher) | Split off from the Spawner as its own object. |
 
 </details>
 
