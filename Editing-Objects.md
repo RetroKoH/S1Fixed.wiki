@@ -31,7 +31,7 @@ A file containing a list of pointers to every single static object in the game c
 | 11 | [GHZ Bridge](./GHZ-Bridge) | This object now uses subsprites, like its Sonic 2 variant. |
 | 12 | [SYZ Light](./SYZ-Light) | This object now uses sync animations, and will be amalgamated with the Scenery object in the future. |
 | 13 | [Fireball Maker](./Fireball-Maker) | The actual fireballs have been incorporated into this object. |
-| 14 | Unused | ... |
+| 14 | [Wrecking Ball](./Wrecking-Ball) | This was formerly a subtype of Obj15. |
 | 15 | [Swinging Platforms](./Swinging-Platforms) | RAM usage has been altered slightly to accomodate the changes made to Obj48. |
 | 16 | [LZ Harpoon](./LZ-Harpoon) | This object has been reworked by Hivebrain and RetroKoH for increased functionality. |
 | 17 | [Spiked Log Helix](./Spiked-Log-Helix) | This object has been reworked by RetroKoH to use subsprites. Increased functionality is planned. |
