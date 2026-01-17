@@ -1,4 +1,4 @@
-| <- $1E: [Ball Hog Badnik](./Ball-Hog-Badnik) | [Object List](./Editing-Objects#object-pointers) | $20: [Ball Hog's Cannonball](./Cannonball) -> |
+| <- $1E: [Ball Hog Badnik](./Ball-Hog-Badnik) | [Object List](./Editing-Objects#object-pointers) | $22: [Buzz Bomber Badnik](./Buzz-Bomber-Badnik) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="S1Fixed_014" src="https://github.com/user-attachments/assets/b85d89c1-c5e6-4cfd-93fc-72aa143f3fcf" />
