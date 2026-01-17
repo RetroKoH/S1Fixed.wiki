@@ -207,6 +207,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Boss - Labyrinth Zone](./Boss-LZ) | Code cleanup and dynamic art incoming. |
 | [Boss - Star Light Zone](./Boss-SLZ) | Formerly Object $7A. Code cleanup and dynamic art incoming. |
 | [Boss - Final](./Boss-Final) | Formerly Object $85. Code cleanup and dynamic art incoming. |
+| [Boss Weapon - Green Hill Swinging Ball](./Eggman's-Swinging-Ball) | The ball now rotates as it swings (Credit: RetroKoH). |
 | [Boss Weapon - Marble Fire](./Marble-Boss-Fire) | ... |
 | [Boss Weapon - Spring Yard Blocks](./Spring-Yard-Boss-Blocks) | ... |
 | [Boss Weapon - Star Light Spikeballs](./Star-Light-Boss-Spikeballs) | Formerly Object $7B. |
