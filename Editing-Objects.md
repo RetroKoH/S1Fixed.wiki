@@ -72,7 +72,7 @@ A file containing a list of pointers to every single static object in the game c
 | 3A | Unused | ... |
 | 3B | [Purple Rock](./Purple-Rock) | This object will receive push and break functionality in the future. |
 | 3C | [Smashable Wall](./Smashable-Wall) | This object has been slightly optimized, and breaks for Flame Shields and Super Sonic. |
-| 3D | [Vertical Door](./Vertical Door) | Formerly part of Obj56. |
+| 3D | [Vertical Door](./Vertical-Door) | Formerly part of Obj56. |
 | 3E | [Prison Capsule](./Prison-Capsule) | ... |
 | 3F | [Large Horizontal Door](./Floating-Blocks-and-Doors) | Formerly part of Obj56. |
 | 40 | [Moto Bug Badnik](./Moto-Bug-Badnik) | This object might(?) receive a new subtype in the future. |
