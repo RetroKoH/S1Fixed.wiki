@@ -202,17 +202,17 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | Object Name | Notes |
 | --------------- | ----- |
 | [Boss - Green Hill Zone](./Green-Hill-Boss) | Formerly Object $3D. Code cleanup and dynamic art incoming. |
-| [Boss - Marble Zone](./Boss-MZ) | Code cleanup and dynamic art incoming. |
-| [Boss - Spring Yard Zone](./Boss-SYZ) | Code cleanup and dynamic art incoming. |
-| [Boss - Labyrinth Zone](./Boss-LZ) | Code cleanup and dynamic art incoming. |
+| [Boss - Marble Zone](./Boss-MZ) | Formerly Object $73. Code cleanup and dynamic art incoming. |
+| [Boss - Spring Yard Zone](./Boss-SYZ) | Formerly Object $75. Code cleanup and dynamic art incoming. |
+| [Boss - Labyrinth Zone](./Boss-LZ) | Formerly Object $77. Code cleanup and dynamic art incoming. |
 | [Boss - Star Light Zone](./Boss-SLZ) | Formerly Object $7A. Code cleanup and dynamic art incoming. |
 | [Boss - Final](./Boss-Final) | Formerly Object $85. Code cleanup and dynamic art incoming. |
 | [Boss (Sub) - Face](./Boss-Face) | Split from the above boss objects into its own object. |
 | [Boss (Sub) - Flame](./Boss-Flame) | Split from the above boss objects into its own object. |
 | [Boss (Sub) - Weapon](./Boss-Weapon) | Split from the above boss objects into its own object. |
-| [Boss Weapon - Green Hill Swinging Ball](./Eggman's-Swinging-Ball) | The ball now rotates as it swings (Credit: RetroKoH). |
-| [Boss Weapon - Marble Fire](./Marble-Boss-Fire) | ... |
-| [Boss Weapon - Spring Yard Blocks](./Spring-Yard-Boss-Blocks) | ... |
+| [Boss Weapon - Green Hill Swinging Ball](./Eggman's-Swinging-Ball) | Formerly Object $48. The ball now rotates as it swings (Credit: RetroKoH). |
+| [Boss Weapon - Marble Fire](./Marble-Boss-Fire) | Formerly Object $74. |
+| [Boss Weapon - Spring Yard Blocks](./Spring-Yard-Boss-Blocks) | Formerly Object $76. |
 | [Boss Weapon - Star Light Spikeballs](./Star-Light-Boss-Spikeballs) | Formerly Object $7B. |
 | [Boss Weapon - Final Zone Cylinders](./Final-Boss-Cylinders) | Formerly Object $84. |
 | [Boss Weapon - Final Zone Plasma Launcher](./Final-Boss-Plasma-Launcher) | Formerly Object $86. |
