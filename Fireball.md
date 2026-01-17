@@ -1,5 +1,5 @@
-| <- $13: [Fireball Maker](./Fireball-Maker) | [Object List](./Editing-Objects#object-pointers) | $15: [Swinging Platforms](./Swinging-Platforms) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 <img width="320" height="240" alt="S1Fixed_003" src="https://github.com/user-attachments/assets/ea8ece95-18eb-4116-9290-5f6313b9d718" />
 
