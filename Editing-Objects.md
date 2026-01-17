@@ -97,7 +97,7 @@ A file containing a list of pointers to every single static object in the game c
 | 53 | [Collapsing Floors (MZ, SLZ, SBZ)](./Collapsing-Floors) | Optimized by RetroKoH. Shares some functionality with Obj1A. |
 | 54 | [Lava Tag](./Lava-Tag) | I might make an alternate version of this object that triggers death. |
 | 55 | [Basaran badnik](./Basaran-Badnik) | ... |
-| 56 | [SYZ Floating Blocks](./Floating-Blocks-and-Doors) | I will split this into different objects. |
+| 56 | [SYZ Floating Blocks](./SYZ-Floating-Blocks) | I will split this into different objects. |
 | 57 | [Spiked Ball and Chain (SYZ and LZ)](./Spiked-Ball-and-Chain) | ... |
 | 58 | [SYZ Big Spiked Ball](./SYZ-Big-Spiked-Ball) | ... |
 | 59 | [SLZ Elevator](./SLZ-Elevator) | ... |
