@@ -52,7 +52,7 @@ A file containing a list of pointers to every single static object in the game c
 | 26 | [Monitor](./Monitor) | Solidity improvements by RetroKoH. Further improvements to be made. |
 | 27 | Unused | ... |
 | 28 | [Animals](./Animals) | Additions and Improvements to this object are planned. |
-| 29 | Unused | ... |
+| 29 | [Unused Tunnel Door](./Unused-Tunnel-Door) | Originally Obj2A in the prototype. |
 | 2A | [SBZ Small Door](./SBZ-Small-Door) | ... |
 | 2B | [Chopper Badnik](./Chopper-Badnik) | ... |
 | 2C | [Jaws Badnik](./Jaws-Badnik) | ... |
