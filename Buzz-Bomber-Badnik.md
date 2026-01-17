@@ -1,4 +1,4 @@
-| <- $1F: [Crabmeat Badnik](./Crabmeat-Badnik) | [Object List](./Editing-Objects#object-pointers) | $23: [Buzz Bomber Missile](./Buzz-Bomber-Missile) -> |
+| <- $1F: [Crabmeat Badnik](./Crabmeat-Badnik) | [Object List](./Editing-Objects#object-pointers) | $26: [Monitor](./Monitor) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="S1Fixed_016" src="https://github.com/user-attachments/assets/0d3863e7-8a19-483b-b0b4-9925db108a9e" />
