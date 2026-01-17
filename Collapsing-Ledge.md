@@ -1,4 +1,4 @@
-| <- $19: [GHZ Giant Ball](./GHZ-Giant-Ball) | [Object List](./Editing-Objects#object-pointers) | $1B: [Water Surface](./Water-Surface) -> |
+| <- $19: [GHZ Giant Ball](./GHZ-Giant-Ball) | [Object List](./Editing-Objects#object-pointers) | $1C: [Scenery](./Scenery) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="S1Fixed_009" src="https://github.com/user-attachments/assets/a8459097-1f8f-4370-9c7a-63ee442bd238" />
