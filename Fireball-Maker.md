@@ -1,4 +1,4 @@
-| <- $12: [SYZ Light](./SYZ-Light) | [Object List](./Editing-Objects#object-pointers) | $14: [Fireball](./Fireball) -> |
+| <- $12: [SYZ Light](./SYZ-Light) | [Object List](./Editing-Objects#object-pointers) | $14: [Wrecking Ball](./Wrecking-Ball) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="S1Fixed_002" src="https://github.com/user-attachments/assets/028c48c3-e204-4d17-8109-bf2112120554" />
