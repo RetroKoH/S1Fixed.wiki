@@ -1,5 +1,5 @@
-| <- $20: [Ball Hog's Cannonball](./Cannonball) | [Object List](./Editing-Objects#object-pointers) | $22: [Buzz Bomber Badnik](./Buzz-Bomber-Badnik) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 <img width="320" height="240" alt="S1Fixed_015" src="https://github.com/user-attachments/assets/1efb77cc-872e-44d1-8f13-ba14b1c2bf39" />
 
