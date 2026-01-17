@@ -5,4 +5,4 @@
 
 An unused switch that was designed to be disguised as a piece of ordinary grass in the Green Hill Zone tileset, activating when Sonic walked over the top of it. A grey door object was intended to be opened by pressing this switch. It remains unused in the final game.
 
-**NOTE**: There are plans to properly restore this object (and the accompanying door) in S1Fixed.
+**NOTE**: There are plans to properly restore this object (and the accompanying door) in S1Fixed. More info can be found [here at TCRF](https://tcrf.net/Proto:Sonic_the_Hedgehog_(Genesis)/Unused_Content#Object_1D_.26_2A_.28GHZ_Hidden_Button_and_Door.29).
