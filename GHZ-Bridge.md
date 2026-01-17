@@ -1,4 +1,4 @@
-| <- $10: [Subsprite Test](./Subsprite-Test-Object) | [Object List](./Editing-Objects#object-pointers) | $12: [SYZ Light](./SYZ-Light) -> |
+| <- $0D: [Signpost](./Signpost) | [Object List](./Editing-Objects#object-pointers) | $12: [SYZ Light](./SYZ-Light) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="S1Fixed_000" src="https://github.com/user-attachments/assets/e7dbc4df-f6a8-44c4-a2d2-472c6899757d" />
