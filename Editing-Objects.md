@@ -198,6 +198,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 
 <details>
 <summary><b>List of Boss-Related Objects</b></summary>
+
 | Object Name | Notes |
 | --------------- | ----- |
 | [Boss - Final](./Boss-Final) | Formerly Object $85. Code cleanup and dynamic art incoming. |
