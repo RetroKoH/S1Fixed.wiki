@@ -1,5 +1,5 @@
-| <- $85: [Boss - Final](./Boss-Final) | [Object List](./Editing-Objects#object-pointers) | $87: [Ending Sonic](./Ending-Sonic) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 The Final Boss Plasma Launcher is an object in Sonic the Hedgehog, appearing in the Final Zone. This object type consists of both the launcher, as well as the plasma balls it spawns.
 
