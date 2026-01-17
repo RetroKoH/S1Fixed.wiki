@@ -38,7 +38,7 @@ A file containing a list of pointers to every single static object in the game c
 | 18 | [Platforms](./Platforms) | ... |
 | 19 | [GHZ Giant Ball](./GHZ-Giant-Ball) | Absent in the final game; Restored from the prototype. Still incomplete. |
 | 1A | [Collapsing Ledge](./Collapsing-Ledge) | Optimized by RetroKoH. Shares some functionality with Obj53. |
-| 1B | [Water Surface](./Water-Surface) | This object will see improvements, along with alternate sprites in a mod. |
+| 1B | Unused | ... |
 | 1C | [Scenery](./Scenery) | This object displays the GHZ Bridge stump and the SLZ Cannon. The SYZ Light and LZ Wheel will be incorporated into this object. |
 | 1D | ["Magic Switch"](./Unused-Magic-Switch) | (Unused in the final game) |
 | 1E | [Ball Hog Badnik](./Ball-Hog-Badnik) | The prototype version will be restored. |
@@ -192,7 +192,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Title Screen Sonic](./Title-Screen-Sonic) | Formerly Object $0E. This object now uses dynamic art loading. |
 | [Press Start/TM](./PSBTM-Object) | Formerly Object $0F. The sprite blocker has been improved (Kilo), and a menu routine has been added for SaveProgressMod. |
 | [Water Splash](./Water-Splash) | Formerly Object $08. |
-| [Water Surface](./Water-Surface) | This object will see improvements, along with alternate sprites in a mod. |
+| [Water Surface](./Water-Surface) | This object will see alternate sprites in a mod. |
 
 </details>
 
