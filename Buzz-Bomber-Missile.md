@@ -1,5 +1,5 @@
-| <- $22: [Buzz Bomber Badnik](./Buzz-Bomber-Badnik) | [Object List](./Editing-Objects#object-pointers) | $24: [Buzz Bomber Missile Explosion](./Unused-Missile-Explosion) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 <img width="320" height="240" alt="S1Fixed_000" src="https://github.com/user-attachments/assets/633e9538-2f97-4974-adbe-e58aef69a346" />
 
