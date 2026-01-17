@@ -1,0 +1,4 @@
+| <- $2D: [Burrobot Badnik](./Burrobot-Badnik) | [Object List](./Editing-Objects#object-pointers) | $2F: [MZ Large Grassy Platforms](./MZ-Large-Grassy-Platforms) -> |
+| :--- | :---: | ---: |
+
+The Sinking Grassy Platform is an object in Sonic the Hedgehog, appearing in the higher areas of Marble Zone. Similar to the large moving grassy platforms, this object is solid, composed mostly of purple brick, and covered in grass. It has a distinct arc-like shape, and sits still in the lava. Stepping on this platform will cause it to sink into the lava, which sets off a chain reaction that results in [fire spreading across the entire grassy top](./Burning-Grass).
