@@ -1,4 +1,4 @@
-| <- $27: [Item Explosion](./Item-Explosion) | [Object List](./Editing-Objects#object-pointers) | $29: [Points](./Points) -> |
+| <- $26: [Monitor](./Monitor) | [Object List](./Editing-Objects#object-pointers) | $29: [Unused Tunnel Door](./Unused-Tunnel-Door) -> |
 | :--- | :---: | ---: |
 
 The Animal is an object in Sonic the Hedgehog, appearing in all playable stages in the standard game mode GM_Level, with the exception of Final Zone, due to no badniks being present in said stage (though they can still be spawned in via Debug Mode). They also appear during the ending sequence.
