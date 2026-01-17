@@ -1,5 +1,5 @@
-| <- $28: [Animals](./Animals) | [Object List](./Editing-Objects#object-pointers) | $2A: [SBZ Small Door](./SBZ-Small-Door) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 The Points Object is an object in Sonic the Hedgehog, appearing in all playable stages in the standard game mode GM_Level, with the exception of Final Zone, due to no points-spawning objects being present in said stage (though badniks can still be spawned in via Debug Mode).
 
