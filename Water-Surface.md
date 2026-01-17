@@ -1,5 +1,5 @@
-| <- $1A: [Collapsing Ledge](./Collapsing-Ledge) | [Object List](./Editing-Objects#object-pointers) | $1C: [Scenery](./Scenery) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 <img width="320" height="240" alt="S1Fixed_010" src="https://github.com/user-attachments/assets/e71c26f2-0a18-47b9-93dd-ec62c73bed44" />
 
