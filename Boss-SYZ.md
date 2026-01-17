@@ -1,4 +1,4 @@
-| <- $74: [Marble Boss Fire](./Marble-Boss-Fire) | [Object List](./Editing-Objects#object-pointers) | $76: [Spring Yard Boss Blocks](./Spring-Yard-Boss-Blocks) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
-The Spring Yard Zone Boss is an object in Sonic the Hedgehog, serving as one of 6 boss fight objects in the game. It is comprised of 4 parts: Eggman's ship, Eggman's face, the exhaust flame in the back of the ship, and a spike that extends outward to poke through Sonic, or one of the many [blocks](./Spring-Yard-Boss-Blocks) that make up the arena. Like all other bosses, this object, specifically the ship, is programmed to take 8 hits from Sonic before entering an [exploding](./Boss-Explosion) routine. The level ends as the boss flees, unlocking the screen and clearing the way for the [Prison Capsule](./Prison-Capsule).
+The Spring Yard Zone Boss is an object in Sonic the Hedgehog, serving as one of 6 boss fight objects in the game. This object is the ship, with the face, the exhaust flame, and the spike that extends outward to attack Sonic being their own objects. Like all other bosses, this object is programmed to take 8 hits from Sonic before entering an [exploding](./Boss-Explosion) routine. The level ends as the boss flees, unlocking the screen and clearing the way for the [Prison Capsule](./Prison-Capsule).
