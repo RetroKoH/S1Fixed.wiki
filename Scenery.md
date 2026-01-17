@@ -1,4 +1,4 @@
-| <- $1B: [Water Surface](./Water-Surface) | [Object List](./Editing-Objects#object-pointers) | $1D: ["Magic Switch"](./Unused-Magic-Switch) -> |
+| <- $1A: [Collapsing Ledge](./Collapsing-Ledge) | [Object List](./Editing-Objects#object-pointers) | $1D: ["Magic Switch"](./Unused-Magic-Switch) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="S1Fixed_011" src="https://github.com/user-attachments/assets/84685e65-9a57-4ddf-b368-3eb1e4fc1078" />
