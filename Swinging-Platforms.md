@@ -10,7 +10,7 @@ The Swinging Platform is an object in Sonic the Hedgehog, appearing in Green Hil
 * **SBZ** - This version is not a platform at all. Instead, it is purely a swinging spikeball on a chain.
 
 # Code
-**File:** _[_incObj/15 Swinging Platforms.asm](../blob/S1F-StockDriver/_incObj/15%20Swinginging%20Platforms.asm)_
+**File:** _[_incObj/15 Swinging Platforms.asm](../blob/S1F-StockDriver/_incObj/15%20Swinging%20Platforms.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
