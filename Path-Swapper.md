@@ -40,4 +40,5 @@ This object has various subtypes that dictate how Sonic's collision handling wor
 * **VRAM Location:** _ArtTile_Ring_ ($5F4)
 
 # Later Game Equivalents
-* ???
+* _Obj03_ - Sonic 2
+* _Obj_PathSwap_ - Sonic 3K
