@@ -36,7 +36,7 @@ This object has various subtypes that dictate how Sonic's collision handling wor
 | **3x** | obPSwap_Radius | obPSwap_Radius | obPSwap_Flag | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
 # Sprite Data
-* **Sprite Mappings:** [__maps/Collision Switcher.asm_](../blob/S1F-StockDriver/_maps/Collision%20Switcher.asm
+* **Sprite Mappings:** [__maps/Collision Switcher.asm_](../blob/S1F-StockDriver/_maps/Collision%20Switcher.asm)
 * **VRAM Location:** _ArtTile_Ring_ ($5F4)
 
 # Later Game Equivalents
