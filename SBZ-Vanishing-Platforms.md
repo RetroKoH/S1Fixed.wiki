@@ -1,4 +1,4 @@
-| <- $6B: [SBZ Stomper and Door](./SBZ-Stomper-and-Door) | [Object List](./Editing-Objects#object-pointers) | $6D: [SBZ Flamethrower](./SBZ-Flamethrower) -> |
+| <- $6B: [SBZ Stomper](./SBZ-Stomper) | [Object List](./Editing-Objects#object-pointers) | $6D: [SBZ Flamethrower](./SBZ-Flamethrower) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="S1Fixed_003" src="https://github.com/user-attachments/assets/535b21cd-c20c-4036-aca0-8dc68c298209" />
