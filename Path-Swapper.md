@@ -16,15 +16,28 @@ This object was backported from Sonic 2, removing the need for the dedicated sub
 </ul>
 </details>
 
+<details>
+<summary><b>Changes from Sonic 2</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-Length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>The object has been slightly rewritten to process more efficiently.</li>
+</details>
+
 # Subtypes
 This object has various subtypes that dictate how Sonic's collision handling works, based on the direction of collision, and whether or not he is grounded.
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
+| **1x** | YPos | YPos | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ | ~ | ~ |
+| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | obPSwap_Radius | obPSwap_Radius | obPSwap_Flag | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+
+# Sprite Data
+* **Sprite Mappings:** [__maps/Collision Switcher.asm_](../blob/S1F-StockDriver/_maps/Collision%20Switcher.asm
+* **VRAM Location:** _ArtTile_Ring_ ($5F4)
 
 # Later Game Equivalents
-## Sonic 2
-* To be noted
-## Sonic 3 & Knuckles
-* To be noted
+* ???
