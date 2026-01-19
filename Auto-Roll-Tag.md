@@ -16,14 +16,6 @@ This object was backported from Sonic 2, removing the need for the dedicated sub
 </details>
 
 <details>
-<summary><b>Changes from Sonic 1</b></summary>
-<ul>
-<li>Sonic 1 used a 256x256 chunk system that has been converted to 128x128.</li>
-<li>This object replaces the original system, wherein loop handling was performed via a flag check. If Sonic ran through specific chunks, the chunk would swap with another, visually identical chunk, whose solidity would allow him to run through.</li>
-</ul>
-</details>
-
-<details>
 <summary><b>Changes from Sonic 2</b></summary>
 <ul>
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
