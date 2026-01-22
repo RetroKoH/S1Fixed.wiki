@@ -16,6 +16,7 @@ This page will contain a list of guides for you to apply any of the various perm
 * S3K Object Manager
 * [S3K Object Collision](S3K-Object-Collision)
 * [Subsprites](./Subsprites)
+* Split Object Types into Unique Objects
 
 # Design Changes
 * [Title Screen Adjustments](./Title-Screen-Adjustments)
