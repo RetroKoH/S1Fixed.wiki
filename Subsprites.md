@@ -4,6 +4,20 @@ Original Commit: [ce5167d](../commit/ce5167d939eeb35506b92030fcfa1e7820114e8a)
 
 The purpose of this tutorial is to backport the sub-sprite (or 'child sprite') functionality to Sonic 1. Tutorials for converting actual objects to this new system will be covered separately.
 
+Once you have implemented this feature using the following guide, here are the objects that can make use of the new sub-sprites functionality:
+<details>
+<summary><b>List of sub-sprite objects</b></summary>
+<ul>
+<li>GHZ Bridge</li>
+<li>GHZ Boss' Swinging Ball</li>
+<li>GHZ Spiked Log Helix</li>
+<li>Invincibility Stars</li>
+<li>LZ Swinging Spikeball</li>
+<li>Swinging Platforms</li>
+<li>Water Surface</li>
+</ul>
+</details>
+
 # What are 'sub-sprites'?
 In Sonic 2 and 3K, if you set a specific bit in an object's "render flags" (`obRender`), you're able to sacrifice part of the object's RAM to display multiple sprites in one object. With this system, you can save quite a lot of object slots, and reduce the amount of processing power required for certain objects.
 
