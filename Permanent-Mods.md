@@ -25,6 +25,7 @@ This page will contain a list of guides for you to apply any of the various perm
 * Smoother Sonic Animations
 * [Rotating Wrecking Ball](./Rotating-Wrecking-Ball)
 * [Reimplementing Unused Monitors](./Reimplementing-Unused-Monitors)
+* Dynamic Collision Hitboxes (To-Do)
 
 # Optimizations
 * [Micro-Optimizations](./Micro-Optimizations)
