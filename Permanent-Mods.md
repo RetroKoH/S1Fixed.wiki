@@ -25,6 +25,8 @@ This page will contain a list of guides for you to apply any of the various perm
 * Smoother Sonic Animations
 * [Rotating Wrecking Ball](./Rotating-Wrecking-Ball)
 * [Reimplementing Unused Monitors](./Reimplementing-Unused-Monitors)
+* Improved Switch Triggers (See: S1 CoOp and Sonic Sudoku)
+* RAM-efficient Animation System
 * Dynamic Collision Hitboxes (To-Do)
 
 # Optimizations
