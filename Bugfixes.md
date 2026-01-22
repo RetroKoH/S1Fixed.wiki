@@ -46,6 +46,8 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [Spring Direction Fix](./Spring-Direction-Fix)
 * [Fix Speed Bugs](./Fix-Speed-Bugs)
 * [Death Routine Solidity Fix](./Death-Routine-Solidity-Fix)
+* Improved Floor Collision
+* Improved Top-Left Loop Collision (To-Do)
 
 # Visual Fixes
 A compilation of fixes pertaining to art, sprite mappings, PLCs, and animation files, can be found [on this page](./Visual-Fixes).
