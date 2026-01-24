@@ -47,6 +47,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [Fix Speed Bugs](./Fix-Speed-Bugs)
 * [Death Routine Solidity Fix](./Death-Routine-Solidity-Fix)
 * Improved Floor Collision
+* [Stop FZ Eggman Laughing When Hit](./Stop-FZ-Eggman-Laughing-When-Hit)
 * Improved Top-Left Loop Collision (To-Do)
 
 # Visual Fixes
