@@ -9,3 +9,4 @@ This page contains a list of tutorials and documents for beginners to learn how 
 * [Editing Objects](./Editing-Objects)
 * [Editing Levels](./Editing-Levels)
 * [Editing Special Stages](./Editing-Special-Stages)
+* [Editing Sounds and Music](./Editing-Sounds-and-Music)
