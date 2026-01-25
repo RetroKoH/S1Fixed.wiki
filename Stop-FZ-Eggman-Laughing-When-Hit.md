@@ -6,28 +6,15 @@ There is a minor bug with the Final Zone boss, in which Eggman laughs at you aft
 
 <img width="331" height="289" alt="image" src="https://github.com/user-attachments/assets/20efabb1-b321-4173-be4e-f4fcacbe9862" />
 
-Fixing this is quite simple. All we need to do is add a simple check, and branch past the instruction that triggers Eggman's laughing animation. We can do this in one of two different ways:
+Fixing this is quite simple. Open __incObj/85 Boss - Final.asm_ and look for **loc_19F96** All we need to do is add a simple check, and branch past the instruction that triggers Eggman's laughing animation. We can actually branch past setting the animation, along with the **AnimateSprite** instruction below, like so:
 
-### Flashing
 ```diff
 loc_19F96:
-+	; If eggman is defeated, don't display the "laughing" animation and branch
-+	tst.b	obColProp(a0)
-+	beq.s	loc_19F9C
-
-	move.b	#1,obAnim(a0)
-```
-Using this short branch will jump to animating, resulting in Eggman flashing white as his pillar retracts. This is fine, but Eggman doesn't usually flash white on the last hit, so we might not want that here.
-
-### No Flashing
-```diff
-loc_19F96:
-+	; If eggman is defeated, don't display the "laughing" animation and branch
++	; If Eggman is defeated, don't display the "laughing" animation and branch
 +	tst.b	obColProp(a0)
 +	beq.w	locret_1A01E
 
 	move.b	#1,obAnim(a0)
 ```
-Using this branch will keep Eggman looking the same, without the white flash effect. This is more in-line with other bosses.
 
-Either way, Eggman will no longer laugh as he retreats in defeat.
+Now, Eggman will no longer laugh as he retreats in defeat.
