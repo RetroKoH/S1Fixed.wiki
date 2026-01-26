@@ -4,3 +4,26 @@
 The Large Grassy Platforms are objects in Sonic the Hedgehog, appearing in the higher areas of Marble Zone. There are two variations of this object, both sharing a few qualities: They are solid, composed mostly of purple brick, and covered in grass. They both move up and down as they sit in lava, with no other form of interaction.
 
 The Sinking Grassy Platform was originally a subtype of this object, but that has since been split off into its own object.
+
+# Code
+**File:** _[_incObj/2F MZ Large Grassy Platforms.asm](../blob/S1F-StockDriver/_incObj/2F%20MZ%20Large%20Grassy%20Platforms.asm)_
+
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+</ul>
+</details>
+
+# Subtypes
+This object has subtypes that dictate its shape and movement.
+
+# Object Status Table
+|    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
