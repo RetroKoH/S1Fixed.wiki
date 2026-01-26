@@ -111,7 +111,7 @@ A file containing a list of pointers to every single static object in the game c
 | 61 | [LZ Blocks](./LZ-Blocks) | ... |
 | 62 | [LZ Gargoyle (and Fireball)](./LZ-Gargoyle) | The Fireball will be split off into a dynamic object. |
 | 63 | [LZ Conveyor Platforms](./LZ-Conveyor-Platforms) | Might make the wheel a Scenery subtype. |
-| 64 | [Bubbler and Air Bubbles](./Bubbler-and-Air-Bubbles) | Bubbles will be split off from the Bubbler into a dynamic object. |
+| 64 | [Bubbler](./Bubbler) | Bubbles will be split off from the Bubbler into a dynamic object. |
 | 65 | [LZ Waterfalls](./LZ-Waterfalls) | ... |
 | 66 | [SBZ Rotating Junction](./SBZ-Rotating-Junction) | ... |
 | 67 | [SBZ Convex Wheel (Running Disc)](./SBZ-Convex-Wheel) | ... |
@@ -138,7 +138,7 @@ A file containing a list of pointers to every single static object in the game c
 | 7C | Unused | This object slot was once for the Ring Flash object, which has been integrated into Obj4B, and no longer exists. |
 | 7D | [Hidden Bonus Flags](./Hidden-Bonus-Flags) | ... |
 | 7E | Unused | ... |
-| 7F | [SBZ3 Sliding Platform](./SBZ-Stomper-and-Door) | Formerly a subtype of Obj6B. Only seen in SBZ3, but can be placed in LZ. |
+| 7F | [SBZ3 Large Sliding Platform](./SBZ3-Large-Sliding-Platform) | Formerly a subtype of Obj6B. Only seen in SBZ3, but can be placed in LZ. |
 
 </details>
 
