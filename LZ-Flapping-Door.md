@@ -5,6 +5,20 @@
 
 The Flapping Door is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. It appears just before water tunnels, opening and closing at timed intervals. When closed, the water tunnel is disabled. When it opens, the tunnel is enabled, resulting in Sonic being dragged into the tunnel if he is within range. The object is solid, and can be pushed, as well as stood upon (though the latter is not possible in normal gameplay).
 
+# Code
+**File:** _[_incObj/0C Flapping Door.asm](../blob/S1F-StockDriver/_incObj/0C%20Flapping%20Door.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Faster timer calculation during object initialization.</li>
+<li>Optimal Animation loading (changed addressing mode).</li>
+<li>The object has been completely reworked so that it is solid on both sides, and works correctly if mirrored horizontally. The animation script was also altered slightly as a part of this rework. (Credit: Hivebrain).</li>
+</ul>
+</details>
+
 # Subtypes
 This object's subtype dictates how long it waits before opening/closing.  
 
@@ -17,16 +31,6 @@ The formula is `subtype*60`.
 | **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | Anim | AniFrame | FrameTime |
 | **2x** | ~ | ~ | ~ | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 | **3x** | Wait | Wait | Time | Time | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-
-# Code File
-_[_incObj/0C Flapping Door.asm](../blob/S1F-StockDriver/_incObj/0C%20Flapping%20Door.asm)_
-
-# Changes from Sonic 1
-* Word-length obPriority pointer due to the new Priority Manager.
-* Word-Length obRespawnAddr added due to the S3K Object Manager.
-* Faster timer calculation during object initialization.
-* Optimal Animation loading (changed addressing mode).
-* The object has been completely reworked so that it is solid on both sides, and works correctly if mirrored horizontally. The animation script was also altered slightly as a part of this rework. (Credit: Hivebrain).
 
 # Sprite Data
 * **Art Tiles:** [_artnem/LZ Breakable Pole.nem_](../blob/S1F-StockDriver/artnem/LZ%20Flapping%20Door.nem) (32 tiles; Nemesis-compressed)
