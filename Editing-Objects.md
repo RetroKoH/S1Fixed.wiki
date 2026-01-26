@@ -133,7 +133,7 @@ A file containing a list of pointers to every single static object in the game c
 | 77 | Unused | ... |
 | 78 | [Caterkiller badnik](./Caterkiller-Badnik) | Collision bugs fixed |
 | 79 | [Lamppost](./Lamppost) | ... |
-| 7A | [SBZ Sliding Metal Bar](./SBZ-Stomper) | Formerly a subtype of Obj6B. |
+| 7A | [SBZ Sliding Metal Bar](./SBZ-Sliding-Metal-Bar) | Formerly a subtype of Obj6B. |
 | 7B | Unused | ... |
 | 7C | Unused | This object slot was once for the Ring Flash object, which has been integrated into Obj4B, and no longer exists. |
 | 7D | [Hidden Bonus Flags](./Hidden-Bonus-Flags) | ... |
