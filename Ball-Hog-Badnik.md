@@ -13,8 +13,12 @@ The Ball Hog Badnik is an object in Sonic the Hedgehog, appearing in Scrap Brain
 <ul>
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>The Ball Hog object now preemptively calculates Cannonball detonation upon init, instead of having every spawned Cannonball calculate said time.</li>
 </ul>
 </details>
+
+# Subtypes
+This object's subtype determines the delay time that gets applied to the Cannonballs that it spawns.
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
