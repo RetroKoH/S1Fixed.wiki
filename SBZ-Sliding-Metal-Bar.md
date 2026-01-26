@@ -1,4 +1,4 @@
-| <- $6A: [SBZ Buzzsaws](./SBZ-Buzzsaws) | [Object List](./Editing-Objects#object-pointers) | $6C: [SBZ Vanishing Platforms](./SBZ-Vanishing-Platforms) -> |
+| <- $79: [Lamppost](./Lamppost) | [Object List](./Editing-Objects#object-pointers) | $7D: [Hidden Bonus Flags](./Hidden-Bonus-Flags) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="S1Fixed_006" src="https://github.com/user-attachments/assets/6118ebba-198d-486d-9579-6d22b7acfa65" />
