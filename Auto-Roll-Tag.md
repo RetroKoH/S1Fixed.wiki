@@ -32,7 +32,7 @@ This object has various subtypes that dictate how Sonic's auto rolling is toggle
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
 | **1x** | YPos | YPos | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ | ~ | ~ |
 | **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | obARoll_Radius | obARoll_Radius | obARoll_Flag | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | Radius | Radius | Flag | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
 # Sprite Data
 * **Sprite Mappings:** [__maps/Collision Switcher.asm_](../blob/S1F-StockDriver/_maps/Collision%20Switcher.asm)
