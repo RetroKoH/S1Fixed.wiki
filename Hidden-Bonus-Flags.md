@@ -1,4 +1,4 @@
-| <- $7B: [Star Light Boss Spikeballs](./Star-Light-Boss-Spikeballs) | [Object List](./Editing-Objects#object-pointers) | $7E: [Special Stage Results](./Special-Stage-Results) -> |
+| <- $7A: [SBZ Sliding Metal Bar](./SBZ-Sliding-Metal-Bar) | [Object List](./Editing-Objects#object-pointers) | $7F: [SBZ3 Large Sliding Platform](./SBZ3-Large-Sliding-Platform) -> |
 | :--- | :---: | ---: |
 
 The Hidden Bonus Flag is an object in Sonic the Hedgehog, appearing at the end of every first and second Act, just above the [Signpost](./Signpost). It is invisible at first, but if Sonic finds it, it appears, granting Sonic points equal to the amount displayed on the flag.
