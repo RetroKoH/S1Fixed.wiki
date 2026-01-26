@@ -5,6 +5,19 @@
 
 The Breakable Pole is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. It appears in water tunnels, where Sonic can latch onto them and hang on for a short time. Pressing one of the jump buttons releases Sonic's hold on the pole. If the player doesn't press one of the jump buttons, the pole will snap. In either case, Sonic is sent further down the current of the water tunnel.
 
+# Code
+**File:** _[_incObj/0B Pole That Breaks.asm](../blob/S1F-StockDriver/_incObj/0B%20Pole%20that%20Breaks.asm)
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Faster timer calculation during object initialization.</li>
+<li>Routine 02: _Pole_Action_ has had the logic for handling Sonic grabbing onto and hanging from it split off into their own separate routines: _Pole_Grab_ and _Pole_Hang_, respectively. This reduces the amount of processing the object does on a given frame. _Pole_Action_ now only runs _RememberState_. Sonic's object collision handling has been modified so that when he collides with the pole, the pole's routine will advance to _Pole_Grab_, which then immediately falls through to _Pole_Hang_.</li>
+</ul>
+</details>
+
 # Subtypes
 This object's subtype dictates how long Sonic can hold onto it before it snaps.  
 
@@ -17,15 +30,6 @@ The formula is `subtype*60`.
 | **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
 | **2x** | ColType | ~ | ~ | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 | **3x** | GrabTime | GrabTime | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-
-# Code File
-_[_incObj/0B Pole That Breaks.asm](../blob/S1F-StockDriver/_incObj/0B%20Pole%20that%20Breaks.asm)_
-
-# Changes from Sonic 1
-* Word-length obPriority pointer due to the new Priority Manager.
-* Word-Length obRespawnAddr added due to the S3K Object Manager.
-* Faster timer calculation during object initialization.
-* Routine 02: _Pole_Action_ has had the logic for handling Sonic grabbing onto and hanging from it split off into their own separate routines: _Pole_Grab_ and _Pole_Hang_, respectively. This reduces the amount of processing the object does on a given frame. _Pole_Action_ now only runs _RememberState_. Sonic's object collision handling has been modified so that when he collides with the pole, the pole's routine will advance to _Pole_Grab_, which then immediately falls through to _Pole_Hang_.
 
 # Sprite Data
 * **Art Tiles:** [_artnem/LZ Breakable Pole.nem_](../blob/S1F-StockDriver/artnem/LZ%20Breakable%20Pole.nem) (8 tiles; Nemesis-compressed)
