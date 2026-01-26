@@ -5,6 +5,27 @@
 
 The Signpost is an object in Sonic the Hedgehog, appearing at the end of every first and second Act, marking the end of the level. When first seen, it sports Dr. Eggman's ugly mug, but when Sonic passes it, it will spin for a few times before stopping at his face.
 
+# Code
+**File:** _[_incObj/0D Signpost.asm](../blob/S1F-StockDriver/_incObj/0D%20Signpost.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Delete-and-Display bug fixed.</li>
+<li>Its art is dynamically loaded with DPLCs via <b>UltraDMAQueue</b>.</li>
+<li>Optimized Title Card art loading.</li>
+<li>Faster time/ring bonus calculations.</li>
+<li><b>BUGFIX:</b> Giant Ring soft-lock fixed.</li>
+<li><b>BUGFIX:</b> Speed Shoes are removed once signpost is triggered, preventing end-of-level music from being sped up.</li>
+<li><b>ELECTIVE MOD:</b> Signpost now comes in one of 3 visual styles (Classic, CD, Hybrid).</li>
+<li><b>ELECTIVE MOD:</b> The background music fades out after it finishes spinning.</li>
+<li>E<b>ELECTIVE MOD:</b> It floats in the air when triggered.</li>
+<li><b>ELECTIVE MOD:</b> Post-spin Control Lock is "fixed".</li>
+</ul>
+</details>
+
 # Subtypes
 This object has no subtypes.
 
@@ -15,23 +36,6 @@ This object has no subtypes.
 | **1x** | YPos | YPos | ~ | ~ | VelY* | VelY* | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | Anim | AniFrame | FrameTime |
 | **2x** | ~ | ~ | ~ | DispWid | Routine | 2ndRout | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 | **3x** | SpinTime | SpinTime | SparkleTime | SparkleTime | SparkleCount | ~ | StartY | StartY | ~ | ~ | ~ | ~ | ~ | ~ | ~ | PrevFrame |
-
-# Code File
-_[_incObj/0D Signpost.asm](../blob/S1F-StockDriver/_incObj/0D%20Signpost.asm)_
-
-# Changes from Sonic 1
-* Word-length obPriority pointer due to the new Priority Manager.
-* Word-Length obRespawnAddr added due to the S3K Object Manager.
-* Delete-and-Display bug fixed.
-* Its art is loaded dynamically via the UltraDMAQueue.
-* Optimized Title Card art loading.
-* Faster time/ring bonus calculations.
-* BUGFIX: Giant Ring soft-lock fixed.
-* BUGFIX: Speed Shoes are removed once signpost is triggered, preventing end-of-level music from being sped up.
-* ELECTIVE MOD: Signpost now comes in one of 3 visual styles (Classic, CD, Hybrid).
-* ELECTIVE MOD: The background music fades out after it finishes spinning.
-* ELECTIVE MOD: It floats in the air when triggered.
-* ELECTIVE MOD: Post-spin Control Lock is "fixed".
 
 # Sprite Data
 * **Art:** [_artunc/Signpost.unc](../blob/S1F-StockDriver/artunc/Signpost.unc) (58 tiles; Uncompressed)
