@@ -6,7 +6,7 @@
 The Collapsing Ledge is an object in Sonic the Hedgehog, appearing in Green Hill Zone. It functions as an extension to the surrounding terrain, enabling Sonic to walk on it for a short time. As soon as Sonic lands on it, however, it will begin to crumble and fall apart. If Sonic doesn't move off of it quickly, he will fall.
 
 # Code
-**File:** _[_incObj/1A Collapsing Ledge (part 1).asm](../blob/S1F-StockDriver/_incObj/12%20Collapsing%20Ledge%20(part%201).asm)_
+**File:** _[_incObj/1A Collapsing Ledge (part 1).asm](../blob/S1F-StockDriver/_incObj/1A%20Collapsing%20Ledge%20(part%201).asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
