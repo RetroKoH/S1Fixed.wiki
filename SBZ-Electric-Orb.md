@@ -14,10 +14,10 @@ The only subtypes actually used in the game are 02, 04, and 08, resulting in bit
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **0x** | ID | Render | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos | YPos | YPos |
-| **1x** | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | AniFrame | Anim | PrevAnim | FrameTime | DelayTime |
-| **2x** | ColType | ~ | ~ | DispWid | Routine | ~ | ~ | obShieldProp | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ZapRate | ZapRate | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | Anim | AnimFrame | TimeFrame |
+| **2x** | ColType | ~ | ~ | DispWid | Routine | ~ | ~ | ShieldProp | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | ZapRate | ZapRate | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
 # Code File
 _[_incObj/6E Electrocuter.asm](../blob/S1F-StockDriver/_incObj/6E%20Electrocuter.asm)_
