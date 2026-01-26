@@ -1,5 +1,7 @@
-| <- $78: [Caterkiller badnik](./Caterkiller-Badnik) | [Object List](./Editing-Objects#object-pointers) | $7A: [SBZ Sliding Metal Bar](./SBZ-Sliding-Metal-Bar)-> |
+| <- $78: [Caterkiller badnik](./Caterkiller-Badnik) | [Object List](./Editing-Objects#object-pointers) | $7A: [SBZ Sliding Metal Bar](./SBZ-Sliding-Metal-Bar) -> |
 | :--- | :---: | ---: |
+
+<img width="320" height="240" alt="S1Fixed_008" src="https://github.com/user-attachments/assets/1593a000-d33a-450a-90d5-9067e328ef9d" />
 
 The Lamppost is an object in Sonic the Hedgehog, appearing in almost all playable stages in the standard game mode **GM_Level**. Its default state is blue, but when Sonic touches it, it turns red. Sonic's progress is saved when this happens, and if he loses a life, he will start at the last lamppost he hit, instead of at the start of the level.
 
