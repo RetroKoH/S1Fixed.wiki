@@ -1,4 +1,4 @@
-| <- $3D: [Vertical Door](./Vertical-Door) | [Object List](./Editing-Objects#object-pointers) | $3F: [Boss Explosion](./Boss-Explosion) -> |
+| <- $3D: [Vertical Door](./Vertical-Door) | [Object List](./Editing-Objects#object-pointers) | $3F: [Large Horizontal Door](./Large-Horizontal-Door) -> |
 | :--- | :---: | ---: |
 
 The Prison Capsule is an object in Sonic the Hedgehog, appearing at the end of almost every third Act, with the exception of Scrap Brain Zone Act 3. When Sonic hits the button at the top of the capsule, it [explodes](./Boss-Explosion) and breaks open. Many [animals](./Animals) then spawn and flee the area before the [Got Through Card](./Got-Through-Card) appears to close the level.
@@ -13,3 +13,14 @@ The Prison Capsule is an object in Sonic the Hedgehog, appearing at the end of a
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
 </ul>
 </details>
+
+# Subtypes
+This object has no subtypes.
+
+# Object Status Table
+|    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
