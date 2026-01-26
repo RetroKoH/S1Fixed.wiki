@@ -1,4 +1,15 @@
-| <- $3D: [Boss - Green Hill Zone](./Green-Hill-Boss) | [Object List](./Editing-Objects#object-pointers) | $3F: [Boss Explosion](./Boss-Explosion) -> |
+| <- $3D: [Vertical Door](./Vertical-Door) | [Object List](./Editing-Objects#object-pointers) | $3F: [Boss Explosion](./Boss-Explosion) -> |
 | :--- | :---: | ---: |
 
 The Prison Capsule is an object in Sonic the Hedgehog, appearing at the end of almost every third Act, with the exception of Scrap Brain Zone Act 3. When Sonic hits the button at the top of the capsule, it [explodes](./Boss-Explosion) and breaks open. Many [animals](./Animals) then spawn and flee the area before the [Got Through Card](./Got-Through-Card) appears to close the level.
+
+# Code
+**File:** _[_incObj/3E Prison Capsule.asm](../blob/S1F-StockDriver/_incObj/3E%20Prison%20Capsule.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+</ul>
+</details>
