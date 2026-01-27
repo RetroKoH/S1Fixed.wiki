@@ -77,7 +77,7 @@ A file containing a list of pointers to every single static object in the game c
 | 3F | [Large Horizontal Door](./Floating-Blocks-and-Doors) | Formerly part of Obj56. |
 | 40 | [Moto Bug Badnik](./Moto-Bug-Badnik) | This object might(?) receive a new subtype in the future. |
 | 41 | [Springs](./Springs) | Air Collision for side springs will be added as a mod. Diagonal Springs MIGHT be added. |
-| 42 | [Newtron badnik](./Newtron-Badnik) | Green badnik will be fixed so that it can reappear. |
+| 42 | [Newtron badnik](./Newtron-Badnik) | ... |
 | 43 | [Roller badnik](./Roller-Badnik) | ... |
 | 44 | [GHZ Edge Walls](./GHZ-Edge-Walls) | ... |
 | 45 | [MZ Sideways Stompers](./MZ-Sideways-Stompers) | Absent in the final game; Restored from leftover code. Still incomplete. |
