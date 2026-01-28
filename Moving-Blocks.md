@@ -7,7 +7,7 @@ Moving Blocks are objects in Sonic the Hedgehog, appearing in Marble, Labyrinth,
 **File:** _[_incObj/52 Moving Blocks.asm](../blob/S1F-StockDriver/_incObj/52%20Moving%20Blocks.asm)_
 
 <details>
-<summary><b>Changes from Sonic 1 Prototype</b></summary>
+<summary><b>Changes from Sonic 1</b></summary>
 <ul>
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
