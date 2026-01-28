@@ -1,6 +1,8 @@
 | <- $61: [LZ Blocks](./LZ-Blocks) | [Object List](./Editing-Objects#object-pointers) | $63: [LZ Conveyor Platforms](./LZ-Conveyor-Platforms) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="62_Gargoyle" src="https://github.com/user-attachments/assets/49504e00-9ba7-4df1-ab72-62c117f320be" />
+
 The Gargoyle is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. This object consisted of two types: A Gargoyle head, and the fireballs that it spits out. The Gargoyle has no hitbox, or solidity properties. It simply exists to spawn the fireballs. The fireballs are now their own object.
 
 # Code
