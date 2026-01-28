@@ -1,7 +1,9 @@
 | <- $59: [SLZ Elevator](./SLZ-Elevator) | [Object List](./Editing-Objects#object-pointers) | $5B: [SLZ Staircase Blocks](./SLZ-Staircase-Blocks) -> |
 | :--- | :---: | ---: |
 
-The Circular Platform is an object in Sonic the Hedgehog, found in Star Light Zone. It is a small platform that moves in a circular motion. They are found in groups of three.
+<img width="320" height="240" alt="5A_Circle_Platform" src="https://github.com/user-attachments/assets/044746f5-ad92-401a-8b3d-69c833583978" />
+
+The Circling Platform is an object in Sonic the Hedgehog, found in Star Light Zone. It is a small platform that moves in a circular motion. They are found in groups of three.
 
 # Code
 **File:** _[_incObj/5A SLZ Circling Platform.asm](../blob/S1F-StockDriver/_incObj/5A%20SLZ%20Circling%20Platform.asm)_
