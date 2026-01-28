@@ -1,6 +1,8 @@
 | <- $47: [SYZ Bumper](./SYZ-Bumper) | [Object List](./Editing-Objects#object-pointers) | $49: [Waterfall Sound](./Waterfall-Sound) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="48_RisePlatform" src="https://github.com/user-attachments/assets/0c681a46-888a-4b83-95c4-3b4ff3512d87" />
+
 The Rising Platform is an object in Sonic the Hedgehog, appearing in Labyrinth Zone, as well as Scrap Brain Zone Act 3. When stood upon, this platform sinks momentarily, before suddenly rising. It is often found in depressed areas where spikes loom far above, posing as a crushing hazard.
 
 This object was once a subtype of Object 56. It also has a collision bug from the original game which allows Sonic to jump straight through it.
