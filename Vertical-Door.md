@@ -1,6 +1,8 @@
 | <- $3C: [Smashable Wall](./Smashable-Wall) | [Object List](./Editing-Objects#object-pointers) | $3E: [Prison Capsule](./Prison-Capsule) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="3D_VertDoor" src="https://github.com/user-attachments/assets/d3a3ddd1-106c-4c40-b97e-347d1e55d64c" />
+
 The Vertical Door is an object in Sonic the Hedgehog, found in Labyrinth Zone, as well as Scrap Brain Zone Act 3. This object was once a part of the overly complex amalgamation that was the Floating Blocks object: Object 56. The Vertical Door from Spring Yard will be combined with this one.
 
 # Code
