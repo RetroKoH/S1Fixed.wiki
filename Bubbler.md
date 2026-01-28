@@ -1,6 +1,8 @@
 | <- $63: [LZ Conveyor Platforms](./LZ-Conveyor-Platforms) | [Object List](./Editing-Objects#object-pointers) | $65: [LZ Waterfalls](./LZ-Waterfalls) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="64_Bubbler" src="https://github.com/user-attachments/assets/b4b31a02-0b90-46ed-a60e-ca4f0a03266a" />
+
 The Bubbler is an object in Sonic the Hedgehog, appearing in Labyrinth Zone, as well as Scrap Brain Zone Act 3. The bubbler sits on the ground, spawning bubbles of various sizes at random intervals.
 
 # Code
