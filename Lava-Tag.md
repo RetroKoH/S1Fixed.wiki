@@ -1,6 +1,8 @@
 | <- $53: [Collapsing Floors (MZ, SLZ, SBZ)](./Collapsing-Floors) | [Object List](./Editing-Objects#object-pointers) | $55: [Basaran badnik](./Basaran-Badnik) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="54_LavaTag" src="https://github.com/user-attachments/assets/854848f5-8ce4-4bf8-af09-e9b31d62d09d" />
+
 The Lava Tag is an object in Sonic the Hedgehog, appearing in Marble Zone. It is an invisible object spanning across a designated rectangular space based on its subtype, similar to the [Invisible Solid Barrier](./Invisible-Solid-Barrier). This object is placed over portions of the foreground with exposed lava, allowing the lava to damage Sonic. Without this tag, Sonic would take no damage from walking on the lava tiles. If it is placed in the air, Sonic can phase through it if invincible, due to the tag having no solidity.
 
 # Code
