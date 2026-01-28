@@ -126,7 +126,7 @@ A file containing a list of pointers to every single static object in the game c
 | 70 | [SBZ Girder](./SBZ-Girder) | ... |
 | 71 | [Invisible Solid Barrier](./Invisible-Solid-Barrier) | ... |
 | 72 | [SBZ Teleporter](./SBZ-Teleporter) | ... |
-| 73 | Unused | ... |
+| 73 | [SBZ Trapdoor](./SBZ-Trapdoor) | Split from Obj69. |
 | 74 | Unused | ... |
 | 75 | Unused | ... |
 | 76 | Unused | ... |
