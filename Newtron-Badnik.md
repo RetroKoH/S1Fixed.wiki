@@ -1,6 +1,8 @@
 | <- $41: [Springs](./Springs) | [Object List](./Editing-Objects#object-pointers) | $43: [Roller badnik](./Roller-Badnik) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="42_Newtron" src="https://github.com/user-attachments/assets/223f8d02-6bbd-493b-905f-e1b2d60a864f" />
+
 The Newtron Badnik is an object in Sonic the Hedgehog, appearing in Green Hill Zone. Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. Newtrons come in two colors, and their behavior depends on their color. Blue Newtrons will drop down to the floor and dash forward towards Sonic, while Green Newtrons will appear briefly, fire a single shot, then disappear. In a quirk (or bug?), the Green Newtrons never reappear after disappearing, whereas Blue Newtrons can reappear later if they haven't been destroyed.
 
 # Code
