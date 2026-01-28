@@ -6,7 +6,7 @@ The Spiked Ball Chain is an object in Sonic the Hedgehog, appearing in Labyrinth
 Object 4D was once a subtype of this object, and they still share the same circular movement code.
 
 # Code
-**File:** _[57 LZ Chained Spikeball.asm](../blob/S1F-StockDriver/_incObj/57%20LZ%20Chained%20Spikeball.asm)_
+**File:** _[_incObj/57 LZ Chained Spikeball.asm](../blob/S1F-StockDriver/_incObj/57%20LZ%20Chained%20Spikeball.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
