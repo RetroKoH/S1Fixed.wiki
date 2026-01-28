@@ -3,6 +3,20 @@
 
 The Girder is an object in Sonic the Hedgehog, appearing in Scrap Brain Zone Act 1. It moves in a specific triangular pattern, posing as a crushing hazard unless navigated very carefully.
 
+# Code
+**File:** _[_incObj/70 Girder Block.asm](../blob/S1F-StockDriver/_incObj/70%20Girder%20Block.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+</ul>
+</details>
+
+# Subtypes
+...
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
