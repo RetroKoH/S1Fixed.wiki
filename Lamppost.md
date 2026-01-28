@@ -5,6 +5,20 @@
 
 The Lamppost is an object in Sonic the Hedgehog, appearing in almost all playable stages in the standard game mode **GM_Level**. Its default state is blue, but when Sonic touches it, it turns red. Sonic's progress is saved when this happens, and if he loses a life, he will start at the last lamppost he hit, instead of at the start of the level.
 
+# Code
+**File:** _[79 Lamppost.asm](../blob/S1F-StockDriver/_incObj/79%20Lamppost.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+</ul>
+</details>
+
+# Subtypes
+...
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
