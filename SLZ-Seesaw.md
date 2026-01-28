@@ -2,3 +2,25 @@
 | :--- | :---: | ---: |
 
 The Seesaw is an object in Sonic the Hedgehog, found in Star Light Zone. It functions as a top-solid platform with three "modes": Down-to-Up, Up-to-Down, and Flat. Its mode changes either as Sonic walks along it, or if Sonic (or an accompanying spikeball) land on one side. When Sonic jumps onto one side, he launches the spikeball on the other end into the air. It flies up in an arc, before coming down on the side that Sonic was on when it was launched up. Sonic can use this to launch himself high into the air.
+
+# Code
+**File:** _[_incObj/5E Seesaw.asm](../blob/S1F-StockDriver/_incObj/5E%20Seesaw.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+</ul>
+</details>
+
+# Subtypes
+...
+
+# Object Status Table
+|    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
