@@ -1,6 +1,8 @@
 | <- $56: [SYZ Floating Blocks](./SYZ-Floating-Blocks) | [Object List](./Editing-Objects#object-pointers) | $58: [SYZ Big Spiked Ball](./SYZ-Big-Spiked-Ball) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="57_SpikeChain" src="https://github.com/user-attachments/assets/75124365-5a60-4e8d-9d85-f9cab07e42c6" />
+
 The Spiked Ball Chain is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. It is a chain with a large spikeball at the end that swings around in a circular motion, hurting Sonic if he comes in contact with it. The chain itself is not harmful.
 
 Object 4D was once a subtype of this object, and they still share the same circular movement code.
