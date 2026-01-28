@@ -1,6 +1,8 @@
 | <- $4C: [MZ Lavafall/Geyser Spawner](./MZ-Lava-Spawner) | [Object List](./Editing-Objects#object-pointers) | $4E: [MZ Wall of Lava](./MZ-Wall-of-Lava) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="4D_Spikebar" src="https://github.com/user-attachments/assets/ce6668f0-80e8-4eac-b83c-93c73d61e216" />
+
 The Spikebar is an object in Sonic the Hedgehog, appearing in Spring Yard Zone. It is a chain of tiny spikeballs that swings around in a circular motion, hurting Sonic if he comes in contact with them.
 
 This object was once a subtype of Object 57, and they still share the same circular movement code.
