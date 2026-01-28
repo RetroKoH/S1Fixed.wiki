@@ -1,6 +1,8 @@
 | <- $49: [Waterfall Sound](./Waterfall-Sound) | [Object List](./Editing-Objects#object-pointers) | $4B: [Giant Ring](./Giant-Ring) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="4A_Cork" src="https://github.com/user-attachments/assets/799bfe9c-70bb-45b3-95d1-23e3dbe86074" />
+
 The Cork is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. It can also be placed in Scrap Brain Zone Act 3 via Debug Mode, though the object isn't found here in the final game. It's a solid block that, when underwater, floats to the water's surface. It is usually meant as a means of vertical transportation, though it can pose as a crushing hazard in specific instances.
 
 This object was once a subtype of Object 56.
