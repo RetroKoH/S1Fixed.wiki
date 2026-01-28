@@ -3,6 +3,21 @@
 
 The Hidden Bonus Flag is an object in Sonic the Hedgehog, appearing at the end of every first and second Act, just above the [Signpost](./Signpost). It is invisible at first, but if Sonic finds it, it appears, granting Sonic points equal to the amount displayed on the flag.
 
+# Code
+**File:** _[7D Hidden Bonuses.asm](../blob/S1F-StockDriver/_incObj/7D%20Hidden%20Bonuses.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-Length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>This object was once a subtype of Object 6B. It is now its own object.</li>
+</ul>
+</details>
+
+# Subtypes
+...
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
