@@ -1,6 +1,8 @@
 | <- $3F: [Large Horizontal Door](./Large-Horizontal-Door) | [Object List](./Editing-Objects#object-pointers) | $41: [Springs](./Springs) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="40_MotoBug" src="https://github.com/user-attachments/assets/76d3a095-ce12-4f7d-af17-670f1af06752" />
+
 The Moto Bug Badnik is an object in Sonic the Hedgehog, appearing in Green Hill Zone. Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. Moto Bug rolls along the ground at a brisk pace, clawing at the air as it patrols the area.
 
 # Code
