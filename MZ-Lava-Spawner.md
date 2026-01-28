@@ -1,6 +1,8 @@
 | <- $4B: [Giant Ring](./Giant-Ring) | [Object List](./Editing-Objects#object-pointers) | $4D: [SYZ Spikebar](./SYZ-Spikebar) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="4C_LavaSpawn" src="https://github.com/user-attachments/assets/98626a7f-0f96-4317-be2f-3dfe6b4e3d28" />
+
 The Lavafall/Lava Geyser Spawner is an object in Sonic the Hedgehog, appearing in the lower areas of Marble Zone. It functions in one of two ways:
 
 ### Lava Geyser Spawner
