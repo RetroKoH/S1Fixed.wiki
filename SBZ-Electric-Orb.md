@@ -5,6 +5,21 @@
 
 The Electric Orb is an object in Sonic the Hedgehog, appearing in Scrap Brain Zone Acts 1 and 2. It starts out inactive, appearing only as an orb. After a set period of time, it emits sparks which can damage Sonic.
 
+# Code
+**File:** _[_incObj/6E Electrocuter.asm](../blob/S1F-StockDriver/_incObj/6E%20Electrocuter.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Subtype clamped to $00 - 0F.</li>
+<li>Optimal Animation loading (changed addressing mode).</li>
+<li>The object has been slightly rewritten to more efficiently handle animations and collision properties. <i>(Credit: Hivebrain)</i>.</li>
+<li><b>ELECTIVE MOD:</b> Negated by the Lightning Shield if S3KShields are enabled.</li>
+</ul>
+</details>
+
 # Subtypes
 This object's subtype, capped at $F, determines the bitmask applied to the frame timer to determine when the object should emit sparks.  
 The formula is `(subtype*16) - 1`.
@@ -18,17 +33,6 @@ The only subtypes actually used in the game are 02, 04, and 08, resulting in bit
 | **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | Anim | AnimFrame | TimeFrame |
 | **2x** | ColType | ~ | ~ | DispWid | Routine | ~ | ~ | ShieldProp | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 | **3x** | ZapRate | ZapRate | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-
-# Code File
-_[_incObj/6E Electrocuter.asm](../blob/S1F-StockDriver/_incObj/6E%20Electrocuter.asm)_
-
-# Changes from Sonic 1
-* Word-length obPriority pointer due to the new Priority Manager.
-* Word-Length obRespawnAddr added due to the S3K Object Manager.
-* Subtype clamped to $00 - 0F.
-* Optimal Animation loading (changed addressing mode).
-* The object has been slightly rewritten to more efficiently handle animations and collision properties. (Credit: Hivebrain).
-* ELECTIVE MOD: Negated by the Lightning Shield if S3KShields are enabled.
 
 # Sprite Data
 * **Art Tiles:** [_artnem/SBZ Electrocuter.nem_](../blob/S1F-StockDriver/artnem/SBZ%20Electrocuter.nem) (20 tiles; Nemesis-compressed)
