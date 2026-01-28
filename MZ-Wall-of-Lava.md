@@ -1,6 +1,8 @@
 | <- $4D: [SYZ Spikebar](./SYZ-Spikebar) | [Object List](./Editing-Objects#object-pointers) | $4F: [Splats Badnik](./Splats-Badnik) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="4E_LavaWall" src="https://github.com/user-attachments/assets/ba66d144-7314-4ab8-9bab-a2fd02d1d9bb" />
+
 The Wall of Lava is an object in Sonic the Hedgehog, appearing in the lowest section of Marble Zone Act 2. The object lies in wait, and once Sonic approaches, it begins moving forward, forcing Sonic to stay ahead of it. It is solid and harmful, so it will not only deal damage, but it will keep pushing Sonic forward afterwards.
 
 # Code
