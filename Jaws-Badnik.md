@@ -1,6 +1,8 @@
 | <- $2B: [Chopper Badnik](./Chopper-Badnik) | [Object List](./Editing-Objects#object-pointers) | $2D: [Burrobot Badnik](./Burrobot-Badnik) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="2C_Jaws" src="https://github.com/user-attachments/assets/226fee50-d1d3-4eeb-855d-6672162d7191" />
+
 The Jaws Badnik is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. as well as Scrap Brain Zone Act 3. Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. Jaws is fairly basic, simply swimming back and forth slowly in the water.
 
 # Code
