@@ -2,3 +2,25 @@
 | :--- | :---: | ---: |
 
 The Lava Tag is an object in Sonic the Hedgehog, appearing in Marble Zone. It is an invisible object spanning across a designated rectangular space based on its subtype, similar to the [Invisible Solid Barrier](./Invisible-Solid-Barrier). This object is placed over portions of the foreground with exposed lava, allowing the lava to damage Sonic. Without this tag, Sonic would take no damage from walking on the lava tiles. If it is placed in the air, Sonic can phase through it if invincible, due to the tag having no solidity.
+
+# Code
+**File:** _[_incObj/54 Lava Tag.asm](../blob/S1F-StockDriver/_incObj/54%20Lava%20Tag.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1 Prototype</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+</ul>
+</details>
+
+# Subtypes
+This object has subtypes that dictate its size.
+
+# Object Status Table
+|    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
