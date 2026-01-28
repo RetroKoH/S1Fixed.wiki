@@ -1,6 +1,8 @@
 | <- $55: [Basaran badnik](./Basaran-Badnik) | [Object List](./Editing-Objects#object-pointers) | $57: [Spiked Ball and Chain](./Spiked-Ball-and-Chain) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="56_SYZBlocks" src="https://github.com/user-attachments/assets/ee1e8ff9-5988-41a8-8697-0e2e5a8a4c8a" />
+
 The Floating Blocks are objects in Sonic the Hedgehog. The Floating Blocks are found in Spring Yard Zone. Labyrinth Zone's doors and Star Light Zone's Rotating Stairs were subtypes of this object, but have since been split off into their own objects.
 
 # Code
