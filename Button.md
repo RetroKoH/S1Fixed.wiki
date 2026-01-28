@@ -1,6 +1,8 @@
 | <- $31: [Chained Stompers](./Chained-Stompers) | [Object List](./Editing-Objects#object-pointers) | $33: [Pushable Blocks](./Pushable-Blocks) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="32_Button" src="https://github.com/user-attachments/assets/e1e0abb4-be3a-422c-87a8-f21733eb29e7" />
+
 The Button is an object in Sonic the Hedgehog, appearing in Marble, Spring Yard, Labyrinth, and Scrap Brain Zone. All four zones feature identical-looking buttons, except for Marble Zone, which has a green button atop a purple rock base to match the zone's aesthetic.
 
 In all instances, the button's function is the same. When Sonic stands on the button, an effect is triggered, in which some sort of solid obstacle or blockage is moved, allowing Sonic to proceed.
