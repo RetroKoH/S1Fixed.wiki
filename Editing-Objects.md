@@ -87,8 +87,8 @@ A file containing a list of pointers to every single static object in the game c
 | 49 | [Waterfall Sound](./Waterfall-Sound) | ... |
 | 4A | [LZ Cork](./LZ-Cork) | Split from Obj56. |
 | 4B | [Giant Ring](./Giant-Ring) | This object now includes the Flash as a routine, and loads art dynamically. |
-| 4C | [MZ Lava Geyser](./MZ-Lava-Geyser) | ... |
-| 4D | [MZ Lava Fall](./MZ-Lava-Fall) | ... |
+| 4C | [MZ Lavafall/Geyser Spawner](./MZ-Lava-Spawner) | ... |
+| 4D | [SYZ Spikebar](./SYZ-Spikebar) | ... |
 | 4E | [MZ Wall of Lava](./MZ-Wall-of-Lava) | This will be improved upon. |
 | 4F | [Splats Badnik](./Splats-Badnik) | Absent in the final game; Restored from the prototype. Still incomplete. |
 | 50 | [Yadrin badnik](./Yadrin-badnik) | ... |
@@ -172,6 +172,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Item Explosion](./Item-Explosion) | Formerly Object $27. |
 | [Lost Rings](./Lost-Rings) | Formerly Object $37. This object has seen a massive overhaul from numerous editors, and now includes magnetic and badnik functionality. |
 | [Monitor Contents](./Monitor-Contents) | Formerly Object $2E. This object has seen improvements and additions by RetroKoH. |
+| [MZ Lavafall/Geyser](./MZ-Lava-Fall) | Formerly Object $4D. |
 | [Orbinaut Spikeballs](./Orbinaut-Badnik) | Split off from Object $60. |
 | [Points](./Points) | Formerly Object $29. If you want to free VRAM or even remove score, you can remove/replace this object. |
 | [Post-Credits Eggman](./Post-Credits-Eggman) | Formerly Object $8B. |
