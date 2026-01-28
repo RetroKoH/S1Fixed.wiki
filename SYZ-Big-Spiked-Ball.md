@@ -1,6 +1,8 @@
 | <- $57: [Spiked Ball and Chain](./Spiked-Ball-and-Chain) | [Object List](./Editing-Objects#object-pointers) | $59: [SLZ Elevator](./SLZ-Elevator) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="58_SpikeBall" src="https://github.com/user-attachments/assets/fe15dd17-2bdc-4229-a50d-d21b2a3957c4" />
+
 The Big Spiked Ball is an object in Sonic the Hedgehog, found in Spring Yard Zone. Every iteration of this object moves in mid-air, but the subtype of the object dictates its manner of movement.
 
 # Code
