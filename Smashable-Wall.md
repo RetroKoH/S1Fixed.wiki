@@ -1,6 +1,8 @@
 | <- $3B: [Purple Rock](./Purple-Rock) | [Object List](./Editing-Objects#object-pointers) | $3D: [Vertical Door](./Vertical-Door) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="3C_SmashWall" src="https://github.com/user-attachments/assets/0726d42c-83f7-4a03-83cb-737630d79917" />
+
 The Smashable Wall is an object in Sonic the Hedgehog, appearing in Green Hill and Star Light Zone. It normally serves as solid wall obstacle, but by rolling into it at high speed, Sonic can break it apart, clearing the way.
 
 # Code
