@@ -6,7 +6,7 @@ The Spikebar is an object in Sonic the Hedgehog, appearing in Spring Yard Zone. 
 This object was once a subtype of Object 57, and they still share the same circular movement code.
 
 # Code
-**File:** _[4D SYZ Spikeballs.asm](../blob/S1F-StockDriver/_incObj/4D%20SYZ%20Spikeballs.asm)_
+**File:** _[_incObj/4D SYZ Spikeballs.asm](../blob/S1F-StockDriver/_incObj/4D%20SYZ%20Spikeballs.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
