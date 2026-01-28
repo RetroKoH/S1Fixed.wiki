@@ -4,7 +4,7 @@
 The Fan is an object in Sonic the Hedgehog, found in Star Light Zone. It blows strong wind that pushes Sonic back, preventing him from accessing the area beyond it. One subtype of the object will blow air constantly, while the other stops periodically, allowing Sonic a brief opportunity to pass by.
 
 # Code
-**File:** _[5D Fan.asm](../blob/S1F-StockDriver/_incObj/5D%20Fan.asm)_
+**File:** _[_incObj/5D Fan.asm](../blob/S1F-StockDriver/_incObj/5D%20Fan.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
