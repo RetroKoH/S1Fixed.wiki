@@ -19,6 +19,17 @@ The Sliding Metal Bar was part of this object in Sonic 1, and has been split off
 </ul>
 </details>
 
+# Subtypes
+...
+
+# Object Status Table
+|    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+
 # Sprite Data
 * **Art Tiles:** [_artnem/SBZ Stomper.nem_](../blob/S1F-StockDriver/artnem/SBZ%20Stomper.nem) (40 tiles; Nemesis-compressed)
 * **Sprite Mappings:** [__maps/SBZ Stomper.asm_](../blob/S1F-StockDriver/_maps/SBZ%20Stomper.asm)
