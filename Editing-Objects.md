@@ -103,7 +103,7 @@ A file containing a list of pointers to every single static object in the game c
 | 59 | [SLZ Elevator](./SLZ-Elevator) | ... |
 | 5A | [SLZ Circular Platforms](./SLZ-Circular-Platforms) | ... |
 | 5B | [SLZ Staircase Blocks](./SLZ-Staircase-Blocks) | ... |
-| 5C | [SLZ Rotating Staircase](./Floating-Blocks-and-Doors) | Formerly part of Obj56. |
+| 5C | [SLZ Rotating Staircase](./SLZ-Rotating-Staircase) | Formerly part of Obj56. |
 | 5D | [SLZ Fan](./SLZ-Fan) | ... |
 | 5E | [SLZ Seesaw](./SLZ-Seesaw) | Spikeball split into its own sub-object. |
 | 5F | [Bomb badnik](./Bomb-Badnik) | Shrapnel spawning optimized by RetroKoH. |
