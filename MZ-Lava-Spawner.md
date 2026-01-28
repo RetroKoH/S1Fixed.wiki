@@ -10,7 +10,7 @@ It usually lays dormant, with no signs of its presence, but when Sonic pushes a 
 The actual spawner object lies below, in the lava. When loaded, it spawns the lavafall object up above, which falls as a stream of lava into the pooled lava below.
 
 # Code
-**File:** _[4C Lava Geyser Maker.asm](../blob/S1F-StockDriver/_incObj/4C%20Lava%20Geyser%20Maker.asm)_
+**File:** _[_incObj/4C Lava Geyser Maker.asm](../blob/S1F-StockDriver/_incObj/4C%20Lava%20Geyser%20Maker.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
