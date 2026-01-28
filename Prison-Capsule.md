@@ -1,6 +1,8 @@
 | <- $3D: [Vertical Door](./Vertical-Door) | [Object List](./Editing-Objects#object-pointers) | $3F: [Large Horizontal Door](./Large-Horizontal-Door) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="3E_Prison" src="https://github.com/user-attachments/assets/ebf34405-d3cc-44b6-9086-686af567e570" />
+
 The Prison Capsule is an object in Sonic the Hedgehog, appearing at the end of almost every third Act, with the exception of Scrap Brain Zone Act 3. When Sonic hits the button at the top of the capsule, it [explodes](./Boss-Explosion) and breaks open. Many [animals](./Animals) then spawn and flee the area before the [Got Through Card](./Got-Through-Card) appears to close the level.
 
 # Code
