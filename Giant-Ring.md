@@ -1,4 +1,4 @@
-| <- $4A: [LZ Cork](./LZ-Cork) | [Object List](./Editing-Objects#object-pointers) | $4C: [MZ Lava Geyser](./MZ-Lava-Geyser) -> |
+| <- $4A: [LZ Cork](./LZ-Cork) | [Object List](./Editing-Objects#object-pointers) | $4C: [MZ Lavafall/Geyser Spawner](./MZ-Lava-Spawner) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="4B_GiantRing" src="https://github.com/user-attachments/assets/fd04aacb-d814-4938-84cc-0a1b9674b3c9" />
