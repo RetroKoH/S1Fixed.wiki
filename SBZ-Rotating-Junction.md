@@ -1,6 +1,8 @@
 | <- $65: [LZ Waterfalls](./LZ-Waterfalls) | [Object List](./Editing-Objects#object-pointers) | $67: [SBZ Convex Wheel](./SBZ-Convex-Wheel) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="66_RotatingJunc" src="https://github.com/user-attachments/assets/a80e83b6-e304-458d-ae9c-5c25a5e23e9a" />
+
 The Rotating Junction is an object in Sonic the Hedgehog, found in Scrap Brain Zone Act 1. This is a solid object that sucks Sonic in when its round slot approaches. It then spits Sonic out in one of two designated openings. The direction of the rotation can be reversed.
 
 # Code
