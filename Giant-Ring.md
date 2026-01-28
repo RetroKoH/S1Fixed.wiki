@@ -11,6 +11,7 @@ The Giant Ring is an object in Sonic the Hedgehog, appearing at the end of every
 <ul>
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Its art is dynamically loaded with DPLCs via <b>UltraDMAQueue</b>.</li>
 <li>The flash effect, once its own object, has been incorporated into this object as a routine.</li>
 </ul>
 </details>
