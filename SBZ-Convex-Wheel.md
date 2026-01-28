@@ -1,6 +1,8 @@
 | <- $66: [SBZ Rotating Junction](./SBZ-Rotating-Junction) | [Object List](./Editing-Objects#object-pointers) | $68: [SBZ Conveyor Belt](./SBZ-Conveyor-Belt) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="67_ConvexWheel" src="https://github.com/user-attachments/assets/8748a775-e35b-4855-b1ff-12d6f92f2014" />
+
 The Convex Wheel is an object in Sonic the Hedgehog, found in Scrap Brain Zone Act 2. The actual wheel is part of the level's foreground terrain. This object forces Sonic to stay attached to the terrain at all angles as he runs.
 
 # Code
