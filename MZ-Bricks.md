@@ -1,6 +1,8 @@
 | <- $45: [MZ Sideways Stompers](./MZ-Sideways-Stompers) | [Object List](./Editing-Objects#object-pointers) | $47: [SYZ Bumper](./SYZ-Bumper) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="46_MZBrick" src="https://github.com/user-attachments/assets/6edd4b55-11c5-4f9f-87d0-98d8c32c8c74" />
+
 The Purple Brick is an object in Sonic the Hedgehog, appearing in Marble Zone. It's simply a solid block object, but certain variants bob up and down in the ceiling, and some of them fall, which pose a crushing hazard.
 
 # Code
