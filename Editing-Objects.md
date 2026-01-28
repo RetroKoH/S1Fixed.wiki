@@ -81,7 +81,7 @@ A file containing a list of pointers to every single static object in the game c
 | 43 | [Roller badnik](./Roller-Badnik) | ... |
 | 44 | [GHZ Edge Walls](./GHZ-Edge-Walls) | ... |
 | 45 | [MZ Sideways Stompers](./MZ-Sideways-Stompers) | Absent in the final game; Restored from leftover code. Still incomplete. |
-| 46 | [MZ Bricks](./MZ-Bricks) | Slight improvements will be made to their falling movement to remove popping. |
+| 46 | [MZ Bricks](./MZ-Bricks) | ... |
 | 47 | [SYZ Bumper](./SYZ-Bumper) | ... |
 | 48 | [Eggman's Swinging Ball](./Eggman's-Swinging-Ball) | The ball now rotates as it swings (Credit: RetroKoH). |
 | 49 | [Waterfall Sound](./Waterfall-Sound) | ... |
