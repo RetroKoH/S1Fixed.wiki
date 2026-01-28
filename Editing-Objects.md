@@ -83,9 +83,9 @@ A file containing a list of pointers to every single static object in the game c
 | 45 | [MZ Sideways Stompers](./MZ-Sideways-Stompers) | Absent in the final game; Restored from leftover code. Still incomplete. |
 | 46 | [MZ Bricks](./MZ-Bricks) | ... |
 | 47 | [SYZ Bumper](./SYZ-Bumper) | ... |
-| 48 | [Eggman's Swinging Ball](./Eggman's-Swinging-Ball) | The ball now rotates as it swings (Credit: RetroKoH). |
+| 48 | [LZ Rising Platform](./LZ-Rising-Platform) | Split from Obj56. |
 | 49 | [Waterfall Sound](./Waterfall-Sound) | ... |
-| 4A | [Special Stage Entry Effect](./Special-Stage-Entry-Effect) | Unused in the final game. |
+| 4A | [LZ Cork](./LZ-Cork) | Split from Obj56. |
 | 4B | [Giant Ring](./Giant-Ring) | This object now includes the Flash as a routine, and loads art dynamically. |
 | 4C | [MZ Lava Geyser](./MZ-Lava-Geyser) | ... |
 | 4D | [MZ Lava Fall](./MZ-Lava-Fall) | ... |
@@ -97,7 +97,7 @@ A file containing a list of pointers to every single static object in the game c
 | 53 | [Collapsing Floors (MZ, SLZ, SBZ)](./Collapsing-Floors) | Optimized by RetroKoH. Shares some functionality with Obj1A. |
 | 54 | [Lava Tag](./Lava-Tag) | I might make an alternate version of this object that triggers death. |
 | 55 | [Basaran badnik](./Basaran-Badnik) | ... |
-| 56 | [SYZ Floating Blocks](./SYZ-Floating-Blocks) | I will split this into different objects. |
+| 56 | [SYZ Floating Blocks](./SYZ-Floating-Blocks) | Cork and Rising Platform split from this object. |
 | 57 | [Spiked Ball and Chain (SYZ and LZ)](./Spiked-Ball-and-Chain) | ... |
 | 58 | [SYZ Big Spiked Ball](./SYZ-Big-Spiked-Ball) | ... |
 | 59 | [SLZ Elevator](./SLZ-Elevator) | ... |
@@ -183,6 +183,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [SLZ Pylon](./SLZ-Pylon) | Formerly Object $5C. |
 | [Sonic](./Sonic) | Formerly Object $01. |
 | [Special Stage Cursor](./Special-Stage-Cursor) | Older versions of S1Fixed listed this as Object $06. |
+| [Special Stage Entry Effect](./Special-Stage-Entry-Effect) | Formerly Object $4A. Unused in the final game. |
 | [Special Stage Results](./Special-Stage-Results) | Formerly Object $7E. |
 | [Special Stage Results Chaos Emeralds](./SS-Results-Chao-Emeralds) | Formerly Object $7F. Could this be subsprites of Obj7E? |
 | [Special Stage Sonic](./Special-Stage-Sonic) | Formerly Object $09. |
