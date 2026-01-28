@@ -1,6 +1,8 @@
 | <- $5A: [SLZ Circular Platforms](./SLZ-Circular-Platforms) | [Object List](./Editing-Objects#object-pointers) | $5C: [SLZ Rotating Staircase](./Floating-Blocks-and-Doors) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="5B_Staircase" src="https://github.com/user-attachments/assets/0b73243a-0084-46e9-a2e5-a29610b06008" />
+
 The Staircase is an object in Sonic the Hedgehog, found in Star Light Zone. It is a collection of 4 solid blocks that, on first encounter, appear together in a row. When stood upon, they slowly fall, allowing Sonic to progress. A subtype of this object sees the staircase rumble and fall when hit from below.
 
 # Code
