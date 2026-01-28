@@ -86,7 +86,7 @@ A file containing a list of pointers to every single static object in the game c
 | 48 | [LZ Rising Platform](./LZ-Rising-Platform) | Split from Obj56. |
 | 49 | [Waterfall Sound](./Waterfall-Sound) | ... |
 | 4A | [LZ Cork](./LZ-Cork) | Split from Obj56. |
-| 4B | [Giant Ring](./Giant-Ring) | This object now includes the Flash as a routine, and loads art dynamically. |
+| 4B | [Giant Ring](./Giant-Ring) | ... |
 | 4C | [MZ Lavafall/Geyser Spawner](./MZ-Lava-Spawner) | ... |
 | 4D | [SYZ Spikebar](./SYZ-Spikebar) | ... |
 | 4E | [MZ Wall of Lava](./MZ-Wall-of-Lava) | This will be improved upon. |
