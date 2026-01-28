@@ -1,6 +1,8 @@
 | <- $62: [LZ Gargoyle](./LZ-Gargoyle) | [Object List](./Editing-Objects#object-pointers) | $64: [Bubbler](./Bubbler) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="63_ConvPlatform" src="https://github.com/user-attachments/assets/eda3a745-8648-4c55-8253-2d57cbd6442f" />
+
 Conveyor Platforms are objects in Sonic the Hedgehog, appearing in Labyrinth Zone. Their code shares many similarities to the Scrap Brain Zone's [Spinning Conveyor Platforms](./SBZ-Spinning-Conveyor-Platforms).
 
 # Code
