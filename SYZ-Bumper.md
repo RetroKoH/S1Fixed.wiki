@@ -1,6 +1,8 @@
 | <- $46: [MZ Bricks](./MZ-Bricks) | [Object List](./Editing-Objects#object-pointers) | $48: [LZ Rising Platform](./LZ-Rising-Platform) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="47_Bumper" src="https://github.com/user-attachments/assets/146ee994-2ce0-416a-a2d3-1bd824137400" />
+
 The Bumper is an object in Sonic the Hedgehog, appearing in Spring Yard Zone. When collided with, Bumpers repel Sonic away, and grant 10 points. They only give points for the first 10 times they are hit. For every hit after that, they grant no points.
 
 # Code
