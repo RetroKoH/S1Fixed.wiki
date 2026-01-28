@@ -1,6 +1,8 @@
 | <- $36: [Spikes](./Spikes) | [Object List](./Editing-Objects#object-pointers) | $3C: [Smashable Wall](./Smashable-Wall) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="3B_PurpleRock" src="https://github.com/user-attachments/assets/f1fdb7a1-3829-44b5-8711-e7ae890ddba6" />
+
 The Purple Rock is an object in Sonic the Hedgehog, appearing in Green Hill Zone. It serves no function outside of being a solid block. There are plans to backport features to S1Fixed that make subtypes of this rock pushable and/or breakable.
 
 # Code
