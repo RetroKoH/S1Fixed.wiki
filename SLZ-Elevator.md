@@ -1,6 +1,8 @@
 | <- $58: [SYZ Big Spiked Ball](./SYZ-Big-Spiked-Ball) | [Object List](./Editing-Objects#object-pointers) | $5A: [SLZ Circular Platforms](./SLZ-Circular-Platforms) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="59_Elevator" src="https://github.com/user-attachments/assets/de3498e4-229a-4396-97c9-f6d83bb2a9ff" />
+
 The Elevator is an object in Sonic the Hedgehog, found in Star Light Zone. Most elevators move Sonic up or down when stood upon, while one variation that goes unused can move Sonic diagonally. Act 3 has a subtype that spawns elevators at timed intervals.
 
 # Code
