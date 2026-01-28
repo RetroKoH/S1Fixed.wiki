@@ -1,6 +1,8 @@
 | <- $42: [Newtron badnik](./Newtron-Badnik) | [Object List](./Editing-Objects#object-pointers) | $44: [GHZ Edge Walls](./GHZ-Edge-Walls) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="43_Roller" src="https://github.com/user-attachments/assets/bdf51e39-7bb9-4782-b7fb-e764b0ddb3dd" />
+
 The Roller Badnik is an object in Sonic the Hedgehog, appearing in Spring Yard Zone. Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. Rollers ride in from behind to ambush Sonic, unrolling upon arrival. They stay uncurled briefly, before curling back up and rolling away. While in its ball form, Sonic cannot hurt it, so it must be attacked while uncurled.
 
 # Code
