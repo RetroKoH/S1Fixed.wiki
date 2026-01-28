@@ -4,7 +4,7 @@
 The Wall of Lava is an object in Sonic the Hedgehog, appearing in the lowest section of Marble Zone Act 2. The object lies in wait, and once Sonic approaches, it begins moving forward, forcing Sonic to stay ahead of it. It is solid and harmful, so it will not only deal damage, but it will keep pushing Sonic forward afterwards.
 
 # Code
-**File:** _[4E Wall of Lava.asm](../blob/S1F-StockDriver/_incObj/4E%20Wall%20of%20Lava.asm)_
+**File:** _[_incObj/4E Wall of Lava.asm](../blob/S1F-StockDriver/_incObj/4E%20Wall%20of%20Lava.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
