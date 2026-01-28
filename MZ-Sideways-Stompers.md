@@ -1,6 +1,8 @@
 | <- $44: [GHZ Edge Walls](./GHZ-Edge-Walls) | [Object List](./Editing-Objects#object-pointers) | $46: [MZ Bricks](./MZ-Bricks) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="45_SideStomp" src="https://github.com/user-attachments/assets/f0dc88e2-bc5b-451e-9b72-34958da92805" />
+
 The Sideways Stomper is a leftover beta object in Sonic the Hedgehog, appearing in Marble Zone, but only in Debug Mode. It is similar to the chained stomper, only it moves horizontally instead of vertically.
 
 # Code
