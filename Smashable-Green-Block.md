@@ -2,3 +2,25 @@
 | :--- | :---: | ---: |
 
 The Smashable Wall is an object in Sonic the Hedgehog, appearing in Marble Zone. It serves as solid block obstacle, but by rolling into it from above, Sonic can bust through it, smashing it to bits, and allowing him to proceed.
+
+# Code
+**File:** _[_incObj/51 Smashable Green Block.asm](../blob/S1F-StockDriver/_incObj/51%20Smashable%20Green%20Block.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1 Prototype</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+</ul>
+</details>
+
+# Subtypes
+This object has no subtypes.
+
+# Object Status Table
+|    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
