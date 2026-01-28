@@ -1,4 +1,27 @@
 | <- $45: [MZ Sideways Stompers](./MZ-Sideways-Stompers) | [Object List](./Editing-Objects#object-pointers) | $47: [SYZ Bumper](./SYZ-Bumper) -> |
 | :--- | :---: | ---: |
 
-The Purple Brick is an object in Sonic the Hedgehog, appearing in Marble Zone. It's simply a solid block object, but certain variants bob up and down in the ceiling, and some of them fall, which pose a crushing hazard. There is a minor visual bug with falling bricks where they pop their position down before falling.
+The Purple Brick is an object in Sonic the Hedgehog, appearing in Marble Zone. It's simply a solid block object, but certain variants bob up and down in the ceiling, and some of them fall, which pose a crushing hazard.
+
+# Code
+**File:** _[_incObj/46 MZ Bricks.asm](../blob/S1F-StockDriver/_incObj/46%20MZ%20Bricks.asm)_
+
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li><BUGFIX:</i> The visual popping that occurs with falling bricks has been fixed. <i>(Credit: RetroKoH)</i></li>
+</ul>
+</details>
+
+# Subtypes
+This object has subtypes that determine its length.
+
+# Object Status Table
+|    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
