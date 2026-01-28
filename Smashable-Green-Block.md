@@ -7,7 +7,7 @@ The Smashable Wall is an object in Sonic the Hedgehog, appearing in Marble Zone.
 **File:** _[_incObj/51 Smashable Green Block.asm](../blob/S1F-StockDriver/_incObj/51%20Smashable%20Green%20Block.asm)_
 
 <details>
-<summary><b>Changes from Sonic 1 Prototype</b></summary>
+<summary><b>Changes from Sonic 1</b></summary>
 <ul>
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
