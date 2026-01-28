@@ -1,6 +1,8 @@
 | <- $54: [Lava Tag](./Lava-Tag) | [Object List](./Editing-Objects#object-pointers) | $56: [SYZ Floating Blocks](./SYZ-Floating-Blocks) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="55_Basaran" src="https://github.com/user-attachments/assets/e8afe022-259d-4160-b650-53bcd07dd926" />
+
 The Basaran Badnik (aka Batbrain) is an object in Sonic the Hedgehog, appearing in Marble Zone. Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. Basaran hides upside-down in the ceiling. When Sonic approaches, it falls until it meets Sonic and flies forward to attack.
 
 # Code
