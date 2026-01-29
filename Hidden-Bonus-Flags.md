@@ -1,6 +1,8 @@
 | <- $7A: [SBZ Sliding Metal Bar](./SBZ-Sliding-Metal-Bar) | [Object List](./Editing-Objects#object-pointers) | $7F: [SBZ3 Large Sliding Platform](./SBZ3-Large-Sliding-Platform) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="7D_BonusFlag" src="https://github.com/user-attachments/assets/9e2c8d0a-c266-46ad-9698-149c054bb526" />
+
 The Hidden Bonus Flag is an object in Sonic the Hedgehog, appearing at the end of every first and second Act, just above the [Signpost](./Signpost). It is invisible at first, but if Sonic finds it, it appears, granting Sonic points equal to the amount displayed on the flag.
 
 # Code
