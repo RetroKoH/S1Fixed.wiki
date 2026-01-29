@@ -1,6 +1,8 @@
 | <- $70: [SBZ Girder](./SBZ-Girder) | [Object List](./Editing-Objects#object-pointers) | $72: [SBZ Teleporter](./SBZ-Teleporter) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="71_InvisiBarrier" src="https://github.com/user-attachments/assets/f81f6036-b867-4312-b235-d8e6c67e4110" />
+
 The Invisible Solid Barrier is an object in Sonic the Hedgehog, appearing in various levels throughout the game. It is an invisible object spanning across a designated rectangular space based on its subtype, similar to the [Lava Tag](./Lava-Tag). This object is placed over portions of the foreground that require additional solidity-related properties. These objects allow Sonic to be crushed by ceilings, and pushed out of walls while standing still on moving objects. Without this object, both of these functions would be impossible without an extensive rework of the solidity detection system.
 
 # Code
