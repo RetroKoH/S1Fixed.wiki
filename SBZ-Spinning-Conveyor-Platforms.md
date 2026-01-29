@@ -1,6 +1,8 @@
 | <- $6E: [SBZ Electric Orb](./SBZ-Electric-Orb) | [Object List](./Editing-Objects#object-pointers) | $70: [SBZ Girder](./SBZ-Girder) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="6F_SpinConv" src="https://github.com/user-attachments/assets/86b3b3b6-0e04-4ef7-8e0e-5c7551c007f0" />
+
 Spinning Conveyor Platforms are objects in Sonic the Hedgehog, appearing in Scrap Brain Zone Act 1. Their code shares many similarities to the Labyrinth Zone's [Conveyor Platforms](./LZ-Conveyor-Platforms).
 
 # Code
