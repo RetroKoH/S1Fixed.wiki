@@ -13,7 +13,6 @@ The Hidden Bonus Flag is an object in Sonic the Hedgehog, appearing at the end o
 <ul>
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-Length obRespawnAddr added due to the S3K Object Manager.</li>
-<li>This object was once a subtype of Object 6B. It is now its own object.</li>
 </ul>
 </details>
 
