@@ -1,6 +1,8 @@
 | <- $6F: [SBZ Spinning Conveyor Platforms](./SBZ-Spinning-Conveyor-Platforms) | [Object List](./Editing-Objects#object-pointers) | $71: [Invisible Solid Barrier](./Invisible-Solid-Barrier) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="70_Girder" src="https://github.com/user-attachments/assets/9c87ba6a-913a-4f7f-b303-c4104e165f15" />
+
 The Girder is an object in Sonic the Hedgehog, appearing in Scrap Brain Zone Act 1. It moves in a specific triangular pattern, posing as a crushing hazard unless navigated very carefully.
 
 # Code
