@@ -1,6 +1,8 @@
 | <- $72: [SBZ Teleporter](./SBZ-Teleporter) | [Object List](./Editing-Objects#object-pointers) | $78: [Caterkiller badnik](./Caterkiller-Badnik) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="73_Trapdoor" src="https://github.com/user-attachments/assets/e19f3d73-7c46-4c8c-b340-05e9fef39864" />
+
 The Trapdoor is an object in Sonic the Hedgehog, appearing in Scrap Brain Zone. They originally shared an object ID with Object $69 (SBZ Spinning Platforms).
 
 # Code
