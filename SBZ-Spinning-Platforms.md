@@ -1,6 +1,8 @@
 | <- $68: [SBZ Conveyor Belt](./SBZ-Conveyor-Belt) | [Object List](./Editing-Objects#object-pointers) | $6A: [SBZ Buzzsaws](./SBZ-Buzzsaws) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="69_SpinPlatform" src="https://github.com/user-attachments/assets/4cef5091-8842-4cb2-93c9-9059f3cfab74" />
+
 Spinning Platforms are objects in Sonic the Hedgehog, appearing in Scrap Brain Zone. Their appearance and spinning behavior share similarities with the [Spinning Conveyor Platforms](./SBZ-Spinning-Conveyor-Platforms) of the same zone.
 
 # Code
