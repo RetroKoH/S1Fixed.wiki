@@ -1,4 +1,4 @@
-<font size="5"><p align="center">
-Tutorials
-Number Systems | [Editing .ASMs](Editing-ASMs) | [Editing Art](./Editing-Art) | [Editing Sprites](./Editing-Sprites) | [Editing Objects](./Editing-Objects) | [Editing Levels](./Editing-Levels) | [Editing Special Stages](./Editing-Special-Stages) | [Editing Sounds and Music](./Editing-Sounds-and-Music)
-</p></font>
+<p align="center">
+<font size="4"><b>Tutorials</b></font><br>
+<font size="2"><b>Number Systems</b> | Editing .ASMs | Editing Art | Editing Sprites | Editing Objects | Editing Levels | Editing Special Stages | Editing Sounds and Music</font>
+</p>
