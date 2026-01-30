@@ -74,7 +74,7 @@ A file containing a list of pointers to every single static object in the game c
 | 3C | [Smashable Wall](./Smashable-Wall) | This object has been slightly optimized, and breaks for Flame Shields and Super Sonic. |
 | 3D | [Vertical Door](./Vertical-Door) | Formerly part of Obj56. |
 | 3E | [Prison Capsule](./Prison-Capsule) | ... |
-| 3F | [Large Horizontal Door](./Floating-Blocks-and-Doors) | Formerly part of Obj56. |
+| 3F | [Large Horizontal Door](./Large-Horizontal-Door) | Formerly part of Obj56. |
 | 40 | [Moto Bug Badnik](./Moto-Bug-Badnik) | This object might(?) receive a new subtype in the future. |
 | 41 | [Springs](./Springs) | Air Collision for side springs will be added as a mod. Diagonal Springs MIGHT be added. |
 | 42 | [Newtron badnik](./Newtron-Badnik) | ... |
