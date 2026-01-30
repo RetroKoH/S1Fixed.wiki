@@ -1,0 +1,1 @@
+This page will contain a guide for basics of Regular Expressions in text editing (RegEx).
