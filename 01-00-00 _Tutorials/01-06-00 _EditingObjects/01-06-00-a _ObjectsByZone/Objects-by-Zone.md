@@ -36,3 +36,23 @@ This is a list of non-universal objects that appear in Green Hill Zone.
 * 42 Newtron Badnik
 * 44 Edge Walls
 * 49 Waterfall Sound
+
+# Marble Zone Objects
+This is a list of non-universal objects that appear in Marble Zone.
+* 13 Fireball Maker
+
+# Spring Yard Zone Objects
+This is a list of non-universal objects that appear in Spring Yard Zone.
+* ...
+
+# Labyrinth Zone Objects
+This is a list of non-universal objects that appear in Labyrinth Zone.
+* ...
+
+# Star Light Zone Objects
+This is a list of non-universal objects that appear in Star Light Zone.
+* ...
+
+# Scrap Brain Zone Objects
+This is a list of non-universal objects that appear in Spring Yard Zone.
+* ...
