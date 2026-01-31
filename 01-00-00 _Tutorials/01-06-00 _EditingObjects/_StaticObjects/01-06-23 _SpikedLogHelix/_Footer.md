@@ -1,4 +1,4 @@
 <p align="center">
 <b>Objects</b><br>
-Static Objects | Green Hill Zone Objects | Objects with Subsprites | Objects with Subtypes | Objects with Collision Hitboxes | Harmful Objects
+Static Objects | <a href="./Objects-by-Zone#green-hill-zone-objects">Green Hill Zone Objects</a> | Objects with Subsprites | Objects with Subtypes | Objects with Collision Hitboxes | Harmful Objects
 </p>
