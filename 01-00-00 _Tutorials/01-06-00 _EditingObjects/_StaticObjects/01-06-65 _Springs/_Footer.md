@@ -1,4 +1,4 @@
 <p align="center">
 <b>Objects</b><br>
-Static Objects | [Universal Static Objects](./Objects-by-Zone#universal-static-objects) | Animated Objects | Objects with Subtypes | Objects with Full Solidity
+Static Objects | <a href="./Objects-by-Zone#universal-static-objects">Universal Static Objects</a> | Animated Objects | Objects with Subtypes | Objects with Full Solidity
 </p>

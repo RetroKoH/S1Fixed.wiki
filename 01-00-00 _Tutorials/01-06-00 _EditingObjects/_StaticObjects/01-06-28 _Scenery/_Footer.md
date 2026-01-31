@@ -1,4 +1,4 @@
 <p align="center">
 <b>Objects</b><br>
-Static Objects | [Universal Static Objects](./Objects-by-Zone#universal-static-objects)
+Static Objects | <a href="./Objects-by-Zone#universal-static-objects">Universal Static Objects</a>
 </p>
