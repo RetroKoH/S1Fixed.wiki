@@ -1,4 +1,4 @@
 <p align="center">
 <b>Objects</b><br>
-Static Objects | Universal Static Objects | Objects with Full Solidity | Objects with Subtypes
+Static Objects | Universal Static Objects | Animated Objects | Objects with Subtypes | Objects with Full Solidity
 </p>

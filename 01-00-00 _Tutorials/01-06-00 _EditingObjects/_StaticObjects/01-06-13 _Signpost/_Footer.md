@@ -1,4 +1,4 @@
 <p align="center">
 <b>Objects</b><br>
-Static Objects | Universal Static Objects | Animated Objects | Objects with Dynamic Art
+Static Objects | Universal Static Objects | Objects with DPLCs | Animated Objects
 </p>
