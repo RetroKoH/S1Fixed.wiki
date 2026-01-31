@@ -1,4 +1,4 @@
 <p align="center">
 <b>Objects</b><br>
-Static Objects | Star Light Zone Objects | Objects with Partial Solidity | Split Objects
+Static Objects | <a href="./Objects-by-Zone#star-light-zone-objects">Star Light Zone Objects</a> | Objects with Partial Solidity | Split Objects
 </p>

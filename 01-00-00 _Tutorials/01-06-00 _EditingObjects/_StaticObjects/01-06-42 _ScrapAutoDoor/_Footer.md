@@ -1,4 +1,4 @@
 <p align="center">
 <b>Objects</b><br>
-Static Objects | Scrap Brain Zone Objects | Animated Objects | Objects with Full Solidity
+Static Objects | <a href="./Objects-by-Zone#scrap-brain-zone-objects">Scrap Brain Zone Objects</a> | Animated Objects | Objects with Full Solidity
 </p>

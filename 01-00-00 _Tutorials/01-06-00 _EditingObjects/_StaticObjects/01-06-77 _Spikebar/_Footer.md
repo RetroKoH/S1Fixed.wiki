@@ -1,4 +1,4 @@
 <p align="center">
 <b>Objects</b><br>
-Static Objects | Spring Yard Zone Objects | Objects with Subtypes | Objects with Collision Hitboxes | Harmful Objects | Split Objects
+Static Objects | <a href="./Objects-by-Zone#spring-yard-zone-objects">Spring Yard Zone Objects</a> | Objects with Subtypes | Objects with Collision Hitboxes | Harmful Objects | Split Objects
 </p>

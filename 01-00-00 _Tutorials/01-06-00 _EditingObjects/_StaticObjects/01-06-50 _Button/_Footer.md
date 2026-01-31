@@ -1,4 +1,4 @@
 <p align="center">
 <b>Objects</b><br>
-Static Objects | Marble Zone Objects | Spring Yard Zone Objects | Labyrinth Zone Objects | Scrap Brain Zone Objects | Objects with Subtypes | Objects with Full Solidity
+Static Objects | <a href="./Objects-by-Zone#marble-zone-objects">Marble Zone Objects</a> | <a href="./Objects-by-Zone#spring-yard-zone-objects">Spring Yard Zone Objects</a> | <a href="./Objects-by-Zone#labyrinth-zone-objects">Labyrinth Zone Objects</a> | <a href="./Objects-by-Zone#scrap-brain-zone-objects">Scrap Brain Zone Objects</a> | Objects with Subtypes | Objects with Full Solidity
 </p>
