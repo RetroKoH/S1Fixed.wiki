@@ -40,19 +40,106 @@ This is a list of non-universal objects that appear in Green Hill Zone.
 # Marble Zone Objects
 This is a list of non-universal objects that appear in Marble Zone.
 * 13 Fireball Maker
+* 15 Swinging Platform
+* 22 Buzz Bomber Badnik
+* 2E Sinking Grassy Platform
+* 2F Moving Grassy Platforms
+* 30 Green Glass Block
+* 31 Chained Stomper
+* 32 Button
+* 33 Pushable Blocks
+* 45 Sideways Stomper (Unused)
+* 46 Purple Bricks
+* 4C Lava Geyser/Falls Maker
+* 4E Wall of Lava
+* 50 Yadrin Badnik (Unused)
+* 51 Smashable Block
+* 52 Moving Platform Blocks
+* 53 Collapsing Floor
+* 54 Lava Tag
+* 55 Basaran Badnik
+* 78 Caterkiller Badnik
 
 # Spring Yard Zone Objects
 This is a list of non-universal objects that appear in Spring Yard Zone.
-* ...
+* 12 Siren Light
+* 18 Platforms
+* 1F Crabmeat Badnik
+* 22 Buzz Bomber Badnik
+* 32 Button
+* 43 Roller Badnik
+* 47 Bumper
+* 4D Spikebar
+* 4F Splats Badnik (Unused)
+* 50 Yadrin Badnik
+* 56 Floating Solid Blocks
+* 58 Big Spiked Ball
+* 78 Caterkiller Badnik (Intended?)
 
 # Labyrinth Zone Objects
 This is a list of non-universal objects that appear in Labyrinth Zone.
-* ...
+* 0B Breakable Pole
+* 0C Flapping Door
+* 16 Harpoon
+* 1C Scenery (Conveyor Wheel)
+* 2C Jaws Badnik
+* 2D Burrobot Badnik
+* 32 Button
+* 33 Pushable Blocks (Unused?)
+* 3D Vertical Door
+* 3F Large Horizontal Door
+* 48 Rising Platform
+* 49 Waterfall Sound
+* 4A Cork
+* 52 Moving Platform Blocks
+* 57 Chained Spikeball
+* 60 Orbinaut Badnik
+* 61 Solid Blocks
+* 62 Gargoyle
+* 63 Conveyor Platform
+* 64 Bubbler
+* 65 Waterfall
+* 7F SBZ3 Sliding Platform
 
 # Star Light Zone Objects
 This is a list of non-universal objects that appear in Star Light Zone.
-* ...
+* 13 Fireball Maker
+* 15 Swinging Spiked Platform
+* 18 Platforms
+* 1C Scenery (Cannon)
+* 3C Smashable Wall
+* 53 Collapsing Floor
+* 59 Elevators
+* 5A Circling Platforms
+* 5B Staircase
+* 5C Rotating Staircase
+* 5D Fan
+* 5E Seesaw
+* 5F Bomb Badnik
+* 60 Orbinaut Badnik
 
 # Scrap Brain Zone Objects
 This is a list of non-universal objects that appear in Spring Yard Zone.
-* ...
+* 15 Swinging Spikeball
+* 1E Ball Hog Badnik
+* 2A Automatic Door
+* 32 Button
+* 52 Moving Platform Blocks (Unused?)
+* 53 Collapsing Floor
+* 5F Bomb Badnik
+* 60 Orbinaut Badnik (intended?)
+* 66 Rotating Junction
+* 67 Convex Wheel
+* 68 Conveyor Belt
+* 69 Spinning Platforms
+* 6A Buzzsaws
+* 6B Stomper
+* 6C Vanishing Platform
+* 6D Flamethrower
+* 6E Electric Orb
+* 6F Spinning Conveyor Platform
+* 70 Girder Block
+* 72 Teleporter
+* 73 Trapdoor
+* 78 Caterkiller Badnik
+* 7A Metal Sliding Bar
