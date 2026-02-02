@@ -98,7 +98,7 @@ A file containing a list of pointers to every single static object in the game c
 | 54 | [Lava Tag](./Lava-Tag) | I might make an alternate version of this object that triggers death. |
 | 55 | [Basaran Badnik](./Basaran-Badnik) | ... |
 | 56 | [SYZ Floating Blocks](./SYZ-Floating-Blocks) | Cork and Rising Platform split from this object. |
-| 57 | [Spiked Ball and Chain (SYZ and LZ)](./Spiked-Ball-and-Chain) | ... |
+| 57 | [LZ Chained Spikeball](./Spiked-Ball-and-Chain) | ... |
 | 58 | [SYZ Big Spiked Ball](./SYZ-Big-Spiked-Ball) | ... |
 | 59 | [SLZ Elevator](./SLZ-Elevator) | ... |
 | 5A | [SLZ Circular Platforms](./SLZ-Circular-Platforms) | ... |
