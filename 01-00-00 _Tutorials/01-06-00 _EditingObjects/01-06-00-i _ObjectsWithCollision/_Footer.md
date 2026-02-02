@@ -1,3 +1,4 @@
 <p align="center">
 <b>Objects in S1Fixed</b><br>
+<a href="./Objects-by-Zone">Objects by Zone</a> | <a href="./Invisible-Objects">Invisible Objects</a> | <a href="./Objects-with-DPLCs">Objects with DPLCs</a> | <a href="./Animated-Objects">Animated Objects</a> | <a href="./Objects-with-Subsprites">Objects with Subsprites</a> | <a href="./Objects-with-Fragments">Fragmented Objects</a> | <a href="./Objects-with-Subtypes">Objects with Subtypes</a> | <a href="./Objects-with-Solidity">Objects with Solidity</a> | <b>Objects with Collision Hitboxes</b> | <a href="./Harmful-Objects">Harmful Objects</a> | <a href="./Badniks">Badniks</a>
 </p>
