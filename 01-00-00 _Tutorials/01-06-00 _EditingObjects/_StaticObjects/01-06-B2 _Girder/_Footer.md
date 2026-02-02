@@ -1,4 +1,4 @@
 <p align="center">
 <b>Objects</b><br>
-Static Objects | <a href="./Objects-by-Zone#scrap-brain-zone-objects">Scrap Brain Zone Objects</a> | Objects with Full Solidity
+Static Objects | <a href="./Objects-by-Zone#scrap-brain-zone-objects">Scrap Brain Zone Objects</a> | <a href="./Objects-with-Solidity">Objects with Full Solidity</a>
 </p>

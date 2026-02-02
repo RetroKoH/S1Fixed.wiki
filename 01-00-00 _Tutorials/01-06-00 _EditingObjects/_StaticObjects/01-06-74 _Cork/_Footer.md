@@ -1,4 +1,4 @@
 <p align="center">
 <b>Objects</b><br>
-Static Objects | <a href="./Objects-by-Zone#labyrinth-zone-objects">Labyrinth Zone Objects</a> | Objects with Full Solidity | Split Objects
+Static Objects | <a href="./Objects-by-Zone#labyrinth-zone-objects">Labyrinth Zone Objects</a> | <a href="./Objects-with-Solidity">Objects with Full Solidity</a> | Split Objects
 </p>

@@ -9,7 +9,7 @@ Objects that can properly appear in any zone (without any modifications), and ap
 * 28 Animals
 * 36 Spikes
 * 3E Prison Capsule
-* 42 Springs
+* 41 Springs
 * 4B Giant Ring
 * 71 Invisible Solid Block
 * 79 Lamppost
