@@ -1,4 +1,4 @@
-| <- $5A: [SLZ Circular Platforms](./SLZ-Circular-Platforms) | [Object List](./Editing-Objects#object-pointers) | $5C: [SLZ Rotating Staircase](./Floating-Blocks-and-Doors) -> |
+| <- $5A: [SLZ Circular Platforms](./SLZ-Circular-Platforms) | [Object List](./Editing-Objects#object-pointers) | $5C: [SLZ Rotating Staircase](./SLZ-Rotating-Staircase) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="5B_Staircase" src="https://github.com/user-attachments/assets/0b73243a-0084-46e9-a2e5-a29610b06008" />
