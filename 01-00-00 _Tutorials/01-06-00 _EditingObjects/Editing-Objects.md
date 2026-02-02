@@ -77,8 +77,8 @@ A file containing a list of pointers to every single static object in the game c
 | 3F | [Large Horizontal Door](./Large-Horizontal-Door) | Formerly part of Obj56. |
 | 40 | [Moto Bug Badnik](./Moto-Bug-Badnik) | This object might(?) receive a new subtype in the future. |
 | 41 | [Springs](./Springs) | Air Collision for side springs will be added as a mod. Diagonal Springs MIGHT be added. |
-| 42 | [Newtron badnik](./Newtron-Badnik) | ... |
-| 43 | [Roller badnik](./Roller-Badnik) | ... |
+| 42 | [Newtron Badnik](./Newtron-Badnik) | ... |
+| 43 | [Roller Badnik](./Roller-Badnik) | ... |
 | 44 | [GHZ Edge Walls](./GHZ-Edge-Walls) | ... |
 | 45 | [MZ Sideways Stompers](./MZ-Sideways-Stompers) | Absent in the final game; Restored from leftover code. Still incomplete. |
 | 46 | [MZ Bricks](./MZ-Bricks) | ... |
@@ -91,12 +91,12 @@ A file containing a list of pointers to every single static object in the game c
 | 4D | [SYZ Spikebar](./SYZ-Spikebar) | ... |
 | 4E | [MZ Wall of Lava](./MZ-Wall-of-Lava) | This will be improved upon. |
 | 4F | [Splats Badnik](./Splats-Badnik) | Absent in the final game; Restored from the prototype. Still incomplete. |
-| 50 | [Yadrin badnik](./Yadrin-badnik) | ... |
+| 50 | [Yadrin Badnik](./Yadrin-badnik) | ... |
 | 51 | [Smashable Green Block](./Smashable-Green-Block) | Smashing has been optimized. |
 | 52 | [Moving Blocks (MZ, LZ, SBZ)](./Moving-Blocks) | ... |
 | 53 | [Collapsing Floors (MZ, SLZ, SBZ)](./Collapsing-Floors) | Optimized by RetroKoH. Shares some functionality with Obj1A. |
 | 54 | [Lava Tag](./Lava-Tag) | I might make an alternate version of this object that triggers death. |
-| 55 | [Basaran badnik](./Basaran-Badnik) | ... |
+| 55 | [Basaran Badnik](./Basaran-Badnik) | ... |
 | 56 | [SYZ Floating Blocks](./SYZ-Floating-Blocks) | Cork and Rising Platform split from this object. |
 | 57 | [Spiked Ball and Chain (SYZ and LZ)](./Spiked-Ball-and-Chain) | ... |
 | 58 | [SYZ Big Spiked Ball](./SYZ-Big-Spiked-Ball) | ... |
@@ -106,8 +106,8 @@ A file containing a list of pointers to every single static object in the game c
 | 5C | [SLZ Rotating Staircase](./SLZ-Rotating-Staircase) | Formerly part of Obj56. |
 | 5D | [SLZ Fan](./SLZ-Fan) | ... |
 | 5E | [SLZ Seesaw](./SLZ-Seesaw) | Spikeball split into its own sub-object. |
-| 5F | [Bomb badnik](./Bomb-Badnik) | Shrapnel spawning optimized by RetroKoH. |
-| 60 | [Orbinaut badnik](./Orbinaut-Badnik) | The Orbinaut's orbiting spikeballs are split off into a dynamic object. |
+| 5F | [Bomb Badnik](./Bomb-Badnik) | Shrapnel spawning optimized by RetroKoH. |
+| 60 | [Orbinaut Badnik](./Orbinaut-Badnik) | The Orbinaut's orbiting spikeballs are split off into a dynamic object. |
 | 61 | [LZ Blocks](./LZ-Blocks) | ... |
 | 62 | [LZ Gargoyle (and Fireball)](./LZ-Gargoyle) | The Fireball will be split off into a dynamic object. |
 | 63 | [LZ Conveyor Platforms](./LZ-Conveyor-Platforms) | Might make the wheel a Scenery subtype. |
@@ -131,7 +131,7 @@ A file containing a list of pointers to every single static object in the game c
 | 75 | Unused | ... |
 | 76 | Unused | ... |
 | 77 | Unused | ... |
-| 78 | [Caterkiller badnik](./Caterkiller-Badnik) | Collision bugs fixed |
+| 78 | [Caterkiller Badnik](./Caterkiller-Badnik) | Collision bugs fixed |
 | 79 | [Lamppost](./Lamppost) | ... |
 | 7A | [SBZ Sliding Metal Bar](./SBZ-Sliding-Metal-Bar) | Formerly a subtype of Obj6B. |
 | 7B | Unused | ... |
