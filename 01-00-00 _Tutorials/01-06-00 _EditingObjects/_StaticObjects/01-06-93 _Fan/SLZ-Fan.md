@@ -1,4 +1,4 @@
-| <- $5C: [SLZ Rotating Staircase](./Floating-Blocks-and-Doors) | [Object List](./Editing-Objects#object-pointers) | $5E: [SLZ Seesaw](./SLZ-Seesaw) -> |
+| <- $5C: [SLZ Rotating Staircase](./SLZ-Rotating-Staircase) | [Object List](./Editing-Objects#object-pointers) | $5E: [SLZ Seesaw](./SLZ-Seesaw) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="5D_Fan" src="https://github.com/user-attachments/assets/f41e9fee-2301-4ae2-84ec-430bd54f953a" />
