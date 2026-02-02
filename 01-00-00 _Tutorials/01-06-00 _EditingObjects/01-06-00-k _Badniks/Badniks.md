@@ -1,17 +1,17 @@
 Here are all of the badnik objects in S1Fixed. All of these are static objects, placable in level layouts. In the game, all of them can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process.
 
-* 1E Ball Hog
-* 1F Crabmeat
-* 22 Buzz Bomber
-* 2B Chopper
-* 2C Jaws
-* 2D Burrobot
-* 40 Moto Bug
-* 42 Newtron
-* 43 Roller
-* 4F Splats
-* 50 Yadrin
-* 55 Basaran
-* 5F Bomb
-* 60 Orbinaut
-* 78 Caterkiller
+* 1E [Ball Hog](./Ball-Hog-Badnik)
+* 1F [Crabmeat](./Crabmeat-Badnik)
+* 22 [Buzz Bomber](./Buzz-Bomber-Badnik)
+* 2B [Chopper](./Chopper-Badnik)
+* 2C [Jaws](./Jaws-Badnik)
+* 2D [Burrobot](./Burrobot-Badnik)
+* 40 [Moto Bug](./Moto-Bug-Badnik)
+* 42 [Newtron](./Newtron-Badnik)
+* 43 [Roller](./Roller-Badnik)
+* 4F [Splats](./Splats-Badnik)
+* 50 [Yadrin](./Yadrin-badnik)
+* 55 [Basaran](./Basaran-Badnik)
+* 5F [Bomb](./Bomb-Badnik)
+* 60 [Orbinaut](./Orbinaut-Badnik)
+* 78 [Caterkiller](./Caterkiller-Badnik)
