@@ -14,7 +14,7 @@ Here are all of the static objects in S1Fixed with subtypes. This only includes 
 * 1A [Collapsing Ledge](./Collapsing-Ledge)
 * 1D [GHZ "Magic" Switch](./Unused-Magic-Switch) (Unused)
 * 1E [Ball Hog Badnik](./Ball-Hog-Badnik)
-* 26 [Monitor](./Monitor)
+* 26 [Monitors](./Monitor)
 * 28 [Animals](./Animals)
 * 29 [GHZ Tunnel Door](./Unused-Tunnel-Door) (Unused)
 * 2C [Jaws Badnik](./Jaws-Badnik)
