@@ -69,5 +69,6 @@ Here are all of the static objects in S1Fixed with subtypes. This only includes 
 * 73 [SBZ Trapdoor](./SBZ-Trapdoor)
 * 79 [Lamppost](./Lamppost)
 * 7A [SBZ Sliding Metal Bar](./SBZ-Sliding-Metal-Bar)
+* 7C [SBZ Trapdoor](./SBZ-Trapdoor)
 * 7D [Hidden Bonus Flags](./Hidden-Bonus-Flags)
 * 7F [SBZ3 Large Sliding Platform](./SBZ3-Large-Sliding-Platform)
