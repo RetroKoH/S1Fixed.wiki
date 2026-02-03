@@ -25,9 +25,9 @@ This object was backported from Sonic 2, removing the need for the dedicated sub
 </details>
 
 # Subtypes
-The Path Swapper can be oriented either vertically or horizontally, with subtypes `0-3` for vertical, and subtypes `4-7` for horizontal.
-
-If the most significant bit is set ($80+), then the Path Swapper only works if Sonic is grounded.
+*Bits 0 and 1 dictate the size (in pixels) of the Path Swapper. Values 0-3 yield the sizes $20, $40, $80, and $100.
+* Bit 2 determines Orientation. If clear, the Path Swapper is vertical. If set, it's horizontal.
+* If bit 7 is set ($80+), then the Path Swapper only works if Sonic is grounded.
 
 There are other factors to consider, that determine the path Sonic is set to depending on his direction of movement.
 
