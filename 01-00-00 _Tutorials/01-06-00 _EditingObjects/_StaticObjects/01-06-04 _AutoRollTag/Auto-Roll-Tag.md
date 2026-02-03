@@ -40,5 +40,5 @@ This object was backported from Sonic 2, removing the need for the dedicated sub
 * **VRAM Location:** _ArtTile_Ring_ ($5F4)
 
 # Later Game Equivalents
-* _???_ - Sonic 2
-* _???_ - Sonic 3K
+* _Obj84_ - Sonic 2
+* _Obj_AutoSpin_ - Sonic 3K
