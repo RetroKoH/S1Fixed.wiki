@@ -40,7 +40,5 @@ This object was backported from Sonic 2, removing the need for the dedicated sub
 * **VRAM Location:** _ArtTile_Ring_ ($5F4)
 
 # Later Game Equivalents
-## Sonic 2
-* To be noted
-## Sonic 3 & Knuckles
-* To be noted
+* _???_ - Sonic 2
+* _???_ - Sonic 3K
