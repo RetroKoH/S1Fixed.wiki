@@ -25,7 +25,7 @@ This object was backported from Sonic 2, removing the need for the dedicated sub
 </details>
 
 # Subtypes
-*Bits 0 and 1 dictate the size (in pixels) of the Path Swapper. Values 0-3 yield the sizes $20, $40, $80, and $100.
+* Bits 0 and 1 dictate the size (in pixels) of the Path Swapper. Values 0-3 yield the sizes $20, $40, $80, and $100.
 * Bit 2 determines Orientation. If clear, the Path Swapper is vertical. If set, it's horizontal.
 * If bit 7 is set ($80+), then the Path Swapper only works if Sonic is grounded.
 
