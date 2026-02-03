@@ -1,41 +1,73 @@
 Here are all of the static objects in S1Fixed with subtypes. This only includes objects whose subtypes are declared within the level layouts themselves. Objects whose subtypes are somehow declared post-init, or dynamic objects with subtypes given, are not included.
 
-* 03 Path Swapper
-* 04 Auto Roll Tag
-* 0B LZ Breakable Pole
-* 0C LZ Flapping Door
-* 11 GHZ Bridge
-* 13 Fireball Maker
-* 14 GHZ Wrecking Ball (Unused)
-* 15 Swinging Platforms
-* 16 LZ Harpoon
-* 17 GHZ Spiked Pole Helix
-* 18 Platforms
-* 1A GHZ Collapsing Ledges
-* 1D GHZ "Magic" Switch (Unused)
-* 1E Ball Hog Badnik
-* 26 Monitors
-* 28 Animals
-* 29 GHZ Tunnel Door (Unused)
-* 2C Jaws Badnik
-* 2F MZ Large Grassy Platforms
-* 30 MZ Green Glass Blocks
-* 31 MZ Chained Stompers
-* 32 Button
-* 33 Pushable Blocks
-* 36 Spikes
-* 3C Smashable Walls
-* 3D LZ Vertical Door
-* 3E Prison Capsule
-* 3F LZ Large Horizontal Door
-* 41 Springs
-* 42 Newtron Badnik
-* 44 GHZ Edge Walls
-* 45 MZ Sideways Stomper
-* 46 MZ Bricks
-* 4C MZ Lava Spawner
-* 4D SYZ Spikebar
-
-
-
-
+* 03 [Path Swapper](./Path-Swapper)
+* 04 [Auto Roll Tag](./Auto-Roll-Tag)
+* 0B [LZ Breakable Pole](./LZ-Breakable-Pole)
+* 0C [LZ Flapping Door](./LZ-Flapping-Door)
+* 11 [GHZ Bridge](./GHZ-Bridge)
+* 13 [Fireball Maker](./Fireball-Maker)
+* 14 [GHZ Wrecking Ball](./Wrecking-Ball) (Unused)
+* 15 [Swinging Platforms](./Swinging-Platforms)
+* 16 [LZ Harpoon](./LZ-Harpoon)
+* 17 [GHZ Spiked Log Helix](./Spiked-Log-Helix)
+* 18 [Platforms](./Platforms)
+* 1A [Collapsing Ledge](./Collapsing-Ledge)
+* 1D [GHZ "Magic" Switch](./Unused-Magic-Switch) (Unused)
+* 1E [Ball Hog Badnik](./Ball-Hog-Badnik)
+* 26 [Monitor](./Monitor)
+* 28 [Animals](./Animals)
+* 29 [GHZ Tunnel Door](./Unused-Tunnel-Door) (Unused)
+* 2C [Jaws Badnik](./Jaws-Badnik)
+* 2F [MZ Large Grassy Platforms](./MZ-Large-Grassy-Platforms)
+* 30 [MZ Green Glass Blocks](./MZ-Green-Glass-Blocks)
+* 31 [MZ Chained Stompers](./Chained-Stompers)
+* 32 [Button](./Button)
+* 33 [Pushable Blocks](./Pushable-Blocks)
+* 36 [Spikes](./Spikes)
+* 3C [Smashable Wall](./Smashable-Wall)
+* 3D [LZ Vertical Door](./Vertical-Door)
+* 3E [Prison Capsule](./Prison-Capsule)
+* 3F [LZ Large Horizontal Door](./Large-Horizontal-Door)
+* 41 [Springs](./Springs)
+* 42 [Newtron Badnik](./Newtron-Badnik)
+* 44 [GHZ Edge Walls](./GHZ-Edge-Walls)
+* 45 [MZ Sideways Stompers](./MZ-Sideways-Stompers)
+* 46 [MZ Bricks](./MZ-Bricks)
+* 4C [MZ Lavafall/Geyser Spawner](./MZ-Lava-Spawner)
+* 4D [SYZ Spikebar](./SYZ-Spikebar)
+* 4F [Splats Badnik](./Splats-Badnik)
+* 51 [Smashable Green Block](./Smashable-Green-Block)
+* 52 [Moving Blocks](./Moving-Blocks)
+* 53 [Collapsing Floors](./Collapsing-Floors)
+* 54 [Lava Tag](./Lava-Tag)
+* 56 [SYZ Floating Blocks](./SYZ-Floating-Blocks)
+* 57 [LZ Chained Spikeball](./Spiked-Ball-and-Chain)
+* 58 [SYZ Big Spiked Ball](./SYZ-Big-Spiked-Ball)
+* 59 [SLZ Elevator](./SLZ-Elevator)
+* 5A [SLZ Circular Platforms](./SLZ-Circular-Platforms)
+* 5B [SLZ Staircase Blocks](./SLZ-Staircase-Blocks)
+* 5C [SLZ Rotating Staircase](./SLZ-Rotating-Staircase)
+* 5D [SLZ Fan](./SLZ-Fan)
+* 60 [Orbinaut Badnik](./Orbinaut-Badnik)
+* 61 [LZ Blocks](./LZ-Blocks)
+* 62 [LZ Gargoyle](./LZ-Gargoyle)
+* 63 [LZ Conveyor Platforms](./LZ-Conveyor-Platforms)
+* 64 [Bubbler](./Bubbler)
+* 65 [LZ Waterfalls](./LZ-Waterfalls)
+* 66 [SBZ Rotating Junction](./SBZ-Rotating-Junction)
+* 67 [SBZ Convex Wheel](./SBZ-Convex-Wheel)
+* 68 [SBZ Conveyor Belt](./SBZ-Conveyor-Belt)
+* 69 [SBZ Spinning Platforms](./SBZ-Spinning-Platforms)
+* 6A [SBZ Buzzsaws](./SBZ-Buzzsaws)
+* 6B [SBZ Stomper](./SBZ-Stomper)
+* 6C [SBZ Vanishing Platforms](./SBZ-Vanishing-Platforms)
+* 6D [SBZ Flamethrower](./SBZ-Flamethrower)
+* 6E [SBZ Electric Orb](./SBZ-Electric-Orb)
+* 6F [SBZ Spinning Conveyor Platforms](./SBZ-Spinning-Conveyor-Platforms)
+* 71 [Invisible Solid Barrier](./Invisible-Solid-Barrier)
+* 72 [SBZ Teleporter](./SBZ-Teleporter)
+* 73 [SBZ Trapdoor](./SBZ-Trapdoor)
+* 79 [Lamppost](./Lamppost)
+* 7A [SBZ Sliding Metal Bar](./SBZ-Sliding-Metal-Bar)
+* 7D [Hidden Bonus Flags](./Hidden-Bonus-Flags)
+* 7F [SBZ3 Large Sliding Platform](./SBZ3-Large-Sliding-Platform)
