@@ -24,7 +24,8 @@ This object was backported from Sonic 2, removing the need for the dedicated sub
 </details>
 
 # Subtypes
-This object has various subtypes that dictate how Sonic's auto rolling is toggled.
+* Bits 0 and 1 dictate the size (in pixels) of the tag. Values 0-3 yield the sizes $20, $40, $80, and $100.
+* Bit 2 determines Orientation. If clear, the tag is vertical. If set, it's horizontal.
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
