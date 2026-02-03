@@ -24,7 +24,10 @@ This object's subtype dictates how long Sonic can hold onto it before it snaps.
 The formula is `subtype*60`.
 
 # Collision
-This object has a special collision hitbox, with a size of 4x32.
+* **Width:** 8px
+* **Height:** 64px
+
+Collision with this object's hitbox will advance the object's routine counter.
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
