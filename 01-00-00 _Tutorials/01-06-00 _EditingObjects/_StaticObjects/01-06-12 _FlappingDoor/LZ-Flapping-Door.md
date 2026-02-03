@@ -24,6 +24,12 @@ This object's subtype dictates how long it waits before opening/closing.
 
 The formula is `subtype*60`.
 
+# Solidity
+* **Type:** Full
+* **Width:** 19px
+* **Height (jumping):** 32px
+* **Height (walking):** 33px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
