@@ -25,7 +25,11 @@ This object was backported from Sonic 2, removing the need for the dedicated sub
 </details>
 
 # Subtypes
-This object has various subtypes that dictate how Sonic's collision handling works, based on the direction of collision, and whether or not he is grounded.
+The Path Swapper can be oriented either vertically or horizontally, with subtypes `0-3` for vertical, and subtypes `4-7` for horizontal.
+
+If the most significant bit is set ($80+), then the Path Swapper only works if Sonic is grounded.
+
+There are other factors to consider, that determine the path Sonic is set to depending on his direction of movement.
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
