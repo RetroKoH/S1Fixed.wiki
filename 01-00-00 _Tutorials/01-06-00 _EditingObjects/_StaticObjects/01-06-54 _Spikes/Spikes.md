@@ -17,7 +17,53 @@ The Spikes are objects in Sonic the Hedgehog, appearing in every zone of the gam
 </details>
 
 # Subtypes
-This object has subtypes.
+This object's subtype follows the following bit format: `%0SSSMMMM`.
+* MMMM - The lower nybble dictates spike movement behavior.
+    * If the value == 0: The spikes don't move.
+    * If the value == 1: The spikes move up and down.
+    * If the value > 1: The spikes move left and right.
+
+* 0SSS - The upper nybble dictates the size and orientation of the spikes.
+    * **0x** - 3 vertical spikes (pointed up by default)
+    * **1x** - 3 horizontal spikes (pointed left by default)
+    * **2x** - 1 vertical spike
+    * **3x** - 3 wide vertical spikes
+    * **4x** - 6 wide vertical spikes
+    * **5x** - 1 horizontal spike
+
+# Solidity
+* **Type:** Full
+The solidity for this object is dependent on its subtype.
+
+### Subtype $0X (3 Vertical Spikes)
+* **Width:** 31px
+* **Height (jumping):** 16px
+* **Height (walking):** 17px
+
+### Subtype $1X (3 Horizontal Spikes)
+* **Width:** 27px
+* **Height (jumping):** 32px
+* **Height (walking):** 33px
+
+### Subtype $2X (1 Vertical Spike)
+* **Width:** 15px
+* **Height (jumping):** 16px
+* **Height (walking):** 17px
+
+### Subtype $3X (3 Wide Vertical Spikes)
+* **Width:** 39px
+* **Height (jumping):** 16px
+* **Height (walking):** 17px
+
+### Subtype $4X (6 Wide Vertical Spikes)
+* **Width:** 75px
+* **Height (jumping):** 16px
+* **Height (walking):** 17px
+
+### Subtype $5X (1 Horizontal Spike)
+* **Width:** 27px
+* **Height (jumping):** 4px
+* **Height (walking):** 5px
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
