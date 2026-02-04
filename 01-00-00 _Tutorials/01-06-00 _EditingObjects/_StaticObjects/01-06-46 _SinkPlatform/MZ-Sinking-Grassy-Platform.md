@@ -23,7 +23,7 @@ This object has no subtypes.
 # Solidity
 * **Type:** Full
 * **Width:** 75px
-* **Height (jumping):** 32px
+* **Height:** 32px
 
 **Note:** This object runs unique subroutines for solidity instead of the standard **SolidObject** subroutine.
 
