@@ -25,12 +25,12 @@ This object has subtypes that dictate its shape and movement.
 * **Type:** Full
 The solidity for this object is dependent on its subtype.
 
-## Flat
+### Flat Platforms
 * **Width:** 43px
 * **Height (jumping):** 48px
 * **Height (walking):** 48px
 
-## Curved
+### Curved Platforms
 This variant runs unique subroutines for solidity instead of the standard **SolidObject** subroutine.
 * **Width:** 75px
 * **Height:** 32px
