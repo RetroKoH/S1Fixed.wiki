@@ -19,6 +19,12 @@ Spinning Conveyor Platforms are objects in Sonic the Hedgehog, appearing in Scra
 # Subtypes
 ...
 
+# Solidity
+* **Type:** Full
+* **Width:** 27px
+* **Height (jumping):** 7px
+* **Height (walking):** 8px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
