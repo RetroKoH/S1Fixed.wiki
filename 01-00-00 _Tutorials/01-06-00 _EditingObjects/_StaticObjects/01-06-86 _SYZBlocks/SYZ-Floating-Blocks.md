@@ -19,6 +19,34 @@ The Floating Blocks are objects in Sonic the Hedgehog. The Floating Blocks are f
 # Subtypes
 This object has subtypes that dictate its size and behavior.
 
+# Solidity
+* **Type:** Full  
+
+Every subtype has the following **SolidObject** parameters.
+* **Width:** _obDispWid_ + 11
+* **Height (jumping):** _obHeight_
+* **Height (walking):** _obHeight_ + 1
+
+### Small blocks
+* **obDispWid:** 16px
+* **obHeight:** 16px
+
+### Large Up/Down Moving Blocks
+* **obDispWid:** 32px
+* **obHeight:** 32px
+
+### Vertical Doors
+* **obDispWid:** 16px
+* **obHeight:** 32px
+
+### 2x2 Square Block from SYZ3
+* **obDispWid:** 32px
+* **obHeight:** 26px
+
+### Unused Vertical Square Barrier
+* **obDispWid:** 16px
+* **obHeight:** 39px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
