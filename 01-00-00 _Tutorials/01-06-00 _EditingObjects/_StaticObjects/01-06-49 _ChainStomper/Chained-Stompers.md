@@ -21,6 +21,20 @@ Almost all chained stompers slowly rise to the ceiling before dropping suddently
 # Subtypes
 This object has subtypes.
 
+# Solidity
+* **Type:** Full
+The solidity for this object is dependent on its subtype.
+
+### Wide Spiked Stomper
+* **Width:** 67px
+* **Height (jumping):** 12px
+* **Height (walking):** 13px
+
+### Smaller Stomper
+* **Width:** 27px
+* **Height (jumping):** 12px
+* **Height (walking):** 13px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
