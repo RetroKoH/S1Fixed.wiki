@@ -27,15 +27,9 @@ This object's subtype follows the following bit format: `%00000LLL`.
 # Solidity
 * **Type:** Top-Solid
 
-The solidity for this object is dependent on its zone's variant.
-
-### GHZ/MZ Log Platform
-* **Width:** 24px
-* **Height:** 8px
-
-### SLZ Spiked Platform
-* **Width:** 32px
-* **Height:** 16px
+The width for this object is dependent on its zone's variant.
+* **GHZ/MZ:** 24px
+* **SLZ:** 32px  
 
 **Note:** The Scrap Brain variant is not a platform, and thus does not have solidity.
 
