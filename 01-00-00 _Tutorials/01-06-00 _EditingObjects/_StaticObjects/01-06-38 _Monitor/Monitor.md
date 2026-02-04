@@ -19,6 +19,11 @@ The Monitor is an object in Sonic the Hedgehog, appearing in all playable stages
 # Subtypes
 There are a variety of monitor types that will be outlined here.
 
+# Solidity
+* **Type:** Top and Sides (**Mon_SolidSides**)
+* **Width:** 26px
+* **Height:** 15px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
