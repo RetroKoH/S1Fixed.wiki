@@ -23,10 +23,17 @@ This object has subtypes that dictate its shape and movement.
 
 # Solidity
 * **Type:** Full
+The solidity for this object is dependent on its subtype.
+
+## Flat
+* **Width:** 43px
+* **Height (jumping):** 48px
+* **Height (walking):** 48px
+
+## Curved
+This variant runs unique subroutines for solidity instead of the standard **SolidObject** subroutine.
 * **Width:** 75px
 * **Height:** 32px
-
-**Note:** This object runs unique subroutines for solidity instead of the standard **SolidObject** subroutine.
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
