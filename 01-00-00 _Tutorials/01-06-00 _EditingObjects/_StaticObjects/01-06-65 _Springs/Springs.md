@@ -20,7 +20,8 @@ The Springs are objects in Sonic the Hedgehog, appearing in all playable stages 
 This object has subtypes.
 
 # Solidity
-* **Type:** Full
+* **Type:** Full  
+
 The solidity for this object is dependent on its subtype.
 
 ### Left/Right Facing Springs
