@@ -19,6 +19,12 @@ The Collapsing Ledge is an object in Sonic the Hedgehog, appearing in Green Hill
 # Subtypes
 This object has no subtypes.
 
+# Solidity
+* **Type:** Top-Solid
+* **Width:** 100px
+
+**Note:** This object doesn't have a single defined height like fully solid objects do, but it does utilize a heightmap in order to correctly position Sonic along its sloped surface.
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
