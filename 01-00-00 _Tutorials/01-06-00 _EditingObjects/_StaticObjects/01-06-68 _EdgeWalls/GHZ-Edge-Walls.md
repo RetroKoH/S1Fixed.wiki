@@ -19,6 +19,11 @@ The Edge Wall is an object in Sonic the Hedgehog, appearing in Green Hill Zone. 
 # Subtypes
 This object has subtypes that determine its appearance and solidity.
 
+# Solidity
+* **Type:** Sides (**Edge_SolidWall**)
+* **Width:** 19px
+* **Height:** 40px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
