@@ -22,6 +22,12 @@ The Sliding Metal Bar was part of this object in Sonic 1, and has been split off
 # Subtypes
 ...
 
+# Solidity
+* **Type:** Full
+* **Width:** 39px
+* **Height (jumping):** 32px
+* **Height (walking):** 33px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
