@@ -17,7 +17,13 @@ The Vertical Door is an object in Sonic the Hedgehog, found in Labyrinth Zone, a
 </details>
 
 # Subtypes
-This object has subtypes that dictate which switch opens the door.
+The subtype's lower nybble dictates the ID of the switch that triggers the door. The upper nybble has no effect on the object.
+
+# Solidity
+* **Type:** Full
+* **Width:** 19px
+* **Height (jumping):** 32px
+* **Height (walking):** 33px
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
