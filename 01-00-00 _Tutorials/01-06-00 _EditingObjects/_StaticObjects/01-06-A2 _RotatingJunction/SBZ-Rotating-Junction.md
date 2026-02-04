@@ -17,7 +17,13 @@ The Rotating Junction is an object in Sonic the Hedgehog, found in Scrap Brain Z
 </details>
 
 # Subtypes
-...
+The subtype's lower nybble dictates the ID of the switch that toggles this object's direction. The upper nybble has no effect on the object.
+
+# Solidity
+* **Type:** Full
+* **Width:** 48px
+* **Height (jumping):** 48px
+* **Height (walking):** 49px
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
