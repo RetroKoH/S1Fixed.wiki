@@ -1,5 +1,9 @@
 Here are all of the objects in S1Fixed with some form of solidity.
 
+On each object's page, you'll find solidity widths and heights. Here are a few notes about the solidity values noted in each object's page:
+* All objects with solid sides have solidity widths, which are equal to half of their width + 11 (Sonic's center is 11px out from the edge of the solid object).
+* Most objects that are top-solid have two solidity heights: a "walking" height and a "jumping" height. In most cases, the walking height is 1px greater than the jumping height.
+
 # Objects with Full Solidity
 Objects that are solid on all sides. Sonic can stand on these, as well as push them. He can also be crushed by them from above.
 
