@@ -21,6 +21,12 @@ This object is planned to utilize subsprites for the white shine.
 # Subtypes
 This object has subtypes.
 
+# Solidity
+* **Type:** Full
+* **Width:** 43px
+* **Height (jumping):** 72px
+* **Height (walking):** 73px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
