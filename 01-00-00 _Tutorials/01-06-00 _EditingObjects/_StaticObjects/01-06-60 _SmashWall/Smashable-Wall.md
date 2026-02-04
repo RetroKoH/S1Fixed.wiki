@@ -19,7 +19,8 @@ The Smashable Wall is an object in Sonic the Hedgehog, appearing in Green Hill a
 # Subtypes
 This object has subtypes that dictate the sprite frame, though these are only meant for the walls in Green Hill Zone.  
 
-**Subtypes 00 and 02** tell the wall to utilize the left or right side images, respectively. **Subtype 01** tells the wall to use the center image, which blends into the rest of the wall. The subtype doesn't do anything else to change the object's appearance or functionality.
+**Subtypes 00 and 02** tell the wall to utilize the left or right side images, respectively.  
+**Subtype 01** tells the wall to use the center image, which blends into the rest of the wall. The subtype doesn't do anything else to change the object's appearance or functionality.
 
 # Solidity
 * **Type:** Full
