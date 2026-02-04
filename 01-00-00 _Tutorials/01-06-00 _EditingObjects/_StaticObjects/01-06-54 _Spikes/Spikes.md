@@ -32,7 +32,8 @@ This object's subtype follows the following bit format: `%0SSSMMMM`.
     * **5x** - 1 horizontal spike
 
 # Solidity
-* **Type:** Full
+* **Type:** Full  
+
 The solidity for this object is dependent on its subtype.
 
 ### Subtype $0X (3 Vertical Spikes)
