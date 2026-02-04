@@ -20,6 +20,13 @@ The Sinking Grassy Platform is an object in Sonic the Hedgehog, appearing in the
 # Subtypes
 This object has no subtypes.
 
+# Solidity
+* **Type:** Full
+* **Width:** 75px
+* **Height (jumping):** 32px
+
+**Note:** This object runs unique subroutines for solidity instead of the standard **SolidObject** subroutine.
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
