@@ -22,6 +22,12 @@ This was once a subtype of the SBZ Stomper object in Sonic 1, along with SBZ3's 
 # Subtypes
 ...
 
+# Solidity
+* **Type:** Full
+* **Width:** 75px
+* **Height (jumping):** 12px
+* **Height (walking):** 13px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
