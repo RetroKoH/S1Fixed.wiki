@@ -17,7 +17,23 @@ The Prison Capsule is an object in Sonic the Hedgehog, appearing at the end of a
 </details>
 
 # Subtypes
-This object has no subtypes.
+This object has no subtypes that are utilized in the object placement layout. It does, however, have multiple subtypes that are utilized during object runtime.
+* **Subtype 00** is the Prison Capsule's body.
+* **Subtype 01** is the Prison Capsule's button.
+
+# Solidity
+* **Type:** Full
+The solidity for this object is dependent on its subtype.
+
+### Capsule Body (Subtype 00)
+* **Width:** 43px
+* **Height (jumping):** 24px
+* **Height (walking):** 24px
+
+### Capsule Button (Subtype 01)
+* **Width:** 23px
+* **Height (jumping):** 8px
+* **Height (walking):** 8px
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
