@@ -21,6 +21,12 @@ This object takes the ID slot of Green Hill grey barrier door from the prototype
 # Subtypes
 This object has no subtypes.
 
+# Solidity
+* **Type:** Full
+* **Width:** 17px
+* **Height (jumping):** 32px
+* **Height (walking):** 33px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
