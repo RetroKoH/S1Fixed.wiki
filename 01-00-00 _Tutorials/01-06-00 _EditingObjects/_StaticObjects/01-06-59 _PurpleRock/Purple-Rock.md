@@ -19,6 +19,12 @@ The Purple Rock is an object in Sonic the Hedgehog, appearing in Green Hill Zone
 # Subtypes
 This object has no subtypes.
 
+# Solidity
+* **Type:** Full
+* **Width:** 27px
+* **Height (jumping):** 16px
+* **Height (walking):** 16px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
