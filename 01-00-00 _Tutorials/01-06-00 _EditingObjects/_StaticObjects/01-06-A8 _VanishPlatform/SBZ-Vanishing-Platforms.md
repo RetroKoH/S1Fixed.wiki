@@ -25,6 +25,10 @@ This object's subtype follows the following bit format: `%SSSSTTTT`.
 
 The only subtypes actually used in the game are $00, $40, $80, $C0, $C6, $D6, and $E6.
 
+# Solidity
+* **Type:** Top-Solid
+* **Width:** 16px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
