@@ -17,7 +17,17 @@ The Invisible Solid Barrier is an object in Sonic the Hedgehog, appearing in var
 </details>
 
 # Subtypes
-...
+The subtype dictates the size of the block, with the low nybble determining _obHeight_, and the high nybble determining _obDispWid_.  
+
+For both size parameters, the formula is the following:  
+`SIZE = (NYB + 1) * 8`
+
+# Solidity
+Every subtype has the following **SolidObject** parameters.  
+* **Type:** Full
+* **Width:** _obDispWid_ + 11
+* **Height (jumping):** _obHeight_
+* **Height (walking):** _obHeight_ + 1
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
