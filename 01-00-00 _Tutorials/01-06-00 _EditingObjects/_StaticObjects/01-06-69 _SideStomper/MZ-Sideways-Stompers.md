@@ -20,6 +20,12 @@ The Sideways Stomper is a leftover beta object in Sonic the Hedgehog, appearing 
 # Subtypes
 This object has subtypes that determine its length.
 
+# Solidity
+* **Type:** Full
+* **Width:** 23px
+* **Height (jumping):** 32px
+* **Height (walking):** 32px
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
