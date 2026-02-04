@@ -26,7 +26,6 @@ Here are all of the static objects in S1Fixed with subtypes. This only includes 
 * 36 [Spikes](./Spikes)
 * 3C [Smashable Wall](./Smashable-Wall)
 * 3D [LZ Vertical Door](./Vertical-Door)
-* 3E [Prison Capsule](./Prison-Capsule)
 * 3F [LZ Large Horizontal Door](./Large-Horizontal-Door)
 * 41 [Springs](./Springs)
 * 42 [Newtron Badnik](./Newtron-Badnik)
