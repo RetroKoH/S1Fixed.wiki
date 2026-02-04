@@ -30,6 +30,8 @@ The formula is `subtype*60`.
 * **Height (jumping):** 32px
 * **Height (walking):** 33px
 
+**Note:** This object is only solid when closed. It loses all solidity when opened.
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
