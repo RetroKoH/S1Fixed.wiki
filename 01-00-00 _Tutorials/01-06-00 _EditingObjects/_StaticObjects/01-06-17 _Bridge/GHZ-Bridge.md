@@ -20,6 +20,12 @@ The Bridge is an object in Sonic the Hedgehog, appearing in Green Hill Zone. It 
 # Subtypes
 The length of the bridge is determined by the object's subtype.
 
+# Solidity
+* **Type:** Top-Solid
+* **Width:** Varies by bridge length (to-be-documented)
+* **Height:** Initial height is 8 (half of the bridge height)
+    * Sonic's y-position is then snapped to the position of the log, based on the subsprite positioning set by **Bri_Bend**.
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
