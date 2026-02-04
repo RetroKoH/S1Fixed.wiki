@@ -21,7 +21,7 @@ This object has subtypes that determine its behavior.
 
 # Solidity
 * **Type:** Top-Solid
-* **Width:** 32px  
+* **Width:** 32px
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
