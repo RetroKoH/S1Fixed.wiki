@@ -24,6 +24,21 @@ The Swinging Platform is an object in Sonic the Hedgehog, appearing in Green Hil
 This object's subtype follows the following bit format: `%00000LLL`.
 * 0LLL - Number of chain links (0-7, will be expanded to 15).
 
+# Solidity
+* **Type:** Top-Solid
+
+The solidity for this object is dependent on its zone's variant.
+
+### GHZ/MZ Log Platform
+* **Width:** 24px
+* **Height:** 8px
+
+### SLZ Spiked Platform
+* **Width:** 32px
+* **Height:** 16px
+
+**Note:** The Scrap Brain variant is not a platform, and thus does not have solidity.
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
