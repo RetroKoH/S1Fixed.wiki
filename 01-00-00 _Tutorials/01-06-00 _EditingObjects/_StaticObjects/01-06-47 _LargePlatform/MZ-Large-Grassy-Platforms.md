@@ -22,7 +22,8 @@ The Sinking Grassy Platform was originally a subtype of this object, but that ha
 This object has subtypes that dictate its shape and movement.
 
 # Solidity
-* **Type:** Full
+* **Type:** Full  
+
 The solidity for this object is dependent on its subtype.
 
 ### Flat Platforms
