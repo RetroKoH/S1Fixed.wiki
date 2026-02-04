@@ -1,6 +1,8 @@
 | <- $3E: [Prison Capsule](./Prison-Capsule) | [Object List](./Editing-Objects#object-pointers) | $40: [Moto Bug Badnik](./Moto-Bug-Badnik) -> |
 | :--- | :---: | ---: |
 
+<img width="320" height="240" alt="3F_LargeHorizDoor" src="https://github.com/user-attachments/assets/86a84143-65fc-4067-95c8-47403ca17609" />
+
 The Large Horizontal Door is an object in Sonic the Hedgehog, found in Labyrinth Zone, as well as Scrap Brain Zone Act 3. This object was once a part of the overly complex amalgamation that was the Floating Blocks object: Object 56.
 
 # Code
