@@ -20,7 +20,8 @@ The Pushable Block is an object in Sonic the Hedgehog, appearing in Marble Zone.
 This object has subtypes.
 
 # Solidity
-* **Type:** Full
+* **Type:** Full  
+
 The solidity for this object is dependent on its subtype.
 
 ### Square Block
