@@ -20,9 +20,8 @@ The Floating Blocks are objects in Sonic the Hedgehog. The Floating Blocks are f
 This object has subtypes that dictate its size and behavior.
 
 # Solidity
-* **Type:** Full  
-
-Every subtype has the following **SolidObject** parameters.
+Every subtype has the following **SolidObject** parameters.  
+* **Type:** Full
 * **Width:** _obDispWid_ + 11
 * **Height (jumping):** _obHeight_
 * **Height (walking):** _obHeight_ + 1
