@@ -57,7 +57,7 @@ A file containing a list of pointers to every single static object in the game c
 | 2B | [Chopper Badnik](./Chopper-Badnik) | ... |
 | 2C | [Jaws Badnik](./Jaws-Badnik) | ... |
 | 2D | [Burrobot Badnik](./Burrobot-Badnik) | ... |
-| 2E | [MZ Sinking Grassy Platforms](./MZ-Large-Grassy-Platforms) | Formerly a subtype of Obj2F. |
+| 2E | [MZ Sinking Grassy Platform](./MZ-Sinking-Grassy-Platform) | Formerly a subtype of Obj2F. |
 | 2F | [MZ Large Grassy Platforms](./MZ-Large-Grassy-Platforms) | The sinking object has been split off into its own object. |
 | 30 | [MZ Green Glass Blocks](./MZ-Green-Glass-Blocks) | This object currently has a minor priority bug. |
 | 31 | [Chained Stompers](./Chained-Stompers) | This object currently has one minor visual bug with the longest variant. |
