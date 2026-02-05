@@ -1,4 +1,4 @@
-Here is every "new" object in S1Fixed. Objects are considered new if they meet one of the following qualifiers:
+Here is every "new" object in S1Fixed. Objects are considered "new" if they meet one of the following qualifiers:
 * **BACKPORTED:** They are backported to Sonic 1 from later games (Sonic CD, Sonic 2, or Sonic 3K), and therefore were not in the base game in any form.
 * **RESTORED:** They were restored from the Sonic 1 prototype, and either weren't in the base game at all, or to a minute degree.
 * **UNUSED:** They were completely unused in the base game, and have been fixed and reintroduced, ready for user implementation.
