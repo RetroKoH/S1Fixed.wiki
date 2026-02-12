@@ -194,7 +194,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Title Screen Sonic](./Title-Screen-Sonic) | Formerly Object $0E. This object now uses dynamic art loading. |
 | [Press Start/TM](./PSBTM-Object) | Formerly Object $0F. The sprite blocker has been improved (Kilo), and a menu routine has been added for SaveProgressMod. |
 | [Water Splash](./Water-Splash) | Formerly Object $08. |
-| [Water Surface](./Water-Surface) | This object will see alternate sprites in a mod. |
+| [Water Surface](./Water-Surface) | Formerly Object $1B. |
 
 </details>
 
