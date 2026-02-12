@@ -6,7 +6,7 @@
 The Water Surface is a dynamic object in Sonic the Hedgehog, appearing in Labyrinth Zone, as well as Scrap Brain Zone Act 3. It is purely a visual object, having no manner of interaction with Sonic whatsoever. It's likely that the main purpose of this object is to mask CRAM artifacts that may appear as a result of the water overlay effect performed by the game's engine.
 
 # Code
-**File:** _[_incObj/-- Water Surface.asm](../_incObj/--%20Water%20Surface.asm)_
+**File:** _[_incObj/-- Water Surface.asm](..blob/S1F-StockDriver/_incObj/--%20Water%20Surface.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
