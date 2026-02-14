@@ -5,8 +5,8 @@
 
 The Cannonball is an object in Sonic the Hedgehog, appearing in Scrap Brain Zone. It is a dynamic object, spawned by the [Ball Hog Badnik](./Ball-Hog-Badnik) at timed intervals. Once released, it bounces along the ground, changing direction based on the floor's angle. After a set period of time, it explodes. Unlike most objects that explode, this one creates a [larger explosion](./Boss-Explosion), usually seen only with bosses.
 
-# Code File
-_[_incObj/1E Ball Hog.asm](../blob/S1F-StockDriver/_incObj/1E%20Ball%20Hog.asm)_
+# Code
+**File:** _[_incObj/1E Ball Hog.asm](../blob/S1F-StockDriver/_incObj/1E%20Ball%20Hog.asm)_
 
 # Routines
 * **Cannonball** - The init routine
