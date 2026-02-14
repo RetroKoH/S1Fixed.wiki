@@ -6,7 +6,7 @@
 The Spiked Log Helix is an object in Sonic the Hedgehog, appearing in Green Hill Zone Act 3. It consists of a series of tiny spikes that rotate around in a cylindrical formation around a log. When a spike is pointed straight upward, it can hurt Sonic.
 
 # Code
-**File:** _[_incObj/17 Spiked Log Helix.asm](../blob/S1F-StockDriver/_incObj/17%20Spiked%20Log%20Helix.asm)_
+**File:** _[_incObj/17 Spiked Pole Helix.asm](../blob/S1F-StockDriver/_incObj/17%20Spiked%20Pole%20Helix.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
