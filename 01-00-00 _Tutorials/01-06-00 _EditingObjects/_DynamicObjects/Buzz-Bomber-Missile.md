@@ -6,3 +6,9 @@
 The Buzz Bomber Missile is an object in Sonic the Hedgehog, spawned by the [Buzz Bomber Badnik](./Buzz-Bomber-Badnik). Once released, it moves downward in a diagonal trajectory. Early versions of the game intended for the missile to explode upon hitting terrain. Unlike most objects that explode, this one would have created a [unique explosion](./Unused-Missile-Explosion), the likes of which can be seen in the prototype.
 
 **NOTE**: An elective mod is planned to restore this behavior.
+
+# Code
+**File:** _[_incObj/22 Buzz Bomber.asm](../blob/S1F-StockDriver/_incObj/22%20Buzz%20Bomber.asm)_
+
+# Subtypes
+This object has no subtypes.
