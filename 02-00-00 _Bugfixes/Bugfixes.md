@@ -39,7 +39,7 @@ This page contains a list of bugfix guides for you to apply to your disassembly 
 * [Final Zone Plasma Ball Fixes](./FZ-Plasma-Ball-Fixes)
 * [SBZ Trapdoor Display Glitch](./SBZ-Trapdoor-Display-Glitch)
 * [GHZ Vertical Scrolling Fix](./GHZ-Vertical-Scrolling-Fix)
-* Sound Driver Fixes
+* [Stock Sound Driver Fixes](./Stock-Sound-Driver-Fixes)
 * [Spike SFX Fix](./Spike-SFX-Fix)
 * [SLZ Pylon Fix](./SLZ-Pylon-Fix)
 * [Caterkiller Fix](./Caterkiller-Fix)
