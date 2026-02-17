@@ -12,5 +12,8 @@ Green Hill Zone Act 2 has multiple misplaced enemies, such as a Crabmeat under t
 # GHZ3
 A purple rock can be found below the boundaries of the map in Green Hill Zone Act 3, near the boss fight. It is impossible to reach it without the use of debug mode. You can also find a Buzz Bomber that is impossible to reach at coordinates `21B0,0000`.
 
+# MZ1
+At the start of the act, there is a flat moving platform placed over the first flat platform of the level. Because of the positioning and the synced movement, it is impossible to notice the duplicate object during gameplay. It can only be observed in an editor such as SonLvl, likely only found if you know to look for it.
+
 # LZ1
 In Labyrinth Zone Act 1, there is a group of spikes buried in `12D3,0675`. It is impossible to see them because they are out of bounds and the foreground tiles are in a layer above the sprites.
