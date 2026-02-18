@@ -13,6 +13,7 @@ The Caterkiller Badnik is an object in Sonic the Hedgehog, appearing in Marble a
 <ul>
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li><b><a href="./Caterkiller-Collision-Fix">BUGFIX</a>:</b> Its hitbox collision has been fixed, allowing Sonic to roll into its head safely.</li>
 </ul>
 </details>
 
