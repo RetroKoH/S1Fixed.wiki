@@ -3,7 +3,7 @@ Source: ReadySonic
 Main Commit: [1b29604](https://github.com/RetroKoH/S1Fixed/commit/1b2960435d592ec5ea7fc345b0c3a9d9c2adf21a)  
 Second Commit: [250f2fa](https://github.com/RetroKoH/S1Fixed/commit/250f2fae0217e2932dfd34fdddd8a86356859c36)
 
-The Caterkiller enemy is an interesting one. It's tricky to defeat with a jump, as you have to land precisely on the head. Landing on the body will cause you damage, and cause it to break apart, potentially causing more damage. Its weakness? It can be easily dispatched by rolling into it from the front.
+The [Caterkiller badnik](./Caterkiller-Badnik) is an interesting one. It's tricky to defeat with a jump, as you have to land precisely on the head. Landing on the body will cause you damage, and cause it to break apart, potentially causing more damage. Its weakness? It can be easily dispatched by rolling into it from the front.
 
 The problem with this, however, is that this mechanic is completely ruined because Sonic can still get hurt even if he rolls into one while moving too fast - he'll move fast enough to bump into the spiky segment behind the head and get hurt anyway. This is especially likely if he uses the Spindash to defeat the Caterkiller. Let's fix this.
 
