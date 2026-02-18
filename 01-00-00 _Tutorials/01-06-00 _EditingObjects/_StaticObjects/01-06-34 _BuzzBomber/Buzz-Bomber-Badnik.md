@@ -13,7 +13,7 @@ The Buzz Bomber Badnik is an object in Sonic the Hedgehog, appearing in Green Hi
 <ul>
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
-<li><b>[BUGFIX](./Buzz-Bomber-Missile-Position-Fix):</b> The positioning of the spawned missile has been corrected.</li>
+<li><b><a href="./Buzz-Bomber-Missile-Position-Fix">BUGFIX</a>:</b> The positioning of the spawned missile has been corrected.</li>
 </ul>
 </details>
 
