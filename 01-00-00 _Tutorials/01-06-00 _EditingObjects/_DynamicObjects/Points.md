@@ -11,7 +11,7 @@ There are three types of objects that can spawn in the Points object:
 It should be noted that this object does not actually award you any points. It only displays the amount of points you've already been awarded.
 
 # Code
-**File:** _[_incObj/-- Special Stage Results.asm](../blob/S1F-StockDriver/_incObj/--%20Special%20Stage%20Results.asm)_
+**File:** _[_incObj/-- Points.asm](../blob/S1F-StockDriver/_incObj/--%20Points.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
