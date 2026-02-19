@@ -192,7 +192,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Super Sonic Stars](./Super-Sonic-Stars) | Backported from Sonic 2. Older versions of S1Fixed listed this as Object $8D. |
 | [Title Cards](./Title-Cards) | Formerly Object $34. This object interferes less with level art due to improved art loading. (Credit: Kilo, TheBlad768, RetroKoH) |
 | [Title Screen Objects](./PSBTM-Object) | Formerly Object $0F. |
-| [Title Screen Sonic](./Title-Screen-Sonic) | Formerly Object $0E. This object now uses dynamic art loading. |
+| [Title Screen Sonic](./Title-Screen-Sonic) | Formerly Object $0E. |
 | [Water Splash](./Water-Splash) | Formerly Object $08. |
 | [Water Surface](./Water-Surface) | Formerly Object $1B. |
 
