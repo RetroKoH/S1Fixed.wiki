@@ -1,5 +1,5 @@
-| <- $36: [Spikes](./Spikes) | [Object List](./Editing-Objects#object-pointers) | $38: [Shield(s)](./Shield) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 The Lost Rings are objects in Sonic the Hedgehog, spawned in when Sonic takes damage. Upon being spawned, they duplicate themselves to match the number of rings lost when you get hit. After spawning is finished, they more apart in various directions. When 32 or more rings are lost, 32 lost rings will scatter apart in two rings, an inner and an outer ring. They bounce off floors, but not walls or ceilings. After a few seconds, they disappear forever.
 
@@ -12,6 +12,9 @@ The Lost Rings are objects in Sonic the Hedgehog, spawned in when Sonic takes da
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
 <li>Removed from the Static Object Pointer List due to its dynamic nature.</li>
+<li><b>BUGFIX:</b> Rings' timers no longer reset when a new batch is spawned.</li>
+<li><b>ELECTIVE MOD:</b> The Lightning Shield magnetizes rings, attracting them to Sonic.</li>
+<li><b>ELECTIVE MOD:</b> Badniks can drop rings instead of animals.</li>
 </ul>
 </details>
 
