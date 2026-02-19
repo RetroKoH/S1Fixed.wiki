@@ -11,11 +11,13 @@ The Pylon is an object in Sonic the Hedgehog, found in Star Light Zone. It is pu
 <ul>
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Removed from the Static Object Pointer List due to its dynamic nature.</li>
+<li><b>BUGFIX:</b> The new dynamic loading fixes a bug where Pylons fail to appear if spawning at the SLZ3 Checkpoint.</li>
 </ul>
 </details>
 
 # Subtypes
-...
+This object has no subtypes.
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
