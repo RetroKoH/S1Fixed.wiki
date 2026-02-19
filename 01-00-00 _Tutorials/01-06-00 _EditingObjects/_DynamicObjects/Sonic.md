@@ -7,18 +7,18 @@ Sonic is a playable object in Sonic the Hedgehog, appearing in all playable stag
 
 It is a dynamic object, loaded at the start of every standard level in **GM_Level**. In Sonic 1 and 2, as well as earlier iterations of S1Fixed, it had the object index $01.
 
-# Code File
-_[_incObj/-- Sonic.asm](../blob/S1F-StockDriver/_incObj/--%20Sonic.asm)_
+# Code
+**File:** _[_incObj/-- Sonic.asm](../blob/S1F-StockDriver/_incObj/--%20Sonic.asm)_
 
-# Routines
-* Sonic_Main
-* Sonic_Control
-* Sonic_Hurt
-* Sonic_Death
-* Sonic_Restart
-* Sonic_Drowned*
-
-*This routine was added with redhotsonic's underwater handling fixes.
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Removed from the Static Object Pointer List due to its dynamic nature.</li>
+<li><b>BUGFIX:</b> The Sonic_Drowned routine was added for underwater handling fixes.</li>
+</ul>
+</details>
 
 # Subtypes
 This object has no subtypes.
