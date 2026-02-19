@@ -15,6 +15,7 @@ The Invincibility Stars object is an object in Sonic the Hedgehog, appearing in 
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
 <li>Removed from the Static Object Pointer List due to its dynamic nature.</li>
 <li>Its art is dynamically loaded with DPLCs via <b>UltraDMAQueue</b>.</li>
+<li>The object has been reworked to utilize sub-sprites for the star trail.</li>
 </ul>
 </details>
 
