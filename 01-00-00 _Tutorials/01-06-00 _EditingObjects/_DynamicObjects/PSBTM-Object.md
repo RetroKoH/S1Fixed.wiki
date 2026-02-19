@@ -13,6 +13,7 @@
 <ul>
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Removed from the Static Object Pointer List due to its dynamic nature.</li>
 <li>The sprite blocker sub-object has been improved to properly mask Sonic behind the title emblem.</li>
 <li><b>ELECTIVE MOD:</b> A menu routine has been added for SaveProgressMod.</li>
 </ul>
