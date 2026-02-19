@@ -13,7 +13,7 @@ The Bridge is an object in Sonic the Hedgehog, appearing in Green Hill Zone. It 
 <ul>
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
-<li>The bridge object now utilizes sub-sprites for the logs.</li>
+<li>The object has been reworked to utilize sub-sprites for the logs.</li>
 </ul>
 </details>
 
