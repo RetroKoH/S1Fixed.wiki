@@ -26,8 +26,8 @@ This object has no subtypes.
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **0x** | ID | Render | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos | YPos | YPos |
-| **1x** | VelX | VelX | VelY | VelY | ~ | ~ | Height | Width | Priority | Priority | Frame | AniFrame | Anim | PrevAnim | FrameTime | DelayTime |
+| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
+| **1x** | YPos | YPos | VelX | VelX | VelY | VelY | ~ | ~ | Height | Width | Priority | Priority | Frame | Anim | AniFrame | FrameTime |
 | **2x** | Inertia | Inertia | Status | DispWid | Routine | ~ | Angle | ~ | WallJump* | WallJump* | AutoRollFlag+ | ~ | ~ | ~ | DblJumpFlag* | DblJumpProp* |
 | **3x** | Invuln | Invinc | Shoes | ~ | ~ | CtrlLock** | FrontAngle | RearAngle | OnWheel | Status2nd* | RestartTimer | RestartTimer | Jumping | LRLock | PlatformAddr | PlatformAddr |
 * (+) This is the default function of this RAM byte, but also serves as the SpinDashFlag, if the relevant elective mod is enabled.
