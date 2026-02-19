@@ -4,7 +4,7 @@
 Eggman's Crumbling Floor is an object in Sonic the Hedgehog, appearing in the post-level cutscene in Scrap Brain Zone Act 2. It's lined up in multiple pieces just before a light barrier which prevents Sonic from moving forward. From behind this barrier, [Dr. Eggman](./SBZ2-Eggman) hits a switch which triggers the floor to fall apart beneath Sonic, sending him to Scrap Brain Zone Act 3.
 
 # Code
-**File:** _[_incObj/-- Shield.asm](../blob/S1F-StockDriver/_incObj/--%20Shield.asm)_
+**File:** _[_incObj/-- SBZ Eggman's Crumbling Floor.asm](../blob/S1F-StockDriver/_incObj/--%20SBZ%20Eggman's%20Crumbling%20Floor.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
