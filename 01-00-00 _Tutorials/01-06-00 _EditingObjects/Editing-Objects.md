@@ -190,7 +190,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Special Stage Sonic](./Special-Stage-Sonic) | Formerly Object $09. |
 | [Subsprite Test](./Subsprite-Test-Object) | Created by Devon to demonstrate the sub-sprites system. Older versions of S1Fixed listed this as Object $10. |
 | [Super Sonic Stars](./Super-Sonic-Stars) | Backported from Sonic 2. Older versions of S1Fixed listed this as Object $8D. |
-| [Title Cards](./Title-Cards) | Formerly Object $34. This object interferes less with level art due to improved art loading. (Credit: Kilo, TheBlad768, RetroKoH) |
+| [Title Cards](./Title-Cards) | Formerly Object $34. |
 | [Title Screen Objects](./PSBTM-Object) | Formerly Object $0F. |
 | [Title Screen Sonic](./Title-Screen-Sonic) | Formerly Object $0E. |
 | [Water Splash](./Water-Splash) | Formerly Object $08. |
