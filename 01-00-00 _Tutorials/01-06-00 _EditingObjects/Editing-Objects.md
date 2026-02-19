@@ -170,7 +170,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Got Through Card](./Got-Through-Card) | Formerly Object $3A. This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
 | [Invincibility Stars](./Invinc-Stars) | Split from the Shield object, and given dynamic art loading AND subsprite functionality. Older versions of S1Fixed listed this as Object $21. |
 | [Item Explosion](./Item-Explosion) | Formerly Object $27. |
-| [Lost Rings](./Lost-Rings) | Formerly Object $37. This object has seen a massive overhaul from numerous editors, and now includes magnetic and badnik functionality. |
+| [Lost Rings](./Lost-Rings) | Formerly Object $37. |
 | [Monitor Contents](./Monitor-Contents) | Formerly Object $2E. This object has seen improvements and additions by RetroKoH. |
 | [MZ Lavafall/Geyser](./MZ-Lava-Fall) | Formerly Object $4D. |
 | [Orbinaut Spikeballs](./Orbinaut-Badnik) | Split off from Object $60. |
