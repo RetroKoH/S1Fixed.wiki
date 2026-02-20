@@ -1,7 +1,7 @@
 | [Dynamic Objects](./Editing-Objects#dynamic-objects) |
 | :---: |
 
-The Continue Screen Sonic is an object in Sonic the Hedgehog, appearing on the Continue Screen. He uses much of standard Sonic's sprites and animations, but also has an animation unique to this screen. At the start of the screen, he falls in the hover animation, before landing and waiting. If the player chooses to continue, he gets up and dashes forward.
+The Continue Screen Sonic is an object in Sonic the Hedgehog, appearing on the Continue Screen. It uses much of standard Sonic's sprites and animations, but also has an animation unique to this screen. At the start of the screen, he falls in the hover animation, before landing and waiting. If the player chooses to continue, he gets up and dashes forward.
 
 # Code
 **File:** _[_incObj/-- Continue Screen Elements.asm](../blob/S1F-StockDriver/_incObj/--%20Continue%20Screen%20Elements.asm)_
