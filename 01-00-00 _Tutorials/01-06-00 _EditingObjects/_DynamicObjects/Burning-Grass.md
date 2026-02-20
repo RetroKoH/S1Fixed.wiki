@@ -6,6 +6,15 @@ The Burning Grass is an object in Sonic the Hedgehog, spawned in by the [Large G
 # Code
 **File:** _[_incObj/-- Burning Grass.asm](../blob/S1F-StockDriver/_incObj/--%20Burning%20Grass.asm)_
 
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Removed from the Static Object Pointer List due to its dynamic nature.</li>
+</ul>
+</details>
+
 # Subtypes
 If the subtype value is non-zero, it doesn't spawn more fire behind it.
 
