@@ -12,6 +12,7 @@ The Post-Credits Chaos Emeralds are objects in Sonic the Hedgehog, appearing jus
 <li>Word-length obPriority pointer due to the new Priority Manager.</li>
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
 <li>Removed from the Static Object Pointer List due to its dynamic nature.</li>
+<li><b>ELECTIVE MOD:</b> A 7th Emerald is added when SuperMod is enabled.</li>
 </ul>
 </details>
 
