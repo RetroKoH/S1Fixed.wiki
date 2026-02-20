@@ -27,7 +27,7 @@ This object has a variety of subtypes, dictating whether this instance is a smal
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
 | **2x** | ColType | ~ | ~ | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | RestartTime | RestartTime | ~ | ~ |
 | **3x** | StartX | StartX | DisplayTime | BubbleType | ExtraBubbles | ~ | ExtraFlag | ExtraFlag | NumberTime | NumberTime | DelayTime | DelayTime | ~ | ~ | ~ | ~ |
 
