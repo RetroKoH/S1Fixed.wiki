@@ -8,13 +8,17 @@ The Drowning Countdown is an object in Sonic the Hedgehog, theoretically able to
 # Code
 **File:** _[_incObj/-- Drowning Countdown.asm](../blob/S1F-StockDriver/_incObj/--%20Drowning%20Countdown.asm)_
 
-# Changes from Sonic 1
-* Uses Revision 01 wobble data.
-* Word-length obPriority pointer due to the new Priority Manager.
-* Word-Length obRespawnAddr added due to the S3K Object Manager.
-* Object no longer takes effect if Debug Mode is active, and air time is reset.
-* BUGFIX: Slight adjustments made to drown handling to fix notable drowning bugs.
-* ELECTIVE MOD: This object no longer takes effect if a Bubble Shield is active, and air time is reset.
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-Length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Uses Revision 01 wobble data.</li>
+<li>Object no longer takes effect if Debug Mode is active, and air time is reset.</li>
+<li><b>BUGFIX:</b> Slight adjustments made to drown handling to fix notable drowning bugs.</li>
+<li><b>ELECTIVE MOD:</b> This object no longer takes effect if a Bubble Shield is active, and air time is reset.</li>
+</ul>
+</details>
 
 # Subtypes
 This object has a variety of subtypes, dictating whether this instance is a small bubble, medium-sized bubble, or drowning number. These will be documented in full detail later.
@@ -22,8 +26,8 @@ This object has a variety of subtypes, dictating whether this instance is a smal
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **0x** | ID | Render | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos | YPos | YPos |
-| **1x** | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ | ~ | ~ |
+| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
+| **1x** | YPos | YPos | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
 | **2x** | ColType | ~ | ~ | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | RestartTime | RestartTime | ~ | ~ |
 | **3x** | StartX | StartX | DisplayTime | BubbleType | ExtraBubbles | ~ | ExtraFlag | ExtraFlag | NumberTime | NumberTime | DelayTime | DelayTime | ~ | ~ | ~ | ~ |
 
