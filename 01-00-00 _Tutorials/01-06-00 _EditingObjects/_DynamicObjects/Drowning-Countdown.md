@@ -5,6 +5,17 @@
 
 The Drowning Countdown is an object in Sonic the Hedgehog, theoretically able to appear anywhere in the game where water is present, though only appearing in Labyrinth Zone, as well as Scrap Brain Zone Act 3. It appears to the player as air bubbles emanating from Sonic's mouth, and as countdown numbers when Sonic's air time is low.
 
+# Code
+**File:** _[_incObj/-- Drowning Countdown.asm](../blob/S1F-StockDriver/_incObj/--%20Drowning%20Countdown.asm)_
+
+# Changes from Sonic 1
+* Uses Revision 01 wobble data.
+* Word-length obPriority pointer due to the new Priority Manager.
+* Word-Length obRespawnAddr added due to the S3K Object Manager.
+* Object no longer takes effect if Debug Mode is active, and air time is reset.
+* BUGFIX: Slight adjustments made to drown handling to fix notable drowning bugs.
+* ELECTIVE MOD: This object no longer takes effect if a Bubble Shield is active, and air time is reset.
+
 # Subtypes
 This object has a variety of subtypes, dictating whether this instance is a small bubble, medium-sized bubble, or drowning number. These will be documented in full detail later.
 
@@ -15,17 +26,6 @@ This object has a variety of subtypes, dictating whether this instance is a smal
 | **1x** | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ | ~ | ~ |
 | **2x** | ColType | ~ | ~ | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | RestartTime | RestartTime | ~ | ~ |
 | **3x** | StartX | StartX | DisplayTime | BubbleType | ExtraBubbles | ~ | ExtraFlag | ExtraFlag | NumberTime | NumberTime | DelayTime | DelayTime | ~ | ~ | ~ | ~ |
-
-# Code File
-_[_incObj/0A Drowning Countdown.asm](../blob/S1F-StockDriver/_incObj/0A%20Drowning%20Countdown.asm)_
-
-# Changes from Sonic 1
-* Uses Revision 01 wobble data.
-* Word-length obPriority pointer due to the new Priority Manager.
-* Word-Length obRespawnAddr added due to the S3K Object Manager.
-* Object no longer takes effect if Debug Mode is active, and air time is reset.
-* BUGFIX: Slight adjustments made to drown handling to fix notable drowning bugs.
-* ELECTIVE MOD: This object no longer takes effect if a Bubble Shield is active, and air time is reset.
 
 # Sprite Data
 * **Art Tiles:** [_artnem/LZ Bubbles & Countdown.nem_](../blob/S1F-StockDriver/artnem/LZ%20Bubbles%20%26%20Countdown.nem) (116 tiles; Nemesis-compressed)
