@@ -15,6 +15,9 @@ The Credits Text is an object in Sonic the Hedgehog, appearing in the Credits ro
 </ul>
 </details>
 
+# Subtypes
+This object has no subtypes.
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -22,6 +25,3 @@ The Credits Text is an object in Sonic the Hedgehog, appearing in the Credits ro
 | **1x** | YPos | YPos | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
 | **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 | **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-
-# Subtypes
-This object has no subtypes.
