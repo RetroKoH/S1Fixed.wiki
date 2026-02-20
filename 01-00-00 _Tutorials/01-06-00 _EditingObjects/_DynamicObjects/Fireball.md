@@ -8,6 +8,15 @@ The Fireball is an object in Sonic the Hedgehog, present in Marble and Star Ligh
 # Code
 **File:** _[_incObj/13 Fire Ball Maker.asm](../blob/S1F-StockDriver/_incObj/13%20Fire%20Ball%20Maker.asm)_
 
+<details>
+<summary><b>Changes from Sonic 1</b></summary>
+<ul>
+<li>Word-length obPriority pointer due to the new Priority Manager.</li>
+<li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
+<li>Removed from the Static Object Pointer List due to its dynamic nature.</li>
+</ul>
+</details>
+
 # Subtypes
 This object has subtypes that determine its movement speed and direction.
 
