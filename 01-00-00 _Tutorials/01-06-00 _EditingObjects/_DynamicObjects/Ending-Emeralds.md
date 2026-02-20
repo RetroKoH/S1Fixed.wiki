@@ -4,7 +4,7 @@
 The Ending Emeralds are objects in Sonic the Hedgehog, appearing in the Ending Sequence, but only if all emeralds were obtained. [Sonic](./Ending-Sonic) releases them at the end of the sequence to restore the island, in a bonus scene.
 
 # Code
-**File:** _[_incObj/-- End Screen Objects.asm](../blob/S1F-StockDriver/_incObj/--%20End%20Screen%20Objects.asm)_
+**File:** _[_incObj/-- Ending Sequence Objects.asm](../blob/S1F-StockDriver/_incObj/--%20Ending%20Sequence%20Objects.asm)_
 
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
