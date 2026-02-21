@@ -3,8 +3,6 @@
 
 The Special Stage Results Chaos Emeralds are objects in Sonic the Hedgehog, appearing at the end of the Special Stage. They appear in the middle of the screen, underneath the [Results Card](./Special-Stage-Results) caption. They are there to show how many emeralds the player has, as well as which ones they currently have.
 
-An elective mod is planned to allow missing emeralds to appear as outlines.
-
 # Code
 **File:** _[_incObj/-- Special Stage Results.asm](../blob/S1F-StockDriver/_incObj/--%20Special%20Stage%20Results.asm)_
 
@@ -15,6 +13,7 @@ An elective mod is planned to allow missing emeralds to appear as outlines.
 <li>Word-length obRespawnAddr added due to the S3K Object Manager.</li>
 <li>Removed from the Static Object Pointer List due to its dynamic nature.</li>
 <li><b>ELECTIVE MOD:</b> A 7th Emerald is added when SuperMod is enabled.</li>
+<li><b>ELECTIVE MOD:</b> Slot frames can appear in place of missing emeralds.</li>
 </ul>
 </details>
 
