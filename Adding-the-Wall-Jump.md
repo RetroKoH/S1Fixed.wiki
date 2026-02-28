@@ -1,0 +1,1 @@
+This guide will be updated once I test and finalize the existing Wall Jump mechanic. The version in S1Fixed is based on the one in ReadySonic.
