@@ -7,7 +7,7 @@ This page will contain a list of guides for you to apply any of the various elec
 * [Drop Dash](./Adding-The-Drop-Dash)
 * [S3K Shield Abilities](./Adding-S3K-Shields)
 * [Wall Jump](./Adding-the-Wall-Jump)
-* [Super Sonic (Adds a 7th Emerald)](./Adding-Super-Sonic)
+* [Super Sonic](./Adding-Super-Sonic)
 
 # Special Stages
 * [Dynamic Special Stage Wall Art](./Dynamic-Special-Stage-Wall-Art)
