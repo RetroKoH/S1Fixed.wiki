@@ -9,6 +9,16 @@ This page will contain a list of guides for you to apply any of the various elec
 * [Wall Jump](./Adding-the-Wall-Jump)
 * [Super Sonic](./Adding-Super-Sonic)
 
+# Gameplay Tweaks
+* [Original Roll Jump](./Original-Roll-Jump)
+* [Speed Caps](./Speed-Caps)
+* [Spike Bug](./Spike-Bug)
+* [Rebound Mod](./Rebound-Mod)
+* [Faster/Instant Score Tally](./Faster-Instant-Score-Tally)
+* [Random Monitors](./Random-Monitors)
+* [Cool Bonus](./Cool-Bonus)
+* Perfect Bonus
+
 # Special Stages
 * [Dynamic Special Stage Wall Art](./Dynamic-Special-Stage-Wall-Art)
 * [Smooth Special Stages](./Smooth-Special-Stages)
@@ -22,16 +32,6 @@ This page will contain a list of guides for you to apply any of the various elec
 * [CD Centiseconds HUD](./CD-Centiseconds-HUD)
 * [Leading Zeroes HUD](./Leading-Zeroes-HUD)
 * [Blinking HUD](./Blinking-HUD)
-
-# Gameplay Tweaks
-* [Original Roll Jump](./Original-Roll-Jump)
-* [Speed Caps](./Speed-Caps)
-* [Spike Bug](./Spike-Bug)
-* [Rebound Mod](./Rebound-Mod)
-* [Faster/Instant Score Tally](./Faster-Instant-Score-Tally)
-* [Random Monitors](./Random-Monitors)
-* [Cool Bonus](./Cool-Bonus)
-* Perfect Bonus
 
 # Enemy Mods
 * Alter Motobug Movement Behavior
