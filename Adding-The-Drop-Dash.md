@@ -1,0 +1,1 @@
+This guide will be updated once I improve the existing Drop Dash mechanic. It currently has a few bugs that need to be fixed.
