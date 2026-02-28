@@ -1,0 +1,1 @@
+This guide will be updated once I improve the existing Peelout mechanic. I am currently using a version of the move based on Mercury's ReadySonic.
