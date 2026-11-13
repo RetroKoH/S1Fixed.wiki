@@ -45,5 +45,19 @@ Here is a complete directory of every sprite in S1Fixed. They are sorted in alph
 | [Newtron Badnik](./Sprite:-Newtron) | GHZ |
 | [Orbinaut Badnik](./Sprite:-Orbinaut) | LZ, SLZ, SBZ* |
 | [Roller Badnik](./Sprite:-Roller) | SYZ |
+| [Splats Badnik](./Sprite:-Splats) | Unused |
 | [Yadrin Badnik](./Sprite:-Yadrin) | MZ*, SYZ |
+
+# Green Hill Objects
+| Sprite Name | Notes |
+| ------------- | ----- |
+| [Breakable Wall](./Sprite:-Breakable-Wall-GHZ) | ... |
+| [Bridge](./Sprite:-Bridge) | ... |
+| [Collapsing Ledge](./Sprite:-Collapsing-Ledge) | ... |
+| [Edge Wall](./Sprite:-Edge-Wall) | ... |
+| [Giant Ball](./Sprite:-Giant-Ball) | Unused |
+| [Helix Pole Spikes](./Sprite:-Helix-Pole-Spikes) | ... |
+| [Platform](./Sprite:-Platform) | Uses level art |
+| [Purple Rock](./Sprite:-Purple-Rock) | ... |
+| [Swinging Platform](./Sprite:-Swinging-Platform) | ... |
 
