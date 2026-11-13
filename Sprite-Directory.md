@@ -48,7 +48,7 @@ Here is a complete directory of every sprite in S1Fixed. They are sorted in alph
 | [Splats Badnik](./Sprite:-Splats) | Unused |
 | [Yadrin Badnik](./Sprite:-Yadrin) | MZ*, SYZ |
 
-# Green Hill Objects
+# Green Hill Zone Objects
 | Sprite Name | Notes |
 | ------------- | ----- |
 | [Breakable Wall](./Sprite:-Breakable-Wall-GHZ) | ... |
@@ -59,5 +59,20 @@ Here is a complete directory of every sprite in S1Fixed. They are sorted in alph
 | [Helix Pole Spikes](./Sprite:-Helix-Pole-Spikes) | ... |
 | [Platform](./Sprite:-Platform) | Uses level art |
 | [Purple Rock](./Sprite:-Purple-Rock) | ... |
-| [Swinging Platform](./Sprite:-Swinging-Platform) | ... |
+| [Swinging Platform](./Sprite:-Swinging-Platform) | Also in MZ |
 
+# Marble Zone Objects
+| Sprite Name | Notes |
+| ------------- | ----- |
+| [Brick](./Sprite:-Brick) | Uses level art |
+| [Collapsing Floor](./Sprite:-Collapsing-Floor) | ... |
+| [Fireball](./Sprite:-Fireball) | ... |
+| [Grassy Platform](./Sprite:-Grassy-Platform) | Uses level art |
+| [Large Glass Pillar](./Sprite:-Large-Glass-Pillar) | ... |
+| [Moving Block Platform](./Sprite:-Moving-Block-Platform) | ... |
+| [Pushable Block](./Sprite:-Pushable-Block) | Uses level art |
+| [Sideways Stomper](./Sprite:-Sideways-Stomper) | Unused |
+| [Smashable Block](./Sprite:-Smashable-Block) | ... |
+| [Swinging Platform](./Sprite:-Swinging-Platform) | Also in GHZ |
+| [Switch](./Sprite:-Switch) | This variant uses unique art |
+| [Wall of Lava](./Sprite:-Wall-of-Lava) | ... |
