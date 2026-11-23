@@ -1,5 +1,5 @@
-| <- $53: [Collapsing Floors (MZ, SLZ, SBZ)](./Collapsing-Floors) | [Object List](./Editing-Objects#object-pointers) | $55: [Basaran badnik](./Basaran-Badnik) -> |
-| :--- | :---: | ---: |
+| [Dynamic Objects](./Editing-Objects#dynamic-objects) |
+| :---: |
 
 <img width="320" height="240" alt="54_LavaTag" src="https://github.com/user-attachments/assets/854848f5-8ce4-4bf8-af09-e9b31d62d09d" />
 
