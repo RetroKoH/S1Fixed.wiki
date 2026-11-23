@@ -39,7 +39,7 @@ A file containing a list of pointers to every single static object in the game c
 | 19 | [GHZ Giant Ball](./GHZ-Giant-Ball) | Absent in the final game; Restored from the prototype. Still incomplete. |
 | 1A | [Collapsing Ledge](./Collapsing-Ledge) | Optimized by RetroKoH. Shares some functionality with Obj53. |
 | 1B | Unused | ... |
-| 1C | [Scenery](./Scenery) | This object displays the GHZ Bridge stump and the SLZ Cannon. The SYZ Light and LZ Wheel will be incorporated into this object. |
+| 1C | [Scenery](./Scenery) | This object displays the GHZ Bridge stump, the LZ Conveyor Wheel, and the SLZ Cannon. The SYZ Light will also be incorporated into this object. |
 | 1D | ["Magic Switch"](./Unused-Magic-Switch) | (Unused in the final game) |
 | 1E | [Ball Hog Badnik](./Ball-Hog-Badnik) | The prototype version will be restored. |
 | 1F | [Crabmeat Badnik](./Crabmeat-Badnik) | ... |
@@ -49,7 +49,7 @@ A file containing a list of pointers to every single static object in the game c
 | 23 | Unused | ... |
 | 24 | Unused | ... |
 | 25 | Unused | ... |
-| 26 | [Monitor](./Monitor) | Solidity improvements by RetroKoH. Further improvements to be made. |
+| 26 | [Monitor](./Monitor) | Solidity improvements by RetroKoH. |
 | 27 | Unused | ... |
 | 28 | [Animals](./Animals) | Additions and Improvements to this object are planned. |
 | 29 | [Unused Tunnel Door](./Unused-Tunnel-Door) | Originally Obj2A in the prototype. |
@@ -95,7 +95,6 @@ A file containing a list of pointers to every single static object in the game c
 | 51 | [Smashable Green Block](./Smashable-Green-Block) | Smashing has been optimized. |
 | 52 | [Moving Blocks (MZ, LZ, SBZ)](./Moving-Blocks) | ... |
 | 53 | [Collapsing Floors (MZ, SLZ, SBZ)](./Collapsing-Floors) | Optimized by RetroKoH. Shares some functionality with Obj1A. |
-| 54 | [Lava Tag](./Lava-Tag) | I might make an alternate version of this object that triggers death. |
 | 55 | [Basaran Badnik](./Basaran-Badnik) | ... |
 | 56 | [SYZ Floating Blocks](./SYZ-Floating-Blocks) | Cork and Rising Platform split from this object. |
 | 57 | [LZ Chained Spikeball](./Spiked-Ball-and-Chain) | ... |
@@ -170,6 +169,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Got Through Card](./Got-Through-Card) | Formerly Object $3A. This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
 | [Invincibility Stars](./Invinc-Stars) | Split from the Shield object, and given dynamic art loading AND subsprite functionality. Older versions of S1Fixed listed this as Object $21. |
 | [Item Explosion](./Item-Explosion) | Formerly Object $27. |
+| [Lava Tag](./Lava-Tag) | Removed in favor of a hazard tile system. Code file remains in the disasembly. |
 | [Lost Rings](./Lost-Rings) | Formerly Object $37. |
 | [Monitor Contents](./Monitor-Contents) | Formerly Object $2E. This object has seen improvements and additions by RetroKoH. |
 | [MZ Lavafall/Geyser](./MZ-Lava-Fall) | Formerly Object $4D. |
