@@ -1,4 +1,4 @@
-| <- $52: [Moving Blocks](./Moving-Blocks) | [Object List](./Editing-Objects#object-pointers) | $54: [Lava Tag](./Lava-Tag) -> |
+| <- $52: [Moving Blocks](./Moving-Blocks) | [Object List](./Editing-Objects#object-pointers) | $55: [Basaran badnik](./Basaran-Badnik) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="53_CollapseFloor" src="https://github.com/user-attachments/assets/394820ff-0bcd-4324-9afb-3074f3570166" />
