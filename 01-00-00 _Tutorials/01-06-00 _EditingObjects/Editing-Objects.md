@@ -170,7 +170,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Got Through Card](./Got-Through-Card) | Formerly Object $3A. This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
 | [Invincibility Stars](./Invinc-Stars) | Split from the Shield object, and given dynamic art loading AND subsprite functionality. Older versions of S1Fixed listed this as Object $21. |
 | [Item Explosion](./Item-Explosion) | Formerly Object $27. |
-| [Lava Tag](./Lava-Tag) | Removed in favor of a hazard tile system. Code file remains in the disasembly. |
+| [Lava Tag](./Lava-Tag) | Formerly Object $54. Removed in favor of a hazard tile system. Code file remains in the disasembly. |
 | [Lost Rings](./Lost-Rings) | Formerly Object $37. |
 | [Monitor Contents](./Monitor-Contents) | Formerly Object $2E. This object has seen improvements and additions by RetroKoH. |
 | [MZ Lavafall/Geyser](./MZ-Lava-Fall) | Formerly Object $4D. |
