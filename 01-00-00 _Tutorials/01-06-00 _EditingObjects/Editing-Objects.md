@@ -95,6 +95,7 @@ A file containing a list of pointers to every single static object in the game c
 | 51 | [Smashable Green Block](./Smashable-Green-Block) | Smashing has been optimized. |
 | 52 | [Moving Blocks (MZ, LZ, SBZ)](./Moving-Blocks) | ... |
 | 53 | [Collapsing Floors (MZ, SLZ, SBZ)](./Collapsing-Floors) | Optimized by RetroKoH. Shares some functionality with Obj1A. |
+| 54 | Unused | This ID slot was originally for the Lava Tag. It was removed for a hazard tile system. |
 | 55 | [Basaran Badnik](./Basaran-Badnik) | ... |
 | 56 | [SYZ Floating Blocks](./SYZ-Floating-Blocks) | Cork and Rising Platform split from this object. |
 | 57 | [LZ Chained Spikeball](./Spiked-Ball-and-Chain) | ... |
