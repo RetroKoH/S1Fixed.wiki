@@ -23,19 +23,19 @@ This is a list of non-universal objects that appear in Green Hill Zone.
 * 17 [Spiked Log Helix](./Spiked-Log-Helix)
 * 18 [Platforms](./Platforms)
 * 19 [Giant Ball](./GHZ-Giant-Ball) (Unused)
-* 1A Collapsing Ledge
-* 1C Scenery (Bridge Stump)
-* 1D "Magic" Switch (Unused)
-* 1F Crabmeat Badnik
-* 22 Buzz Bomber Badnik
-* 29 Tunnel Door (Unused)
-* 2B Chopper Badnik
-* 3B Purple Rock
-* 3C Smashable Wall
-* 40 Moto Bug Badnik
-* 42 Newtron Badnik
-* 44 Edge Walls
-* 49 Waterfall Sound
+* 1A [Collapsing Ledge](./Collapsing-Ledge)
+* 1C [Scenery](./Scenery) (Bridge Stump)
+* 1D ["Magic Switch"](./Unused-Magic-Switch) (Unused)
+* 1F [Crabmeat Badnik](./Crabmeat-Badnik)
+* 22 [Buzz Bomber Badnik](./Buzz-Bomber-Badnik)
+* 29 [Tunnel Door](./Unused-Tunnel-Door) (Unused)
+* 2B [Chopper Badnik](./Chopper-Badnik)
+* 3B [Purple Rock](./Purple-Rock)
+* 3C [Smashable Wall](./Smashable-Wall)
+* 40 [Moto Bug Badnik](./Moto-Bug-Badnik)
+* 42 [Newtron Badnik](./Newtron-Badnik)
+* 44 [Edge Walls](./GHZ-Edge-Walls)
+* 49 [Waterfall Sound](./Waterfall-Sound)
 
 # Marble Zone Objects
 This is a list of non-universal objects that appear in Marble Zone.
