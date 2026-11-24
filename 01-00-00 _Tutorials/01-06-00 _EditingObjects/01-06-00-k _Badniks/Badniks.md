@@ -1,4 +1,4 @@
-Here are all of the badnik objects in S1Fixed. All of these are static objects, placable in level layouts. In the game, all of them can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process.
+Here are all of the badnik objects in S1Fixed. All of these are static objects, placable in level layouts. In the game, all of them can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. The only exception to this is the Bomb, though that is still categorized as a Badnik, regardless.
 
 * 1E [Ball Hog](./Ball-Hog-Badnik)
 * 1F [Crabmeat](./Crabmeat-Badnik)
