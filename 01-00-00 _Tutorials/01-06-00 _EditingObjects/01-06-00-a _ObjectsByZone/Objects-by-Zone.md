@@ -81,7 +81,7 @@ This is a list of non-universal objects that appear in Spring Yard Zone.
 This is a list of non-universal objects that appear in Labyrinth Zone.
 * 0B [Breakable Pole](./LZ-Breakable-Pole)
 * 0C [Flapping Door](./LZ-Flapping-Door)
-* 16 [Harpoon][(./LZ-Harpoon)
+* 16 [Harpoon](./LZ-Harpoon)
 * 1C [Conveyor Wheel](./Scenery)
 * 2C [Jaws Badnik](./Jaws-Badnik)
 * 2D [Burrobot Badnik](./Burrobot-Badnik)
@@ -122,25 +122,25 @@ This is a list of non-universal objects that appear in Star Light Zone.
 # Scrap Brain Zone Objects
 This is a list of non-universal objects that appear in Spring Yard Zone.
 * 15 [Swinging Spikeball](./Swinging-Platforms)
-* 1E Ball Hog Badnik
-* 2A Automatic Door
+* 1E [Ball Hog Badnik](./Ball-Hog-Badnik)
+* 2A [Automatic Door](./SBZ-Small-Door)
 * 32 [Button](./Button)
 * 52 [Moving Platform Blocks](./Moving-Blocks) (Unused?)
 * 53 [Collapsing Floor](./Collapsing-Floors)
-* 5F Bomb Badnik
+* 5F [Bomb Badnik](./Bomb-Badnik)
 * 60 [Orbinaut Badnik](./Orbinaut-Badnik) (Unused)
-* 66 Rotating Junction
-* 67 Convex Wheel
-* 68 Conveyor Belt
-* 69 Spinning Platforms
-* 6A Buzzsaws
-* 6B Stomper
-* 6C Vanishing Platform
-* 6D Flamethrower
-* 6E Electric Orb
-* 6F Spinning Conveyor Platform
-* 70 Girder Block
-* 72 Teleporter
-* 73 Trapdoor
+* 66 [Rotating Junction](./SBZ-Rotating-Junction)
+* 67 [Convex Wheel](./SBZ-Convex-Wheel)
+* 68 [Conveyor Belt](./SBZ-Conveyor-Belt)
+* 69 [Spinning Platforms](./SBZ-Spinning-Platforms)
+* 6A [Buzzsaws](./SBZ-Buzzsaws)
+* 6B [Stomper](./SBZ-Stomper)
+* 6C [Vanishing Platforms](./SBZ-Vanishing-Platforms)
+* 6D [Flamethrower](./SBZ-Flamethrower)
+* 6E [Electric Orb](./SBZ-Electric-Orb)
+* 6F [Spinning Conveyor Platform](./SBZ-Spinning-Conveyor-Platforms)
+* 70 [Girder](./SBZ-Girder)
+* 72 [Teleporter](./SBZ-Teleporter)
+* 73 [Trapdoor](./SBZ-Trapdoor)
 * 78 [Caterkiller Badnik](./Caterkiller-Badnik)
-* 7A Metal Sliding Bar
+* 7A [Sliding Metal Bar](./SBZ-Sliding-Metal-Bar)
