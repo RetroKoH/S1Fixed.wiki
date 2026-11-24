@@ -27,6 +27,16 @@ This object has subtypes that determine its behavior.
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | VelY | VelY | RespawnAddr | RespawnAddr | Priority | Priority | ~ | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | Routine | ~ | Angle | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | StartX | StartX | StartY | StartY | PrevX | PrevX | BaseY | BaseY | WaitTime | WaitTime | SinkPixels | ~ | ~ | ~ | ~ | ~ |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obPlat_StartX` | 2 | starting X-axis position |
+| `$32` | `obPlat_StartY` | 2 | starting Y-axis position |
+| `$34` | `obPlat_PrevX` | 2 | previous X-axis position (used instead of pushing to the stack) |
+| `$36` | `obPlat_BaseY` | 2 | y position ignoring dip when Sonic is on the platform |
+| `$38` | `obPlat_WaitTime` | 2 | time delay for platform moving when stood on |
+| `$3A` | `obPlat_SinkPixels` | 1 | pixels the platform has sunk when stood on |
