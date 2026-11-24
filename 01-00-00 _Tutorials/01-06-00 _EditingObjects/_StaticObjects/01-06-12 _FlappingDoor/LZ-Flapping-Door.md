@@ -36,9 +36,15 @@ The formula is `subtype*60`.
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | Anim | AniFrame | FrameTime |
-| **2x** | ~ | ~ | ~ | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | ~ | ~ | Frame | Anim | AniFrame | FrameTime |
+| **2x** | ~ | ~ | Status | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 | **3x** | Wait | Wait | Time | Time | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obFlap_Wait` | 2 | time until change |
+| `$32` | `obFlap_Time` | 2 | time between opening/closing |
 
 # Sprite Data
 * **Art Tiles:** [_artnem/LZ Breakable Pole.nem_](../blob/S1F-StockDriver/artnem/LZ%20Flapping%20Door.nem) (32 tiles; Nemesis-compressed)
