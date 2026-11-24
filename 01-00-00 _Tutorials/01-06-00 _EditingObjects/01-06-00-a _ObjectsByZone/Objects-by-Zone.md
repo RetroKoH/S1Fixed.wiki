@@ -39,16 +39,16 @@ This is a list of non-universal objects that appear in Green Hill Zone.
 
 # Marble Zone Objects
 This is a list of non-universal objects that appear in Marble Zone.
-* 13 Fireball Maker
-* 15 Swinging Platform
-* 22 Buzz Bomber Badnik
-* 2E Sinking Grassy Platform
-* 2F Moving Grassy Platforms
-* 30 Green Glass Block
-* 31 Chained Stomper
-* 32 Button
-* 33 Pushable Blocks
-* 45 Sideways Stomper (Unused)
+* 13 [Fireball Maker](./Fireball-Maker)
+* 15 [Swinging Platforms](./Swinging-Platforms)
+* 22 [Buzz Bomber Badnik](./Buzz-Bomber-Badnik)
+* 2E [MZ Sinking Grassy Platform](./MZ-Sinking-Grassy-Platform)
+* 2F [MZ Large Grassy Platforms](./MZ-Large-Grassy-Platforms)
+* 30 [MZ Green Glass Blocks](./MZ-Green-Glass-Blocks)
+* 31 [Chained Stompers](./Chained-Stompers)
+* 32 [Button](./Button)
+* 33 [Pushable Blocks](./Pushable-Blocks)
+* 45 [MZ Sideways Stompers](./MZ-Sideways-Stompers) (Unused)
 * 46 Purple Bricks
 * 4C Lava Geyser/Falls Maker
 * 4E Wall of Lava
@@ -56,9 +56,10 @@ This is a list of non-universal objects that appear in Marble Zone.
 * 51 Smashable Block
 * 52 Moving Platform Blocks
 * 53 Collapsing Floor
-* 54 Lava Tag
 * 55 Basaran Badnik
 * 78 Caterkiller Badnik
+
+The Lava Tag object was used in this zone, and has since been removed in favor of a hazard tile system.
 
 # Spring Yard Zone Objects
 This is a list of non-universal objects that appear in Spring Yard Zone.
