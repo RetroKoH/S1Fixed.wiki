@@ -38,7 +38,6 @@ Here are all of the static objects in S1Fixed with subtypes. This only includes 
 * 51 [Smashable Green Block](./Smashable-Green-Block)
 * 52 [Moving Blocks](./Moving-Blocks)
 * 53 [Collapsing Floors](./Collapsing-Floors)
-* 54 [Lava Tag](./Lava-Tag)
 * 56 [SYZ Floating Blocks](./SYZ-Floating-Blocks)
 * 57 [LZ Chained Spikeball](./Spiked-Ball-and-Chain)
 * 58 [SYZ Big Spiked Ball](./SYZ-Big-Spiked-Ball)
