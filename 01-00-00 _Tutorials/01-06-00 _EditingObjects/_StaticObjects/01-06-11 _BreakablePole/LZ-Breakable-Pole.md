@@ -40,7 +40,7 @@ Collision with this object's hitbox will advance the object's routine counter.
 ## Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
 | -- | -- | --: | -- |
-| `$30–$31` | `obPole_GrabTime` | 2 | time between grabbing the pole & breaking |
+| `$30` | `obPole_GrabTime` | 2 | time between grabbing the pole & breaking |
 
 # Sprite Data
 * **Art Tiles:** [_artnem/LZ Breakable Pole.nem_](../blob/S1F-StockDriver/artnem/LZ%20Breakable%20Pole.nem) (8 tiles; Nemesis-compressed)
