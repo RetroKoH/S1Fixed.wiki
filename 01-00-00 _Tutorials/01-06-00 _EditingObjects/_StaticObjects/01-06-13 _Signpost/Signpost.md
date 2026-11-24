@@ -33,9 +33,20 @@ This object has no subtypes.
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | VelY* | VelY* | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | Anim | AniFrame | FrameTime |
-| **2x** | ~ | ~ | ~ | DispWid | Routine | 2ndRout | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | VelY | VelY | RespawnAddr | RespawnAddr | Priority | Priority | ~ | ~ | Frame | Anim | AniFrame | FrameTime |
+| **2x** | ~ | ~ | Status | DispWid | Routine | 2ndRout | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 | **3x** | SpinTime | SpinTime | SparkleTime | SparkleTime | SparkleCount | ~ | StartY | StartY | ~ | ~ | ~ | ~ | ~ | ~ | ~ | PrevFrame |
+**NOTES:**
+* obVelY is only used if the Floating Signpost mod is active.
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obSign_SpinTime` | 2 | time for signpost to spin |
+| `$32` | `obSign_SparkleTime` | 2 | time between sparkles |
+| `$34` | `obSign_SparkleCount` | 1 | counter to keep track of sparkles |
+| `$36` | `obSign_StartY` | 2 | starting Y-axis position (For Floating Signpost mod) |
+| `$3F` | `obSign_PrevFrame` | 1 | stored frame for DPLC handling |
 
 # Sprite Data
 * **Art:** [_artunc/Signpost.unc](../blob/S1F-StockDriver/artunc/Signpost.unc) (58 tiles; Uncompressed)
