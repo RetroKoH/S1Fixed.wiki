@@ -76,7 +76,7 @@ A file containing a list of pointers to every single static object in the game c
 | 3E | [Prison Capsule](./Prison-Capsule) | ... |
 | 3F | [Large Horizontal Door](./Large-Horizontal-Door) | Formerly part of Obj56. |
 | 40 | [Moto Bug Badnik](./Moto-Bug-Badnik) | This object might(?) receive a new subtype in the future. |
-| 41 | [Springs](./Springs) | Air Collision for side springs will be added as a mod. Diagonal Springs MIGHT be added. |
+| 41 | [Springs](./Springs) | Diagonal Springs MIGHT be added. |
 | 42 | [Newtron Badnik](./Newtron-Badnik) | ... |
 | 43 | [Roller Badnik](./Roller-Badnik) | ... |
 | 44 | [GHZ Edge Walls](./GHZ-Edge-Walls) | ... |
