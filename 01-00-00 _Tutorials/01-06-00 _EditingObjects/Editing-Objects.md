@@ -152,7 +152,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | --------------- | ----- |
 | [After-Images](./After-Images) | Backported from S3K. Older versions of S1Fixed listed this as Object $8E. |
 | [Ball Hog's Cannonball](./Cannonball) | Formerly Object $20. A variant will be added for the prototype Ball Hog. |
-| [Boss Explosion](./Boss-Explosion) | Formerly Object $3F. This could be a subtype of Obj27 if you need an object index. |
+| [Boss Explosion](./Boss-Explosion) | Formerly Object $3F. |
 | [Burning Grass](./Burning-Grass) | Formerly Object $35. Now spawned by Obj2E instead of Obj2F. |
 | [Buzz Bomber Missile](./Buzz-Bomber-Missile) | Formerly Object $23. |
 | [Buzz Bomber Missile Explosion](./Unused-Missile-Explosion) | Formerly Object $24. Unused in the final game, will be re-implemented as a mod. |
