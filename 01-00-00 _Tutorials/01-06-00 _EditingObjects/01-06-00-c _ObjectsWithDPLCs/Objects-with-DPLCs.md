@@ -3,4 +3,12 @@ Here are all of the objects in S1Fixed that utilize the UltraDMAQueue to dynamic
 * 0D [Signpost](./Signpost)
 * 4B [Giant Ring](./Giant-Ring)
 
-Dynamic Objects to be noted below.
+Dynamic Objects:
+
+* [Dust Effects](./Dust-Effects)
+* [Goggles](./Goggles)
+* [Invincibility Stars](./Invinc-Stars)
+* [Shields](./Shield)
+* [Sonic](./Sonic)
+* [Special Stage Sonic](./Special-Stage-Sonic)
+* [Splash](./Water-Splash)
