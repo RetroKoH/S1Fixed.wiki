@@ -28,7 +28,7 @@ This object has subtypes that determine its firing rate, as well as the movement
 | **2x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 | **3x** | SpawnTimer | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
-# Exclusive OSTs
+## Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
 | -- | -- | --: | -- |
 | `$30` | `obFireM_SpawnTimer` | 1 | spawn timer (replacing obDelayAni) |
