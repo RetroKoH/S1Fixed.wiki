@@ -31,6 +31,15 @@ There were two additional subtypes: floating corks and rising platforms. They ar
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | VelY | VelY | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | ~ | ~ | StartY | StartY | ~ | ~ | WaitTime | WaitTime | Flag | ~ | ~ | ~ | ~ | ~ | SinkPixels | ColFlag |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$32` | `obLBlock_StartY` | 2 | starting Y-axis position |
+| `$36` | `obLBlock_WaitTime` | 2 | time delay for block movement |
+| `$38` | `obLBlock_Flag` | 1 | 1 = untouched; 0 = touched |
+| `$3E` | `obLBlock_SinkPixels` | 1 | pixels the platform has sunk when stood on |
+| `$3F` | `obLBlock_ColFlag` | 1 | 0 = none; 1 = side collision; -1 = top/bottom collision |

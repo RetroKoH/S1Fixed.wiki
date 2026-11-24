@@ -31,6 +31,13 @@ This object has no subtypes.
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | VelY | VelY | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | WaitTime | WaitTime | StartY | StartY | ~ | ~ | ~ | ~ | Flag | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obLRise_WaitTime` | 2 | time delay for block movement |
+| `$32` | `obLRise_StartY` | 2 | starting Y-axis position (used by LBlk_Sink) |
+| `$38` | `obLRise_Flag` | 1 | 1 = untouched; 0 = touched (used by LBlk_Sink) |

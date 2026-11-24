@@ -40,6 +40,17 @@ The solidity for this object is dependent on its subtype.
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | VelY | VelY | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ColType | ~ | Status | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | StartY | StartY | ChainLength | ChainLength | ChainMax | ChainMax | RiseFlag | RiseFlag | DelayTime | DelayTime | SwitchID | ~ | ~ | ~ | Parent | Parent |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obCStom_StartY` | 2 | starting Y-axis position |
+| `$32` | `obCStom_ChainLength` | 2 | current chain length |
+| `$34` | `obCStom_ChainMax` | 2 | maximum chain length |
+| `$36` | `obCStom_RiseFlag` | 2 | 0 = falling; 1 = rising |
+| `$38` | `obCStom_DelayTime` | 2 | time delay between fully extended and rising again |
+| `$3A` | `obCStom_SwitchID` | 1 | switch number for the current stomper |
+| `$3E` | `obCStom_Parent` | 2 | RAM address of parent object |

@@ -29,6 +29,15 @@ The Seesaw is an object in Sonic the Hedgehog, found in Star Light Zone. It func
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | VelX | VelX | VelY | VelY | RespawnAddr | RespawnAddr | Priority | Priority | ~ | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ColType | ~ | Status | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | StartX | StartX | ~ | ~ | StartY | StartY | ~ | ~ | HitSpeed | HitSpeed | State | ~ | ~ | ~ | Parent | Parent |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obSeesaw_StartX` | 2 | starting X-axis position |
+| `$34` | `obSeesaw_StartY` | 2 | starting Y-axis position |
+| `$38` | `obSeesaw_HitSpeed` | 2 | speed Sonic hits the seesaw |
+| `$3A` | `obSeesaw_State` | 1 | seesaw: 0 = left raised; 2 = right raised; 1 = flat |
+| `$3E` | `obSeesaw_Parent` | 2 | address of parent object |

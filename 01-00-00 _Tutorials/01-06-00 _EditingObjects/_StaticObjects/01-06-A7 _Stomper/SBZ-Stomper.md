@@ -32,9 +32,19 @@ The Sliding Metal Bar was part of this object in Sonic 1, and has been split off
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | StartY | StartY | WaitTime | MoveFlag | DistMoved | DistMoved | DistToMove | DistToMove | Behavior | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obStomp_StartY` | 2 | starting Y-axis position |
+| `$32` | `obStomp_WaitTime` | 1 | time until next action |
+| `$33` | `obStomp_MoveFlag` | 1 | flag associated with movement |
+| `$34` | `obStomp_DistMoved` | 2 | distance moved |
+| `$36` | `obStomp_DistToMove` | 2 | distance to move |
+| `$38` | `obStomp_Behavior` | 1 | notes fast or slow behavior |
 
 # Sprite Data
 * **Art Tiles:** [_artnem/SBZ Stomper.nem_](../blob/S1F-StockDriver/artnem/SBZ%20Stomper.nem) (40 tiles; Nemesis-compressed)

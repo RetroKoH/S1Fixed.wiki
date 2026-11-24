@@ -23,6 +23,18 @@ The Bubbler is an object in Sonic the Hedgehog, appearing in Labyrinth Zone, as 
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | VelY | VelY | RespawnAddr | RespawnAddr | Priority | Priority | ~ | ~ | Frame | Anim | AniFrame | FrameTime |
+| **2x** | ~ | ~ | Status | DispWid | Routine | ~ | Angle | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | Inhalable | ~ |
+| **3x** | StartX | StartX | WaitTime | WaitMaster | MiniCount | Flag | RandomTime | RandomTime | TypeList | TypeList | TypeList | TypeList | ~ | ~ | ~ | ~ |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$2E` | `obBubble_Inhalable` | 1 | flag set when bubble is collectable (sub only) |
+| `$30` | `obBubble_StartX` | 2 | starting X-axis position (sub only) |
+| `$32` | `obBubble_WaitTime` | 1 | time until next bubble spawn (master only) |
+| `$33` | `obBubble_WaitMaster` | 1 | time between bubble spawns (master only) |
+| `$34` | `obBubble_MiniCount` | 1 | number of smaller bubbles to spawn |
+| `$35` | `obBubble_Flag` | 1 | 1 = bubbles currently spawning; +$40 = large bubble spawned; +$80 = allow large bubble |
+| `$36` | `obBubble_RandomTime` | 2 | randomised time between mini bubble spawns |
+| `$38` | `obBubble_TypeList` | 4 | address of bubble type list |

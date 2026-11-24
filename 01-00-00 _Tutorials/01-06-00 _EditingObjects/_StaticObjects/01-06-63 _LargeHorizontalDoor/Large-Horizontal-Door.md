@@ -29,6 +29,16 @@ The subtype's lower nybble dictates the ID of the switch that triggers the door.
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | StartX | StartX | StartY | StartY | PrevX | PrevX | ~ | ~ | MoveFlag | ~ | MoveDist | MoveDist | ButtonNum | ~ | ~ | ~ |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obDoorH_StartX` | 2 | starting X-axis position |
+| `$32` | `obDoorH_StartY` | 2 | starting Y-axis position |
+| `$34` | `obDoorH_PrevX` | 2 | previous X-axis position (used instead of pushing to the stack) |
+| `$38` | `obDoorH_MoveFlag` | 1 | 1 = block/door is moving |
+| `$3A` | `obDoorH_MoveDist` | 2 | distance to move |
+| `$3C` | `obDoorH_ButtonNum` | 1 | which button the block is linked to (2nd digit of subtype) |

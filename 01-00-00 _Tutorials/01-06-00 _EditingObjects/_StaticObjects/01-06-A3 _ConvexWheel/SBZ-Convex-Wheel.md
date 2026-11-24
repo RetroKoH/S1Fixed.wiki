@@ -23,6 +23,16 @@ The Convex Wheel is an object in Sonic the Hedgehog, found in Scrap Brain Zone A
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | ~ | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | ~ | ~ | Angle | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | StartY | StartY | StartX | StartX | Rotation | Rotation | RadiusInner | RadiusOuter | SonicAttached | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obDisc_StartY` | 2 | starting Y-axis position |
+| `$32` | `obDisc_StartX` | 2 | starting X-axis position |
+| `$34` | `obDisc_Rotation` | 2 | rate/direction of small circle rotation |
+| `$36` | `obDisc_RadiusInner` | 1 | distance of small circle from centre |
+| `$37` | `obDisc_RadiusOuter` | 1 | distance of Sonic from centre |
+| `$38` | `obDisc_SonicAttached` | 1 | flag set when Sonic lands on the disc |

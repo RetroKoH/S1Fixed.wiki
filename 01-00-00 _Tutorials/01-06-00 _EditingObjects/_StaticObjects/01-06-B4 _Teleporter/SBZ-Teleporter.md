@@ -22,7 +22,18 @@ The Telwporter is an object in Sonic the Hedgehog, appearing in Scrap Brain Zone
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **0x** | Render | Addr | Addr | Addr | ~ | ~ | ~ | ~ | ~ | ~ | XPos | XPos | ~ | ~ | YPos | YPos |
+| **1x** | ~ | ~ | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | ~ | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | MoveTime | MoveTime | DelayTime | ~ | ~ | ~ | TargetX | TargetX | TargetY | TargetY | PassedCoords | TotalCoords | CoordPtr | CoordPtr | CoordPtr | CoordPtr |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obTele_MoveTime` | 2 | travel time between each bend (2 bytes; only high byte is read) |
+| `$32` | `obTele_DelayTime` | 1 | time to wait before starting teleportation |
+| `$36` | `obTele_TargetX` | 2 | target X-axis position to send Sonic to |
+| `$38` | `obTele_TargetY` | 2 | target Y-axis position to send Sonic to |
+| `$3A` | `obTele_PassedCoords` | 1 | coords Sonic's already passed through, increments by 4 |
+| `$3B` | `obTele_TotalCoords` | 1 | total number of coord pairs in this set (in bytes) |
+| `$3C` | `obTele_CoordPtr` | 4 | address of coord pairs data |

@@ -23,6 +23,16 @@ The Orbinaut Badnik is an object in Sonic the Hedgehog, appearing in Labyrinth a
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | VelX | VelX | VelY | VelY | RespawnAddr | RespawnAddr | Priority | Priority | ~ | ~ | Frame | Anim | AniFrame | FrameTime |
+| **2x** | ColType | ~ | Status | DispWid | Routine | ~ | Angle | ~ | Subtype | ~ | OrbDist | ~ | ~ | ~ | OrbTimer | ~ |
+| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | Direction | ObjCount | ChildObjs | ChildObjs | ChildObjs | ChildObjs | ~ | ~ | Parent | Parent |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$2A` | `obOrb_OrbDist` | 1 | distance of child orbs |
+| `$2E` | `obOrb_OrbTimer` | 1 | frame timer for child orbs |
+| `$36` | `obOrb_Direction` | 1 | direction orbs rotate: 1 = clockwise; -1 = anticlockwise |
+| `$37` | `obOrb_ObjCount` | 1 | number of child objects |
+| `$38` | `obOrb_ChildObjs` | 4 | object RAM indices of child objects (4 bytes - 1 byte per ball) |
+| `$3E` | `obOrb_Parent` | 2 | address of parent object |

@@ -29,6 +29,17 @@ The Staircase is an object in Sonic the Hedgehog, found in Star Light Zone. It i
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | ~ | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | StartX | StartX | StartY | StartY | WaitTime | WaitTime | Flag | ChildID | YDistList | YDistList | YDistList | YDistList | ~ | ~ | Parent | Parent |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obStair_StartX` | 2 | starting X-axis position |
+| `$32` | `obStair_StartY` | 2 | starting Y-axis position |
+| `$34` | `obStair_WaitTime` | 2 | time delay for stairs to move |
+| `$36` | `obStair_Flag` | 1 | 1 = stood on; $80+ = hit from below |
+| `$37` | `obStair_ChildID` | 1 | which child the current object is; $38-$3B |
+| `$38` | `obStair_YDistList` | 4 | distance moved by each child object |
+| `$3E` | `obStair_Parent` | 2 | address of parent object |

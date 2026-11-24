@@ -13,6 +13,14 @@ Here is every "new" object in S1Fixed. Objects are considered "new" if they meet
 * 29 [GHZ Tunnel Door](./Unused-Tunnel-Door)
 * 4F [Splats Badnik](./Splats-Badnik)
 
+# Unused Objects
+* 14 [GHZ Wrecking Ball](./Wrecking-Ball)
+* 19 [GHZ Giant Ball](./GHZ-Giant-Ball)
+* 1D [GHZ "Magic" Switch](./Unused-Magic-Switch)
+* 29 [GHZ Tunnel Door](./Unused-Tunnel-Door)
+* 45 [MZ Sideways Stompers](./MZ-Sideways-Stompers)
+* 4F [Splats Badnik](./Splats-Badnik)
+
 # Split Objects
 * 14 [GHZ Wrecking Ball](./Wrecking-Ball) (Split from Obj15)
 * 2E [MZ Sinking Platform](./MZ-Sinking-Grassy-Platform) (Split from Obj2F)
@@ -25,11 +33,3 @@ Here is every "new" object in S1Fixed. Objects are considered "new" if they meet
 * 73 [SBZ Trapdoor](./SBZ-Trapdoor) (Split from Obj69)
 * 7A [SBZ Sliding Metal Bar](./SBZ-Sliding-Metal-Bar) (Split from Obj6B)
 * 7F [SBZ3 Large Sliding Platform](./SBZ3-Large-Sliding-Platform) (Split from Obj6B)
-
-# Unused Objects
-* 14 [GHZ Wrecking Ball](./Wrecking-Ball)
-* 19 [GHZ Giant Ball](./GHZ-Giant-Ball)
-* 1D [GHZ "Magic" Switch](./Unused-Magic-Switch)
-* 29 [GHZ Tunnel Door](./Unused-Tunnel-Door)
-* 45 [MZ Sideways Stompers](./MZ-Sideways-Stompers)
-* 4F [Splats Badnik](./Splats-Badnik)

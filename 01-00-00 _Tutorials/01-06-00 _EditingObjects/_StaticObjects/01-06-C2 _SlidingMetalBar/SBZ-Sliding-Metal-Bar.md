@@ -32,6 +32,17 @@ This was once a subtype of the SBZ Stomper object in Sonic 1, along with SBZ3's 
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | StartX | StartX | StartY | StartY | WaitTime | ButtonFlag | DistMoved | DistMoved | DistToMove | DistToMove | ButtonNum | ~ | ~ | ~ | ~ | ~ |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obMBar_StartX` | 2 | starting X-axis position |
+| `$32` | `obMBar_StartY` | 2 | starting Y-axis position |
+| `$34` | `obMBar_WaitTime` | 1 | time until next action |
+| `$35` | `obMBar_ButtonFlag` | 1 | flag set when associated button is pressed |
+| `$36` | `obMBar_DistMoved` | 2 | distance moved |
+| `$38` | `obMBar_DistToMove` | 2 | distance to move |
+| `$3A` | `obMBar_ButtonNum` | 1 | button number associated with door |

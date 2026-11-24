@@ -38,6 +38,15 @@ The solidity for this object is dependent on its subtype.
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | VelX | VelX | VelY | VelY | RespawnAddr | RespawnAddr | Priority | Priority | Height | Width | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | Routine | 2ndRout | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | LavaSpeed | LavaSpeed | LavaFlag | ~ | StartX | StartX | StartY | StartY | PrevX | PrevX | ~ | ~ | ~ | ~ | ~ | ~ |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obPushB_LavaSpeed` | 2 | x axis speed when block is on lava |
+| `$32` | `obPushB_LavaFlag` | 1 | 1 = block is on lava |
+| `$34` | `obPushB_StartX` | 2 | starting X-axis position |
+| `$36` | `obPushB_StartY` | 2 | starting Y-axis position |
+| `$38` | `obPushB_PrevX` | 2 | previous X-axis position (used instead of pushing to the stack) |

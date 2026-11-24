@@ -31,6 +31,17 @@ This object has subtypes.
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | StartY | StartY | DistY | DistY | MoveMode | JumpInit | SinkDist | SinkDist | SinkDelay | ~ | ~ | ~ | ~ | ~ | Parent | Parent |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$30` | `obGlass_StartY` | 2 | starting Y-axis position |
+| `$32` | `obGlass_DistY` | 2 | distance block moves when switch is pressed |
+| `$34` | `obGlass_MoveMode` | 1 | 1 when block moves after switch is pressed |
+| `$35` | `obGlass_JumpInit` | 1 | 1 when block has been jumped on at least once |
+| `$36` | `obGlass_SinkDist` | 2 | distance to make block sink when jumped on (unused type 3 block) |
+| `$38` | `obGlass_SinkDelay` | 1 | time to delay block sinking |
+| `$3E` | `obGlass_Parent` | 2 | RAM address of parent object |

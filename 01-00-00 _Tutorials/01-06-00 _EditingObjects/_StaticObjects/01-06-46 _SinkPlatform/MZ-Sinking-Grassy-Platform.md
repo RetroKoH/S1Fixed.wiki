@@ -31,6 +31,15 @@ This object has no subtypes.
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | ~ | ~ | Priority | Priority | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
-| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | StartX | StartX | StartY | StartY | ~ | ~ |
+| **3x** | ~ | ~ | ~ | ~ | SinkPixels | BurnFlag | Children | Children | Children | Children | Children | Children | Children | Children | ~ | ~ |
+
+## Exclusive OSTs
+| Offset | Symbol | Bytes | Purpose |
+| -- | -- | --: | -- |
+| `$2A` | `obSGrass_StartX` | 2 | starting X-axis position |
+| `$2C` | `obSGrass_StartY` | 2 | starting Y-axis position |
+| `$34` | `obSGrass_SinkPixels` | 1 | pixels the platform has sunk when stood on |
+| `$35` | `obSGrass_BurnFlag` | 1 | 0 = not burning; 1 = burning |
+| `$36` | `obSGrass_Children` | 8 | OST indices of child objects |
