@@ -59,11 +59,11 @@ This is a list of non-universal objects that appear in Marble Zone.
 * 55 [Basaran Badnik](./Basaran-Badnik)
 * 78 [Caterkiller Badnik](./Caterkiller-Badnik)
 
-The Lava Tag object was used in this zone, and has since been removed in favor of a hazard tile system.
+The [Lava Tag](./Lava-Tag) object was used in this zone, and has since been removed in favor of a hazard tile system.
 
 # Spring Yard Zone Objects
 This is a list of non-universal objects that appear in Spring Yard Zone.
-* 12 Siren Light (To be converted to Obj $1C)
+* 12 [Siren Light](./SYZ-Light) (To be converted to Obj $1C)
 * 18 [Platforms](./Platforms)
 * 1F [Crabmeat Badnik](./Crabmeat-Badnik)
 * 22 [Buzz Bomber Badnik](./Buzz-Bomber-Badnik)
