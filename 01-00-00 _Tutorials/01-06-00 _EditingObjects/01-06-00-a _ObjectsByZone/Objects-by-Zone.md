@@ -42,40 +42,40 @@ This is a list of non-universal objects that appear in Marble Zone.
 * 13 [Fireball Maker](./Fireball-Maker)
 * 15 [Swinging Platforms](./Swinging-Platforms)
 * 22 [Buzz Bomber Badnik](./Buzz-Bomber-Badnik)
-* 2E [MZ Sinking Grassy Platform](./MZ-Sinking-Grassy-Platform)
-* 2F [MZ Large Grassy Platforms](./MZ-Large-Grassy-Platforms)
-* 30 [MZ Green Glass Blocks](./MZ-Green-Glass-Blocks)
+* 2E [Sinking Grassy Platform](./MZ-Sinking-Grassy-Platform)
+* 2F [Large Grassy Platforms](./MZ-Large-Grassy-Platforms)
+* 30 [Green Glass Blocks](./MZ-Green-Glass-Blocks)
 * 31 [Chained Stompers](./Chained-Stompers)
 * 32 [Button](./Button)
 * 33 [Pushable Blocks](./Pushable-Blocks)
-* 45 [MZ Sideways Stompers](./MZ-Sideways-Stompers) (Unused)
-* 46 Purple Bricks
-* 4C Lava Geyser/Falls Maker
-* 4E Wall of Lava
-* 50 Yadrin Badnik (Unused)
-* 51 Smashable Block
-* 52 Moving Platform Blocks
-* 53 Collapsing Floor
-* 55 Basaran Badnik
-* 78 Caterkiller Badnik
+* 45 [Sideways Stompers](./MZ-Sideways-Stompers) (Unused)
+* 46 [Purple Bricks](./MZ-Bricks)
+* 4C [Lavafall/Geyser Spawner](./MZ-Lava-Spawner)
+* 4E [Wall of Lava](./MZ-Wall-of-Lava)
+* 50 [Yadrin Badnik](./Yadrin-badnik) (Unused)
+* 51 [Smashable Green Block](./Smashable-Green-Block)
+* 52 [Moving Platform Blocks](./Moving-Blocks)
+* 53 [Collapsing Floor](./Collapsing-Floors)
+* 55 [Basaran Badnik](./Basaran-Badnik)
+* 78 [Caterkiller Badnik](./Caterkiller-Badnik)
 
 The Lava Tag object was used in this zone, and has since been removed in favor of a hazard tile system.
 
 # Spring Yard Zone Objects
 This is a list of non-universal objects that appear in Spring Yard Zone.
-* 12 Siren Light
-* 18 Platforms
-* 1F Crabmeat Badnik
-* 22 Buzz Bomber Badnik
-* 32 Button
-* 43 Roller Badnik
-* 47 Bumper
-* 4D Spikebar
-* 4F Splats Badnik (Unused)
-* 50 Yadrin Badnik
-* 56 Floating Solid Blocks
-* 58 Big Spiked Ball
-* 78 Caterkiller Badnik (Intended?)
+* 12 Siren Light (To be converted to Obj $1C)
+* 18 [Platforms](./Platforms)
+* 1F [Crabmeat Badnik](./Crabmeat-Badnik)
+* 22 [Buzz Bomber Badnik](./Buzz-Bomber-Badnik)
+* 32 [Button](./Button)
+* 43 [Roller Badnik](./Roller-Badnik)
+* 47 [Bumper](./SYZ-Bumper)
+* 4D [Spikebar](./SYZ-Spikebar)
+* 4F [Splats Badnik](./Splats-Badnik) (Unused)
+* 50 [Yadrin Badnik](./Yadrin-badnik)
+* 56 [Floating Solid Blocks](./SYZ-Floating-Blocks)
+* 58 [Big Spiked Ball](./SYZ-Big-Spiked-Ball)
+* 78 [Caterkiller Badnik](./Caterkiller-Badnik) (Unused)
 
 # Labyrinth Zone Objects
 This is a list of non-universal objects that appear in Labyrinth Zone.
@@ -85,7 +85,7 @@ This is a list of non-universal objects that appear in Labyrinth Zone.
 * 1C Scenery (Conveyor Wheel)
 * 2C Jaws Badnik
 * 2D Burrobot Badnik
-* 32 Button
+* 32 [Button](./Button)
 * 33 Pushable Blocks (Unused?)
 * 3D Vertical Door
 * 3F Large Horizontal Door
@@ -124,7 +124,7 @@ This is a list of non-universal objects that appear in Spring Yard Zone.
 * 15 Swinging Spikeball
 * 1E Ball Hog Badnik
 * 2A Automatic Door
-* 32 Button
+* 32 [Button](./Button)
 * 52 Moving Platform Blocks (Unused?)
 * 53 Collapsing Floor
 * 5F Bomb Badnik
@@ -142,5 +142,5 @@ This is a list of non-universal objects that appear in Spring Yard Zone.
 * 70 Girder Block
 * 72 Teleporter
 * 73 Trapdoor
-* 78 Caterkiller Badnik
+* 78 [Caterkiller Badnik](./Caterkiller-Badnik)
 * 7A Metal Sliding Bar
