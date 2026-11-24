@@ -17,12 +17,12 @@ Objects that can properly appear in any zone (without any modifications), and ap
 
 # Green Hill Zone Objects
 This is a list of non-universal objects that appear in Green Hill Zone.
-* 11 Bridge
-* 14 Swinging Ball (Unused)
-* 15 Swinging Platform
-* 17 Spiked Pole Helix
-* 18 Platforms
-* 19 Giant Ball (Unused)
+* 11 [Bridge](./GHZ-Bridge)
+* 14 [Wrecking Ball](./Wrecking-Ball) (Unused)
+* 15 [Swinging Platforms](./Swinging-Platforms)
+* 17 [Spiked Log Helix](./Spiked-Log-Helix)
+* 18 [Platforms](./Platforms)
+* 19 [Giant Ball](./GHZ-Giant-Ball) (Unused)
 * 1A Collapsing Ledge
 * 1C Scenery (Bridge Stump)
 * 1D "Magic" Switch (Unused)
