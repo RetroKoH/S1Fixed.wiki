@@ -2,18 +2,18 @@ Here are all of the static objects in S1Fixed, categorized by the zone(s) they a
 
 # Universal Static Objects
 Objects that can properly appear in any zone (without any modifications), and appear in more than 3 zones in the base game, are referred to as "Universal Static Objects".
-* 03 Path Swapper
-* 04 Auto Roll Tag
-* 0D Signpost
-* 26 Monitor
-* 28 Animals
-* 36 Spikes
-* 3E Prison Capsule
-* 41 Springs
-* 4B Giant Ring
-* 71 Invisible Solid Block
-* 79 Lamppost
-* 7D Hidden Bonus Flags
+* 03 [Path Swapper](./Path-Swapper)
+* 04 [Auto Roll Tag](./Auto-Roll-Tag)
+* 0D [Signpost](./Signpost)
+* 26 [Monitor](./Monitor)
+* 28 [Animals](./Animals)
+* 36 [Spikes](./Spikes)
+* 3E [Prison Capsule](./Prison-Capsule)
+* 41 [Springs](./Springs)
+* 4B [Giant Ring](./Giant-Ring)
+* 71 [Invisible Solid Barrier](./Invisible-Solid-Barrier)
+* 79 [Lamppost](./Lamppost)
+* 7D [Hidden Bonus Flags](./Hidden-Bonus-Flags)
 
 # Green Hill Zone Objects
 This is a list of non-universal objects that appear in Green Hill Zone.
