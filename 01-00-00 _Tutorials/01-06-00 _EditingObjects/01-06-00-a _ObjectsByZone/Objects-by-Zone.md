@@ -24,7 +24,7 @@ This is a list of non-universal objects that appear in Green Hill Zone.
 * 18 [Platforms](./Platforms)
 * 19 [Giant Ball](./GHZ-Giant-Ball) (Unused)
 * 1A [Collapsing Ledge](./Collapsing-Ledge)
-* 1C [Scenery](./Scenery) (Bridge Stump)
+* 1C [Bridge Stump](./Scenery)
 * 1D ["Magic Switch"](./Unused-Magic-Switch) (Unused)
 * 1F [Crabmeat Badnik](./Crabmeat-Badnik)
 * 22 [Buzz Bomber Badnik](./Buzz-Bomber-Badnik)
@@ -40,14 +40,14 @@ This is a list of non-universal objects that appear in Green Hill Zone.
 # Marble Zone Objects
 This is a list of non-universal objects that appear in Marble Zone.
 * 13 [Fireball Maker](./Fireball-Maker)
-* 15 [Swinging Platforms](./Swinging-Platforms)
+* 15 [Swinging Platform](./Swinging-Platforms)
 * 22 [Buzz Bomber Badnik](./Buzz-Bomber-Badnik)
 * 2E [Sinking Grassy Platform](./MZ-Sinking-Grassy-Platform)
 * 2F [Large Grassy Platforms](./MZ-Large-Grassy-Platforms)
 * 30 [Green Glass Blocks](./MZ-Green-Glass-Blocks)
 * 31 [Chained Stompers](./Chained-Stompers)
 * 32 [Button](./Button)
-* 33 [Pushable Blocks](./Pushable-Blocks)
+* 33 [Pushable Block](./Pushable-Blocks)
 * 45 [Sideways Stompers](./MZ-Sideways-Stompers) (Unused)
 * 46 [Purple Bricks](./MZ-Bricks)
 * 4C [Lavafall/Geyser Spawner](./MZ-Lava-Spawner)
@@ -79,56 +79,56 @@ This is a list of non-universal objects that appear in Spring Yard Zone.
 
 # Labyrinth Zone Objects
 This is a list of non-universal objects that appear in Labyrinth Zone.
-* 0B Breakable Pole
-* 0C Flapping Door
-* 16 Harpoon
-* 1C Scenery (Conveyor Wheel)
-* 2C Jaws Badnik
-* 2D Burrobot Badnik
+* 0B [Breakable Pole](./LZ-Breakable-Pole)
+* 0C [Flapping Door](./LZ-Flapping-Door)
+* 16 [Harpoon][(./LZ-Harpoon)
+* 1C [Conveyor Wheel](./Scenery)
+* 2C [Jaws Badnik](./Jaws-Badnik)
+* 2D [Burrobot Badnik](./Burrobot-Badnik)
 * 32 [Button](./Button)
-* 33 Pushable Blocks (Unused?)
-* 3D Vertical Door
-* 3F Large Horizontal Door
-* 48 Rising Platform
-* 49 Waterfall Sound
-* 4A Cork
-* 52 Moving Platform Blocks
-* 57 Chained Spikeball
-* 60 Orbinaut Badnik
-* 61 Solid Blocks
-* 62 Gargoyle
-* 63 Conveyor Platform
-* 64 Bubbler
-* 65 Waterfall
-* 7F SBZ3 Sliding Platform
+* 33 [Pushable Blocks](./Pushable-Blocks) (Unused?)
+* 3D [Vertical Door](./Vertical-Door)
+* 3F [Large Horizontal Door](./Large-Horizontal-Door)
+* 48 [Rising Platform](./LZ-Rising-Platform)
+* 49 [Waterfall Sound](./Waterfall-Sound)
+* 4A [Cork](./LZ-Cork)
+* 52 [Moving Platform Blocks](./Moving-Blocks)
+* 57 [Chained Spikeball](./Spiked-Ball-and-Chain)
+* 60 [Orbinaut Badnik](./Orbinaut-Badnik)
+* 61 [Solid Blocks](./LZ-Blocks)
+* 62 [Gargoyle](./LZ-Gargoyle)
+* 63 [Conveyor Platforms](./LZ-Conveyor-Platforms)
+* 64 [Bubbler](./Bubbler)
+* 65 [Waterfall](./LZ-Waterfalls)
+* 7F [SBZ3 Sliding Platform](./SBZ3-Large-Sliding-Platform)
 
 # Star Light Zone Objects
 This is a list of non-universal objects that appear in Star Light Zone.
-* 13 Fireball Maker
-* 15 Swinging Spiked Platform
-* 18 Platforms
-* 1C Scenery (Cannon)
-* 3C Smashable Wall
-* 53 Collapsing Floor
-* 59 Elevators
-* 5A Circling Platforms
-* 5B Staircase
-* 5C Rotating Staircase
-* 5D Fan
-* 5E Seesaw
-* 5F Bomb Badnik
-* 60 Orbinaut Badnik
+* 13 [Fireball Maker](./Fireball-Maker)
+* 15 [Swinging Spiked Platform](./Swinging-Platforms)
+* 18 [Platforms](./Platforms)
+* 1C [Cannon](./Scenery)
+* 3C [Smashable Wall](./Smashable-Wall)
+* 53 [Collapsing Floor](./Collapsing-Floors)
+* 59 [Elevator](./SLZ-Elevator)
+* 5A [Circular Platforms](./SLZ-Circular-Platforms)
+* 5B [Staircase Blocks](./SLZ-Staircase-Blocks)
+* 5C [Rotating Staircase](./SLZ-Rotating-Staircase)
+* 5D [Fan](./SLZ-Fan)
+* 5E [Seesaw](./SLZ-Seesaw)
+* 5F [Bomb Badnik](./Bomb-Badnik)
+* 60 [Orbinaut Badnik](./Orbinaut-Badnik)
 
 # Scrap Brain Zone Objects
 This is a list of non-universal objects that appear in Spring Yard Zone.
-* 15 Swinging Spikeball
+* 15 [Swinging Spikeball](./Swinging-Platforms)
 * 1E Ball Hog Badnik
 * 2A Automatic Door
 * 32 [Button](./Button)
-* 52 Moving Platform Blocks (Unused?)
-* 53 Collapsing Floor
+* 52 [Moving Platform Blocks](./Moving-Blocks) (Unused?)
+* 53 [Collapsing Floor](./Collapsing-Floors)
 * 5F Bomb Badnik
-* 60 Orbinaut Badnik (intended?)
+* 60 [Orbinaut Badnik](./Orbinaut-Badnik) (Unused)
 * 66 Rotating Junction
 * 67 Convex Wheel
 * 68 Conveyor Belt
