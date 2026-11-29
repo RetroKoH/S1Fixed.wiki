@@ -225,6 +225,17 @@ These objects do not have an index number, due to not being loaded in by the Obj
 
 # Object Status Table (Object RAM)
 Every object in RAM in stock Sonic 1 (and S1Fixed) consists of $40 (64) bytes of data. Each byte serves a different purpose as it relates to how the object functions in the game. Some of the bytes' purposes are identical across all objects, while others are not. Many objects also have a slew of "scratch RAM" that you can make use of to add greater functionality to them.
+
+## Standard OST Table
+Here is a visualization of a typical OST table. Variables in **BOLD CAPS** are universal, and are used or reserved by ALL objects. Other named variables are used by most, but not all, objects. Everything marked ~ is considered "scratch RAM", free for use by each object.
+
+|    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **0x** | **RENDER** | **ADDR** | **ADDR** | **ADDR** | **GFX** | **GFX** | **MAP** | **MAP** | **MAP** | **MAP** | **XPOS** | **XPOS** | **XSUB** | **XSUB** | **YPOS** | **YPOS** |
+| **1x** | **YSUB** | **YSUB** | VelX | VelX | VelY | VelY | RespawnAddr | RespawnAddr | **PRIORITY** | **PRIORITY** | Height | Width | **FRAME** | Anim | AniFrame | TimeFrame |
+| **2x** | ColType | ColProp | Status | **DISPWID** | Routine | 2ndRout | Angle | ShieldProp | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **3x** | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | Parent | Parent |
+
 ## Universal OST Bytes
 These OST bytes serve the same purpose across every object in the game, and shouldn't be used outside of their intended purpose. Doing so can cause significant issues.
 
@@ -284,13 +295,13 @@ These two bytes are the fraction, or subpixel, portion of the object's current y
 </details>
 
 <details>
-<summary><b>$1A-1B - obPriority</b></summary>
+<summary><b>$18-19 - obPriority</b></summary>
 _This OST is only one byte in stock Sonic 1, but has been extended to 2 bytes in S1Fixed._  
 This byte is used by **DisplaySprite** to determine the drawing priority level of the object's sprite. The priority value is a two-byte pointer that directs to the priority bracket in `v_spritequeue`.
 </details>
 
 <details>
-<summary><b>$1A - obFrame</b></summary>
+<summary><b>$1C - obFrame</b></summary>
 The current sprite mapping frame being displayed.
 </details>
 
@@ -304,12 +315,12 @@ This OST byte signifies the intended width of the object's sprite. It is used in
 These OST bytes serve the same purpose with most objects, including Sonic. In some cases, they can be repurposed, but this usually shouldn't be done unless you know what you are doing.
 
 <details>
-<summary><b>$10-11 - obVelX</b></summary>
+<summary><b>$12-13 - obVelX</b></summary>
 These two bytes are used by the subroutines **SpeedToPos** or **ObjectFall** (or other similar subroutines) to adjust the object's x-position smoothly, giving it a sense of horizontal "motion".
 </details>
 
 <details>
-<summary><b>$12-13 - obVelY</b></summary>
+<summary><b>$14-15 - obVelY</b></summary>
 These two bytes are used by the subroutines **SpeedToPos** or **ObjectFall** (or other similar subroutines) to adjust the object's y-position smoothly, giving it a sense of vertical "motion". In **ObjectFall**, this value gets increased gradually as a means to emulate gravity.
 </details>
 
@@ -320,12 +331,12 @@ This OST variable serves the same purpose as it does in stock Sonic 1, but its e
 </details>
 
 <details>
-<summary><b>$18 - obHeight</b></summary>
+<summary><b>$1A - obHeight</b></summary>
 This byte determines the object's vertical radius, used primarily for terrain collision. Despite its name, it only determines half of the object's collision height. To be more accurate, it determines the length of the object's vertical collision detection sensor line.
 </details>
 
 <details>
-<summary><b>$19 - obWidth</b></summary>
+<summary><b>$1B - obWidth</b></summary>
 This byte determines the object's horizontal radius, used primarily for terrain collision. Despite its name, it only determines half of the object's collision width. To be more accurate, it determines the length of the object's horizontal collision detection sensor line.
 </details>
 
@@ -385,6 +396,11 @@ This OST byte is an additional collision-based property. The most common use of 
 <details>
 <summary><b>$25 - ob2ndRout</b></summary>
 This byte is used by some objects as a secondary routine counter. It works exactly like obRoutine, and is always set to an even value.
+</details>
+
+<details>
+<summary><b>$27 - obShieldProp</b></summary>
+This byte is used by some objects for shield property flags. It determines how they interact with Sonic if/when he has elemental shields.
 </details>
 
 <details>
