@@ -26,14 +26,14 @@ This object has subtypes that determine its length.
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
 | **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | ~ | ~ | Frame | ~ | ~ | ~ |
-| **2x** | ColType | ~ | Status | DispWid | ~ | ~ | Angle | ~ | Subtype | ObjCount | ChildObjs | ChildObjs | ChildObjs | ChildObjs | ChildObjs | ChildObjs |
-| **3x** | ChildObjs | ChildObjs | ~ | ~ | ~ | ~ | Angle | Angle | CenterX | CenterX | CenterY | CenterY | Radius | ~ | Speed | Speed |
+| **2x** | ColType | ~ | Status | DispWid | ~ | ~ | Angle | ~ | Subtype | ~ | ~ | ~ | ObjCount | ChildObjs | ChildObjs | ChildObjs |
+| **3x** | ChildObjs | ChildObjs | ChildObjs | ChildObjs | ChildObjs | ~ | BarAngle | BarAngle | CenterX | CenterX | CenterY | CenterY | Radius | ~ | Speed | Speed |
 
 ## Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
 | -- | -- | --: | -- |
-| `$29` | `obSBar_ObjCount` | 1 | number of child objects |
-| `$2A` | `obSBar_ChildObjs` | 8 | object RAM indices of child objects and parent |
+| `$2C` | `obSBar_ObjCount` | 1 | number of child objects |
+| `$2D` | `obSBar_ChildObjs` | 8 | object RAM indices of child objects and parent |
 | `$36` | `obSBar_Angle` | 2 | precise rotation angle |
 | `$38` | `obSBar_CenterX` | 2 | center X-axis position |
 | `$3A` | `obSBar_CenterY` | 2 | center Y-axis position |
