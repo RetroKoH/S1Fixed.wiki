@@ -38,8 +38,8 @@ This object has no subtypes.
 ## Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
 | -- | -- | --: | -- |
-| `$2A` | `obSGrass_StartX` | 2 | starting X-axis position |
-| `$2C` | `obSGrass_StartY` | 2 | starting Y-axis position |
+| `$2C` | `obSGrass_StartX` | 2 | starting X-axis position |
+| `$2E` | `obSGrass_StartY` | 2 | starting Y-axis position |
 | `$34` | `obSGrass_SinkPixels` | 1 | pixels the platform has sunk when stood on |
 | `$35` | `obSGrass_BurnFlag` | 1 | 0 = not burning; 1 = burning |
 | `$36` | `obSGrass_Children` | 8 | OST indices of child objects |
