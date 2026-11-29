@@ -32,7 +32,7 @@ This object has no subtypes.
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
 | **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
-| **2x** | ~ | ~ | Status | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | StartX | StartX | StartY | StartY | ~ | ~ |
+| **2x** | ~ | ~ | Status | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | StartX | StartX | StartY | StartY |
 | **3x** | ~ | ~ | ~ | ~ | SinkPixels | BurnFlag | Children | Children | Children | Children | Children | Children | Children | Children | ~ | ~ |
 
 ## Exclusive OSTs
