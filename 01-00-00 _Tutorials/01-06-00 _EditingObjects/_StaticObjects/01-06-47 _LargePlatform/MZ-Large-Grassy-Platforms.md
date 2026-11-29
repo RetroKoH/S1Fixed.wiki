@@ -47,6 +47,6 @@ This variant runs unique subroutines for solidity instead of the standard **Soli
 ## Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
 | -- | -- | --: | -- |
-| `$2A` | `obLGrass_StartX` | 2 | starting X-axis position |
-| `$2C` | `obLGrass_StartY` | 2 | starting Y-axis position |
+| `$2C` | `obLGrass_StartX` | 2 | starting X-axis position |
+| `$2E` | `obLGrass_StartY` | 2 | starting Y-axis position |
 | `$30` | `obLGrass_ColPtr` | 4 | pointer to collision data |
