@@ -24,9 +24,9 @@ This object's subtype dictates how long Sonic can hold onto it before it snaps.
 The formula is `subtype*60`.
 
 # Collision
-* **Width:** 8px
 * **Height:** 64px
-
+* **Width:** 8px
+* **Collision Type:** Routine Increment
 Collision with this object's hitbox will advance the object's routine counter.
 
 # Object Status Table
@@ -34,7 +34,7 @@ Collision with this object's hitbox will advance the object's routine counter.
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
 | **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | ~ | ~ | Frame | ~ | ~ | ~ |
-| **2x** | ColType | ~ | ~ | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **2x** | ColHeight | ColWidth | ~ | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ColType | ~ | ~ | ~ | ~ | ~ |
 | **3x** | GrabTime | GrabTime | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
 ## Exclusive OSTs
