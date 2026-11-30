@@ -33,12 +33,25 @@ The width for this object is dependent on its zone's variant.
 
 **Note:** The Scrap Brain variant is not a platform, and thus does not have solidity.
 
+# Collision
+### SLZ Platform
+* **Height:** 8px (Doesn't cover the object's full height)
+* **Width:** 32px
+* **Collision Type:** Harmful  
+Collision with this object's hitbox will trigger Sonic's Hurt routine.
+
+### SBZ Swinging Spikeball
+* **Height:** 16px
+* **Width:** 16px
+* **Collision Type:** Harmful  
+Collision with this object's hitbox will trigger Sonic's Hurt routine.
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
 | **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
-| **2x** | ColType | ~ | Status | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **2x** | ColHeight | ColWidth | Status | DispWid | Routine | ~ | ~ | ~ | Subtype | ~ | ColType | ~ | ~ | ~ | ~ | ~ |
 | **3x** | StartX | StartX | StartY | StartY | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | Chain | Chain |
 
 ## Exclusive OSTs
