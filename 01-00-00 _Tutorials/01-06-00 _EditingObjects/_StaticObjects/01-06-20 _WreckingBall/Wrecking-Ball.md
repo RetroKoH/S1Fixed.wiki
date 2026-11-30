@@ -22,12 +22,18 @@ The Wrecking Ball is an object in Sonic the Hedgehog, appearing in Green Hill Zo
 This object's subtype follows the following bit format: `%00000LLL`.
 * 0LLL - Number of chain links (0-7, will be expanded to 15).
 
+# Collision
+* **Height:** 20px
+* **Width:** 20px
+* **Collision Type:** Harmful  
+Collision with this object's hitbox will trigger Sonic's Hurt routine.
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
 | **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
-| **2x** | ColType | ~ | ~ | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
+| **2x** | ColHeight | ColWidth | ~ | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ColType | ~ | ~ | ~ | ~ | ~ |
 | **3x** | StartX | StartX | StartY | StartY | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | Chain | Chain |
 
 ## Exclusive OSTs
