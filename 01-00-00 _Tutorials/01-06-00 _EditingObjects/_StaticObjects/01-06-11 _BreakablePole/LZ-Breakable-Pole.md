@@ -26,7 +26,7 @@ The formula is `subtype*60`.
 # Collision
 * **Height:** 64px
 * **Width:** 8px
-* **Collision Type:** Routine Increment
+* **Collision Type:** Routine Increment  
 Collision with this object's hitbox will advance the object's routine counter.
 
 # Object Status Table
