@@ -25,7 +25,7 @@ The Caterkiller Badnik is an object in Sonic the Hedgehog, appearing in Marble a
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
 | **1x** | YPos | YPos | VelX | VelX | VelY/Inertia | VelY/Inertia | RespawnAddr | RespawnAddr | Priority | Priority | Height | Width | Frame | ~ | ~ | ~ |
-| **2x** | ColType | ~ | Status | DispWid | Routine | 2ndRout | Angle | ~ | ~ | ~ | WaitTime | ~ | FloorMap | FloorMap | FloorMap | FloorMap |
+| **2x** | ColHeight | ColWidth | Status | DispWid | Routine | 2ndRout | Angle | ~ | ColType | ~ | WaitTime | ~ | FloorMap | FloorMap | FloorMap | FloorMap |
 | **3x** | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | SegmentPos | Mode | Parent | Parent |
 
 ## Exclusive OSTs
