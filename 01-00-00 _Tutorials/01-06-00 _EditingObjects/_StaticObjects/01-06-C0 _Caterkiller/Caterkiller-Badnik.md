@@ -25,14 +25,14 @@ The Caterkiller Badnik is an object in Sonic the Hedgehog, appearing in Marble a
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
 | **1x** | YPos | YPos | VelX | VelX | VelY/Inertia | VelY/Inertia | RespawnAddr | RespawnAddr | Priority | Priority | Height | Width | Frame | ~ | ~ | ~ |
-| **2x** | ColHeight | ColWidth | Status | DispWid | Routine | 2ndRout | Angle | ~ | ColType | ~ | WaitTime | ~ | FloorMap | FloorMap | FloorMap | FloorMap |
+| **2x** | ColHeight | ColWidth | Status | DispWid | Routine | 2ndRout | Angle | ~ | ~ | WaitTime | ColType | ~ | FloorMap | FloorMap | FloorMap | FloorMap |
 | **3x** | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | FloorMap | SegmentPos | Mode | Parent | Parent |
 
 ## Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
 | -- | -- | --: | -- |
 | `$14` | `obCat_Inertia` | 2 | formerly obInertia. Needed to change after shifting SSTs for the Priority Manager. |
-| `$2A` | `obCat_WaitTime` | 1 | time to wait between actions |
+| `$29` | `obCat_WaitTime` | 1 | time to wait between actions |
 | `$2C` | `obCat_FloorMap` | 16 | height map of floor beneath caterkiller (16 bytes) |
 | `$3C` | `obCat_SegmentPos` | 1 | segment position - starts as 0/4/8/$A, increments as it moves |
 | `$3D` | `obCat_Mode` | 1 | bit 4 (+$10) = mouth is open/segment moving up; bit 7 (+$80) = update animation |
