@@ -17,8 +17,13 @@ The Caterkiller Badnik is an object in Sonic the Hedgehog, appearing in Marble a
 </ul>
 </details>
 
-# Subtypes
-...
+# Collision
+* **Height:** 8px
+* **Width:** 8px
+* **Collision Type (Head):** Enemy  
+Collision with this object's hitbox will destroy it if Sonic is spinning or invincible, and hurt Sonic otherwise.  
+* **Collision Type (Body):** Special  
+This object has unique collision properties. Collision with it will hurt Sonic (if Sonic can be hurt), and will then send all parts of the Caterkiller bouncing in various directions.
 
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
