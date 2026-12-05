@@ -20,6 +20,13 @@ The Buzz Bomber Badnik is an object in Sonic the Hedgehog, appearing in Green Hi
 # Subtypes
 This object has no subtypes.
 
+# Collision
+* **Height:** 12px
+* **Width:** 24px
+* **Collision Type:** Enemy  
+Collision with this object's hitbox will destroy the object if Sonic is rolling, and will hurt Sonic otherwise.  
+
+
 # Object Status Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
