@@ -47,7 +47,7 @@ Jaws uses (or reserves) **42** of its 64 allotted OST bytes.
 | **2x** | `obColHeight` | `obColWidth` | `obStatus` | `obDispWid` | `obRoutine` | ~ | ~ | ~ | ~ | ~ | `obColType` | `obColProp`* | ~ | ~ | ~ | ~ |
 | **3x** | `obBurro_TurnTime` | `obBurro_TurnTime` | `obBurro_FloorDetect` | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
-* (*) `obColProp` is reserved due to its collision type, but is left as $00 and is never used.
+* (*) `obColProp` is reserved due to its collision type, but is left as `$00` and is never used.
 
 ### Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
