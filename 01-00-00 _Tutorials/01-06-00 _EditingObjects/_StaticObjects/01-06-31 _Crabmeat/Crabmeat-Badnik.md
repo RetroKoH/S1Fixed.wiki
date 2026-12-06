@@ -3,7 +3,7 @@
 
 <img width="320" height="240" alt="S1Fixed_014" src="https://github.com/user-attachments/assets/b85d89c1-c5e6-4cfd-93fc-72aa143f3fcf" />
 
-The Crabmeat Badnik is an object in Sonic the Hedgehog, appearing in Green Hill Zone and Spring Yard Zone.
+The Crabmeat Badnik is an object in Sonic the Hedgehog, appearing in Green Hill and Spring Yard Zone.
 
 # Overview
 Crabmeat drops to the floor when loaded, then walks back and forth along the terrain. It stops when its walking timer expires or when it detects a steep step or drop ahead. While on screen, it pauses to fire one projectile from each claw.
