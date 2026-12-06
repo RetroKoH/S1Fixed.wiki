@@ -31,8 +31,8 @@ This object has no subtypes.
 | OST Property | Value |
 | --- | --- |
 | `obColType` | `colEnemy` (`$01`) |
-| `obColHeight` | `$10` (16px on either side, 32px total) |
-| `obColWidth` | `$10` (16px on either side, 32px total) |
+| `obColHeight` | `$0C` (12px above and below, 24px total) |
+| `obColWidth` | `$18` (24px on either side, 48px total) |
 
 Because of its collision type, it is usually treated as a hazard, hurting Sonic on contact. However, if Sonic collides with it while in Ball form, or in an invincible state, it will be destroyed instead. Because `obColProp` is left as `$00`, it is destroyed with only a single hit. It has no special interactions with Sonic's elemental shields, though its projectiles can be deflected.
 
