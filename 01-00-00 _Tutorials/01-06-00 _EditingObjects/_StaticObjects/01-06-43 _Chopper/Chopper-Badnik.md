@@ -37,7 +37,7 @@ This object has no subtypes.
 Because of its collision type, it is usually treated as a hazard, hurting Sonic on contact. However, if Sonic collides with it while in Ball form, or in an invincible state, it will be destroyed instead. Because `obColProp` is left as `$00`, it is destroyed with only a single hit. It has no special interactions with Sonic's elemental shields, though its projectiles can be deflected.
 
 # Object RAM
-Buzz Bomber uses (or reserves) **33** of its 64 allotted OST bytes.
+Chopper uses (or reserves) **33** of its 64 allotted OST bytes.
 
 ### OST Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
