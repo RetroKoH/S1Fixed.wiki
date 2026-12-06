@@ -21,7 +21,7 @@ Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeat
 <li>Word-length <code>obRespawnAddr</code> for the S3K Object Manager.</li>
 <li>Dynamic collision hitbox with <code>obColHeight</code> and <code>obColWidth</code>.</li>
 <li><b>ELECTIVE MOD:</b> <code>JawsBubbleGenerate</code> makes Jaws release a small bubble from its back every 80 frames.</li>
-<li><b>ELECTIVE MOD:</b> <code>JawsBehaviorMod</code> lets Jaws dash diagonally toward Sonic when he in front of it, within 160px horizontally and 32px vertically.</li>
+<li><b>ELECTIVE MOD:</b> <code>JawsBehaviorMod</code> lets Jaws dash diagonally toward Sonic when he is in front of it, within 160px horizontally and 32px vertically (Based on the behavior of the Chop Chop Badnik from Sonic 2's Aquatic Ruin Zone).</li>
 </ul>
 </details>
 
