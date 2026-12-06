@@ -33,7 +33,9 @@ This object has no subtypes.
 | `obColHeight` | `$10` (16px above and below, 32px total) |
 | `obColWidth` | `$14` (20px on either side, 40px total) |
 
-`React_Yadrin` checks whether contact is with the spikes or the body. A hit from above with less than 8px of vertical overlap triggers `React_Hurt` if Sonic also overlaps the 24px-wide band over Yadrin's back. This band mirrors when Yadrin turns. Contact below the band triggers `React_Enemy`, allowing Sonic to destroy Yadrin while in ball form, or invincible. Because `obColProp` is left as `$00`, it is destroyed with only a single hit. It has no special interactions with Sonic's elemental shields.
+`React_Yadrin` checks whether contact is with the spikes or the body. A hit from above with less than 8px of vertical overlap triggers `React_Hurt` if Sonic also overlaps the 24px-wide band over Yadrin's back. This band mirrors when Yadrin turns. Contact below the band triggers `React_Enemy`, allowing Sonic to destroy Yadrin while in ball form, or invincible.
+
+Because `obColProp` is left as `$00`, it is destroyed with only a single hit. It has no special interactions with Sonic's elemental shields.
 
 # Object RAM
 Yadrin uses (or reserves) **40** of its 64 allotted OST bytes.
