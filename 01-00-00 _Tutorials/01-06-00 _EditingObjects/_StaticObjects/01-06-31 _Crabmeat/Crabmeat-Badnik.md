@@ -8,7 +8,7 @@ The Crabmeat Badnik is an object in Sonic the Hedgehog, appearing in Green Hill 
 # Overview
 Crabmeat drops to the floor when loaded, then walks back and forth along the terrain. It stops when its walking timer expires or when it detects a steep step or drop ahead. While on screen, it pauses to fire one projectile from each claw.
 
-Like most badniks, Crabmeat can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and releasing an [animal](./Animals). With `EnemiesDropRings` enabled, the explosion releases a ring in place of the animal.
+Like ([almost]((./Bomb-Badnik))) all other badniks in the game, Crabmeat can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and releasing an [animal](./Animals). With `EnemiesDropRings` enabled, the explosion releases a ring in place of the animal.
 
 # Code
 **File:** _[_incObj/1F Crabmeat.asm](../blob/S1F-StockDriver/_incObj/1F%20Crabmeat.asm)_
