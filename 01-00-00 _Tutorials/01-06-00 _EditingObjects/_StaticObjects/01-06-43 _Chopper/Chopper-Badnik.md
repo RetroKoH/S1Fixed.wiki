@@ -8,7 +8,7 @@ The Chopper Badnik is an object in Sonic the Hedgehog, appearing in Green Hill Z
 # Overview
 Chopper leaps straight up into the air, usually from beneath [bridges](./GHZ-Bridge), snapping its jaws as it rises. It keeps snapping near the top of its fall, then shuts its mouth for the rest of the descent. Once it drops past its starting Y position, it snaps back into place and begins another jump.
 
-Like ([almost]((./Bomb-Badnik))) all other badniks in the game, Buzz Bomber can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and releasing an [animal](./Animals). With `EnemiesDropRings` enabled, the explosion releases a ring in place of the animal.
+Like ([almost]((./Bomb-Badnik))) all other badniks in the game, Chopper can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and releasing an [animal](./Animals). With `EnemiesDropRings` enabled, the explosion releases a ring in place of the animal.
 
 # Code
 **File:** _[_incObj/2B Chopper.asm](../blob/S1F-StockDriver/_incObj/2B%20Chopper.asm)_
@@ -47,7 +47,7 @@ Buzz Bomber uses (or reserves) **33** of its 64 allotted OST bytes.
 | **2x** | `obColHeight` | `obColWidth` | ~ | `obDispWid` | ~ | ~ | ~ | ~ | ~ | ~ | `obColType` | `obColProp`* | ~ | ~ | ~ | ~ |
 | **3x** | `obChop_StartY` | `obChop_StartY` | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
-* (*) `obColProp` is reserved for the shared enemy collision handler. Crabmeat leaves it at `$00`, so one hit destroys it.
+* (*) `obColProp` is reserved for the shared enemy collision handler. Chopper leaves it at `$00`, so one hit destroys it.
 
 ### Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
