@@ -1,4 +1,4 @@
-| <- $50: [Yadrin badnik](./Yadrin-badnik) | [Object List](./Editing-Objects#object-pointers) | $52: [Moving Blocks](./Moving-Blocks) -> |
+| <- $50: [Yadrin badnik](./Yadrin-Badnik) | [Object List](./Editing-Objects#object-pointers) | $52: [Moving Blocks](./Moving-Blocks) -> |
 | :--- | :---: | ---: |
 
 <img width="320" height="240" alt="51_SmashBlock" src="https://github.com/user-attachments/assets/4d008129-0fae-4e6b-9a29-ac43642e1c36" />
