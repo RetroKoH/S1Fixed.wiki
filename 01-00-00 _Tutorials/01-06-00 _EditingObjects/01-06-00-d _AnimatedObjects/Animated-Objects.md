@@ -18,7 +18,7 @@ Here are all of the objects in S1Fixed that call the **AnimateSprite** subroutin
 * 43 [Roller Badnik](./Roller-Badnik)
 * 47 [SYZ Bumper](./SYZ-Bumper)
 * 4E [MZ Wall of Lava](./MZ-Wall-of-Lava)
-* 50 [Yadrin Badnik](./Yadrin-badnik)
+* 50 [Yadrin Badnik](./Yadrin-Badnik)
 * 55 [Basaran Badnik](./Basaran-Badnik)
 * 5F [Bomb Badnik](./Bomb-Badnik)
 * 60 [Orbinaut Badnik](./Orbinaut-Badnik)

@@ -20,7 +20,7 @@ Here are all of the objects in S1Fixed that serve as player hazards, triggering 
 * 4D [SYZ Spikebar](./SYZ-Spikebar)
 * 4E [MZ Lava Wall](./MZ-Wall-of-Lava)
 * 4F [Splats Badnik](./Splats-Badnik)
-* 50 [Yadrin Badnik](./Yadrin-badnik)
+* 50 [Yadrin Badnik](./Yadrin-Badnik)
 * 54 [MZ Lava Tag](./Lava-Tag)
 * 55 [Basaran Badnik](./Basaran-Badnik)
 * 57 [LZ Chained Spikeball](./Spiked-Ball-and-Chain)

@@ -10,7 +10,7 @@ Here are all of the Badnik objects in S1Fixed. All of these are static objects, 
 * 42 [Newtron](./Newtron-Badnik)
 * 43 [Roller](./Roller-Badnik)
 * 4F [Splats](./Splats-Badnik)
-* 50 [Yadrin](./Yadrin-badnik)
+* 50 [Yadrin](./Yadrin-Badnik)
 * 55 [Basaran](./Basaran-Badnik)
 * 5F [Bomb](./Bomb-Badnik)
 * 60 [Orbinaut](./Orbinaut-Badnik)
