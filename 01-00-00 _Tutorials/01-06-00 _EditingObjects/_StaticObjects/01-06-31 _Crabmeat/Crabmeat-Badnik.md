@@ -58,7 +58,7 @@ Crabmeat uses (or reserves) **42** of its 64 allotted OST bytes.
 # Sprite Data
 * **Art Tiles:** _[artnem/Enemy Crabmeat.nem](../blob/S1F-StockDriver/artnem/Enemy%20Crabmeat.nem)_ (68 tiles, Nemesis compressed, shared with the projectiles)
 * **VRAM Location:** `ArtTile_Crabmeat` (VRAM index `$3C2`, palette line `0`)
-* **Sprite Mappings:** `Map_Crab` _[_maps/Crabmeat.asm](../blob/S1F-StockDriver/_maps/Crabmeat.asm)_ (5 body frames).
-* **Animations:** `Ani_Crab` _[_anim/Crabmeat.asm](../blob/S1F-StockDriver/_anim/Crabmeat.asm)_.
+* **Sprite Mappings:** `Map_Crab` _[_maps/Crabmeat.asm](../blob/S1F-StockDriver/_maps/Crabmeat.asm)_ (5 body frames)
+* **Animations:** `Ani_Crab` _[_anim/Crabmeat.asm](../blob/S1F-StockDriver/_anim/Crabmeat.asm)_
 
 `PLC_GHZ` and `PLC_SYZ` load the full art set. See _[_inc/Pattern Load Cues - Levels.asm](../blob/S1F-StockDriver/_inc/Pattern%20Load%20Cues%20-%20Levels.asm)_ for reference.
