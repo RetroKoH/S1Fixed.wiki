@@ -8,7 +8,7 @@ The Buzz Bomber Badnik is an object in Sonic the Hedgehog, appearing in Green Hi
 # Overview
 Buzz Bomber flies horizontally and pauses when it turns around. If it is on-screen and within 96px of Sonic horizontally, it stops and hovers for 30 frames before firing a [missile](./Buzz-Bomber-Missile). It then hovers for another 60 frames before continuing its patrol. After it turns around, it can fire again.
 
-Like ([almost]((./Bomb-Badnik))) all other badniks in the game, Buzz Bomber can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and releasing an [animal](./Animals). With `EnemiesDropRings` enabled, the explosion releases a ring in place of the animal.
+Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process (with `EnemiesDropRings` enabled, a ring is spawned instead).
 
 # Code
 **File:** _[_incObj/22 Buzz Bomber.asm](../blob/S1F-StockDriver/_incObj/22%20Buzz%20Bomber.asm)_
