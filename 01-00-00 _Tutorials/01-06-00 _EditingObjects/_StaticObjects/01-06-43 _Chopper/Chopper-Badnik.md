@@ -47,7 +47,7 @@ Chopper uses (or reserves) **33** of its 64 allotted OST bytes.
 | **2x** | `obColHeight` | `obColWidth` | ~ | `obDispWid` | ~ | ~ | ~ | ~ | ~ | ~ | `obColType` | `obColProp`* | ~ | ~ | ~ | ~ |
 | **3x** | `obChop_StartY` | `obChop_StartY` | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
-* (*) `obColProp` is reserved for the shared enemy collision handler. Chopper leaves it at `$00`, so one hit destroys it.
+* (*) `obColProp` is reserved due to its collision type, but is left as `$00` and is never used.
 
 ### Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
