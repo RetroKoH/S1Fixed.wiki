@@ -47,7 +47,7 @@ Because of its collision type, it is usually treated as a hazard, hurting Sonic 
 # Object RAM
 The Ball Hog uses (or reserves) **39** of its 64 allotted OST bytes.
 
-## OST Table
+### OST Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **0x** | `obRender` | `obAddr` | `obAddr` | `obAddr` | `obGfx` | `obGfx` | `obMap` | `obMap` | `obMap` | `obMap` | `obXPos` | `obXPos` | `obXSub` | `obXSub` | `obYPos` | `obYPos` |
@@ -57,7 +57,7 @@ The Ball Hog uses (or reserves) **39** of its 64 allotted OST bytes.
 
 * `obColProp` is reserved due to its collision type, but is left as $00 and is never used.
 
-## Exclusive OSTs
+### Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
 | -- | -- | --: | -- |
 | `$30` | `obHog_TimeMaster` | 2 | timer applied to the cannonball |
