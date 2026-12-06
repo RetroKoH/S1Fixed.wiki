@@ -8,7 +8,7 @@ The Jaws Badnik is an object in Sonic the Hedgehog, appearing in Labyrinth Zone.
 # Overview
 Jaws swims back and forth at a fixed depth. It starts by swimming left or right horizontally. When its turn timer expires, it reverses direction.
 
-Like ([almost]((./Bomb-Badnik))) all other badniks in the game, Buzz Bomber can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and releasing an [animal](./Animals). With `EnemiesDropRings` enabled, the explosion releases a ring in place of the animal.
+Like ([almost]((./Bomb-Badnik))) all other badniks in the game, Jaws can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and releasing an [animal](./Animals). With `EnemiesDropRings` enabled, the explosion releases a ring in place of the animal.
 
 # Code
 **File:** _[_incObj/2C Jaws.asm](../blob/S1F-StockDriver/_incObj/2C%20Jaws.asm)_
