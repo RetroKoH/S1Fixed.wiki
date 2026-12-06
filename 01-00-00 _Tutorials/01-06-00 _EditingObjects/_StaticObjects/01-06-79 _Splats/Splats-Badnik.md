@@ -1,4 +1,4 @@
-| <- $4E: [MZ Wall of Lava](./MZ-Wall-of-Lava) | [Object List](./Editing-Objects#object-pointers) | $50: [Yadrin badnik](./Yadrin-Badnik) -> |
+| <- $4E: [MZ Wall of Lava](./MZ-Wall-of-Lava) | [Object List](./Editing-Objects#object-pointers) | $50: [Yadrin Badnik](./Yadrin-Badnik) -> |
 | :--- | :---: | ---: |
 
 The Splats Badnik is a restored beta object in Sonic the Hedgehog, appearing in Spring Yard Zone via Debug Mode.
