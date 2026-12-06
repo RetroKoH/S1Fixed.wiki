@@ -3,7 +3,7 @@
 
 <img width="320" height="240" alt="2C_Jaws" src="https://github.com/user-attachments/assets/226fee50-d1d3-4eeb-855d-6672162d7191" />
 
-The Jaws Badnik is an object in Sonic the Hedgehog, appearing in Labyrinth Zone. as well as Scrap Brain Zone Act 3.
+The Jaws Badnik is an object in Sonic the Hedgehog, appearing in Labyrinth Zone, as well as Scrap Brain Zone Act 3.
 
 # Overview
 Jaws swims back and forth at a fixed depth. It starts by swimming left or right horizontally. When its turn timer expires, it reverses direction.
