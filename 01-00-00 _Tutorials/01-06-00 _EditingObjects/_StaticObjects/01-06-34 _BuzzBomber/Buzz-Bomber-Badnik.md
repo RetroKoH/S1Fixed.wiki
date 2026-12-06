@@ -47,7 +47,9 @@ Buzz Bomber uses (or reserves) **36** of its 64 allotted OST bytes.
 | **2x** | `obColHeight` | `obColWidth` | `obStatus` | `obDispWid` | ~ | ~ | ~ | ~ | ~ | ~ | `obColType` | `obColProp`* | ~ | ~ | ~ | ~ |
 | **3x** | `obBuzz_WaitTime` | `obBuzz_Mode` | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
-## Exclusive OSTs
+* `obColProp` is reserved for the shared enemy collision handler. Crabmeat leaves it at `$00`, so one hit destroys it.
+
+### Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
 | -- | -- | --: | -- |
 | `$30` | `obBuzz_WaitTime` | 1 | time delay for each action |
