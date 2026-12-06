@@ -16,10 +16,10 @@ Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeat
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
 <ul>
-<li>Longword-length `obAddr` pointer for direct referencing, instead of a routine lookup.</li>
-<li>Word-length `obPriority` pointer due to the new Priority Manager.</li>
-<li>Word-length `obRespawnAddr` added due to the S3K Object Manager.</li>
-<li>Dynamic collision hitbox with `obColHeight` and `obColWidth`.</li>
+<li>Longword <code>obAddr</code> pointer to the active routine.</li>
+<li>Word-length <code>obPriority</code> pointer for the Priority Manager.</li>
+<li>Word-length <code>obRespawnAddr</code> for the S3K Object Manager.</li>
+<li>Dynamic collision hitbox with <code>obColHeight</code> and <code>obColWidth</code>.</li>
 <li>The Ball Hog now preemptively calculates cannonball fuse time once on initialization. This is copied to each spawned cannonball, instead of having every cannonball calculate fuse time on its own.</li>
 </ul>
 </details>
@@ -39,8 +39,8 @@ Ball Hog's subtype sets the cannonball fuse timer. The subtype is multiplied by 
 | OST Property | Value |
 | --- | --- |
 | `obColType` | `colEnemy` (`$01`) |
-| `obColHeight` | `$12` (18 px on either side, 36 px total) | 
-| `obColWidth` | `$0C` (12 px on either side, 24 px total) |
+| `obColHeight` | `$12` (18px on either side, 36px total) | 
+| `obColWidth` | `$0C` (12px on either side, 24px total) |
 
 Because of its collision type, it is usually treated as a hazard, hurting Sonic on contact. However, if Sonic collides with it while in Ball form, or in an invincible state, it will be destroyed instead. Because `obColProp` is left as `$00`, it is destroyed with only a single hit. It has no special interactions with Sonic's elemental shields.
 
