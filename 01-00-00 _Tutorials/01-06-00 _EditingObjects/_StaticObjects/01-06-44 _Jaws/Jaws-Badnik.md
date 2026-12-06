@@ -59,7 +59,7 @@ Jaws uses (or reserves) up to **43** of its 64 allotted OST bytes.
 | **2x** | `obColHeight` | `obColWidth` | `obStatus` | `obDispWid` | ~ | ~ | ~ | ~ | `obSubtype` | ~ | `obColType` | `obColProp`* | ~ | ~ | ~ | ~ |
 | **3x** | `obJaws_TurnTime` | `obJaws_TurnTime` | `obJaws_TimeDelay` | `obJaws_TimeDelay` | `obJaws_BubbleTime`+ | `obJaws_BubbleTime`+ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ |
 
-* (*) `obColProp` is reserved due to its collision type, but is left as $00 and is never used.
+* (*) `obColProp` is reserved due to its collision type, but is left as `$00` and is never used.
 * (+) `obVelY` is used by `JawsBehaviorMod`. `obJaws_BubbleTime` is used by `JawsBubbleGenerate`.
 
 ### Exclusive OSTs
