@@ -49,7 +49,7 @@ Crabmeat uses (or reserves) **42** of its 64 allotted OST bytes.
 
 * `obColProp` is reserved for the shared enemy collision handler. Crabmeat leaves it at `$00`, so one hit destroys it.
 
-## Exclusive OSTs
+### Exclusive OSTs
 | Offset | Symbol | Bytes | Purpose |
 | -- | -- | --: | -- |
 | `$30` | `obCrab_WaitTime` | 2 | time until crabmeat fires |
