@@ -8,7 +8,7 @@ The Burrobot Badnik is an object in Sonic the Hedgehog, appearing in Labyrinth Z
 # Overview
 Burrobot hides in the ground with its drill exposed. It leaps toward Sonic when he is less than 96px away horizontally and between 1 and 128px above it. After landing, it walks along the floor. When its walking timer expires or it detects a drop ahead, it either hops forward or pauses before turning around.
 
-Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process. Burrobot hides within the ground, its drill nose barely visible as it lies in wait. When Sonic approaches, it pops up into the air to attack. It then moves along the ground, sometimes hopping into the air.
+Like ([almost]((./Bomb-Badnik))) all other badniks in the game, it can be defeated with a single hit, creating an [explosion](./Item-Explosion), a [points graphic](./Points), and spawning an [animal](./Animals) in the process.
 
 # Code
 **File:** _[_incObj/2D Burrobot.asm](../blob/S1F-StockDriver/_incObj/2D%20Burrobot.asm)_
