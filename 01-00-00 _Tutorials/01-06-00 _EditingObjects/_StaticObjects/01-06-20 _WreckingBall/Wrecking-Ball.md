@@ -57,5 +57,18 @@ The parent object stores an address for a separate object with this layout. This
 # Sprite Data
 ...
 
-# Later Game Equivalents
-* ???
+# Sprite Data
+
+## Ball
+* **Art Tiles (Ball):** _[artnem/GHZ Giant Ball.nem](../blob/S1F-StockDriver/artnem/GHZ%20Giant%20Ball.nem)_ (38 tiles, Nemesis compressed)
+* **VRAM Location:** `ArtTile_GHZ_Giant_Ball` (VRAM index `$462`, palette line `2`)
+* **Sprite Mappings:** `Map_GBall` _[_maps/GHZ Ball.asm](../blob/S1F-StockDriver/_maps/GHZ%20Ball.asm)_
+
+## Chain
+* **Art Tiles (Chain):** _[artnem/GHZ Swinging Platform.nem](../blob/S1F-StockDriver/artnem/GHZ%20Swinging%20Platform.nem)_ (14 tiles, Nemesis compressed)
+* **VRAM Location:** `ArtTile_GHZ_MZ_Swing` (VRAM index `$39C`, palette line `1` for chains, `2` for anchor)
+* **Sprite Mappings:** `Map_Swing_GHZ` _[_maps/Swinging Platforms (GHZ).asm](../blob/S1F-StockDriver/_maps/Swinging%20Platforms%20%28GHZ%29.asm)_
+
+**Note:** This object has no animation script. The ball alternates each update between shiny frame `$00` and one of checkered frames `$01`–`$03`, selected through `GBall_Angles`.
+
+`PLC_GHZ` loads the full art set. See _[_inc/Pattern Load Cues - Levels.asm](../blob/S1F-StockDriver/_inc/Pattern%20Load%20Cues%20-%20Levels.asm)_ for reference.
