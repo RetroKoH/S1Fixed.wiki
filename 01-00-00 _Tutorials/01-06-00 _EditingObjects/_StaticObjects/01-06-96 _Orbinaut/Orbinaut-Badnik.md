@@ -44,7 +44,7 @@ The green/yellow variant only appears in Star Light Zone, while the blue/red var
 Because of its collision type, the Orbinaut's body is usually treated as a hazard, hurting Sonic on contact. However, if Sonic collides with it while in Ball form, or in an invincible state, it will be destroyed instead. Because `obColProp` is left as `$00`, it is destroyed with only a single hit. The spikeballs use hazard collision while orbiting and after launch. Both parts of this Badnik have no special interactions with Sonic's elemental shields.
 
 # Object RAM
-Across the body and spikeballs, Orbinaut uses (or reserves) **47** distinct OST offsets by default and **49** with `SLZOrbinautBehaviourMod` enabled.
+Across the body and spikeballs, Orbinaut uses (or reserves) up to **49** of its 64 allotted OST bytes.
 
 ### OST Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
