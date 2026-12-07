@@ -62,4 +62,5 @@ Moto Bug uses (or reserves) up to **42** of its 64 allotted OST bytes.
 * **VRAM Location:** `ArtTile_Moto_Bug` (VRAM index `$4DD`, palette line `0`)
 * **Sprite Mappings:** `Map_Moto` _[_maps/Moto Bug.asm](../blob/S1F-StockDriver/_maps/Moto%20Bug.asm)_
 * **Animations:** `Ani_Moto` _[_anim/Moto Bug.asm](../blob/S1F-StockDriver/_anim/Moto%20Bug.asm)_
+
 `PLC_GHZ` loads the full art set. See _[_inc/Pattern Load Cues - Levels.asm](../blob/S1F-StockDriver/_inc/Pattern%20Load%20Cues%20-%20Levels.asm)_ for reference.
