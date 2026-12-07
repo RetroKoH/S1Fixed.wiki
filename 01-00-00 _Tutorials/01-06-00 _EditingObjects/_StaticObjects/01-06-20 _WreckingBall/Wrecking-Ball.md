@@ -11,32 +11,43 @@ The Wrecking Ball is an object in Sonic the Hedgehog, appearing in Green Hill Zo
 <details>
 <summary><b>Changes from Sonic 1</b></summary>
 <ul>
-<li>Word-length obPriority pointer due to the new Priority Manager.</li>
-<li>Word-Length obRespawnAddr added due to the S3K Object Manager.</li>
-<li>This was formerly a subtype of the [Swinging Platforms](./Swinging-Platforms) object, and has since been split off into its own object index.</li>
-<li>The object has been reworked to utilize sub-sprites.</li>
-<li>New ball rotation mechanic implemented.</li> 
+<li>The wrecking ball variant of <a href="./Swinging-Platforms">Swinging Platforms</a> has its own object ID, <code>$14</code>.</li>
+<li>Longword <code>obAddr</code> pointer to the active routine.</li>
+<li>Word-length <code>obPriority</code> pointer for the Priority Manager.</li>
+<li>Word-length <code>obRespawnAddr</code> for the S3K Object Manager.</li>
+<li>The object has been reworked to utilize sub-sprites for drawing the chain and anchor.</li>
+<li>Dynamic collision hitbox with <code>obColHeight</code> and <code>obColWidth</code>.</li>
+<li>The ball's checkered frames follow the swing angle for a rotation effect.</li> 
 </details>
 
 # Subtypes
-This object's subtype follows the following bit format: `%00000LLL`.
-* 0LLL - Number of chain links (0-7, will be expanded to 15).
+The low nibble of `obSubtype` selects the number of chain links.
+
+**Note:** SonLVL's `Chainlinks` field accepts up to 13. Only use one to eight links for level placements. See _[GHZ/WreckingBall.cs](../blob/S1F-StockDriver/SonLVL%20INI%20Files/GHZ/WreckingBall.cs)_.
 
 # Collision
-* **Height:** 20px
-* **Width:** 20px
-* **Collision Type:** Harmful  
-Collision with this object's hitbox will trigger Sonic's Hurt routine.
+| OST Property | Value |
+| --- | --- |
+| `obColType` | `colHarmful` (`$03`) |
+| `obColHeight` | `$14` (20px above and below, 40px total) |
+| `obColWidth` | `$14` (20px on either side, 40px total) |
 
-# Object Status Table
+Because of its collision type, the Wrecking Ball can always hurt Sonic, even in ball form. The anchor and chain are visual parts with no collision whatsoever.
+
+# Object RAM
+The Wrecking Ball uses (or reserves) **32** of its 64 allotted OST bytes.
+
+### OST Table
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | ~ | ~ | RespawnAddr | RespawnAddr | Priority | Priority | Height | ~ | Frame | ~ | ~ | ~ |
-| **2x** | ColHeight | ColWidth | ~ | DispWid | ~ | ~ | ~ | ~ | Subtype | ~ | ColType | ~ | ~ | ~ | ~ | ~ |
-| **3x** | StartX | StartX | StartY | StartY | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | Chain | Chain |
+| **0x** | `obRender` | `obAddr` | `obAddr` | `obAddr` | `obGfx` | `obGfx` | `obMap` | `obMap` | `obMap` | `obMap` | `obX` | `obX` | ~ | ~ | `obY` | `obY` |
+| **1x** | ~ | ~ | ~ | ~ | ~ | ~ | `obRespawnAddr` | `obRespawnAddr` | `obPriority` | `obPriority` | `obHeight` | ~ | `obFrame` | ~ | ~ | ~ |
+| **2x** | `obColHeight` | `obColWidth` | `obStatus` | `obDispWid` | ~ | ~ | ~ | ~ | `obSubtype` | ~ | `obColType` | ~ | ~ | ~ | ~ | ~ |
+| **3x** | `obSwing_StartX` | `obSwing_StartX` | `obSwing_StartY` | `obSwing_StartY` | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | ~ | `obSwing_Chain` | `obSwing_Chain` |
 
-## Exclusive OSTs
+### Exclusive OSTs
+These fields are shared with the Swinging Platforms object.
+
 | Offset | Symbol | Bytes | Purpose |
 | -- | -- | --: | -- |
 | `$30` | `obSwing_StartX` | 2 | starting X-axis position |
@@ -44,20 +55,19 @@ Collision with this object's hitbox will trigger Sonic's Hurt routine.
 | `$3E` | `obSwing_Chain` | 2 | object RAM address of chain |
 
 ## Subsprite group
+The chain uses up to **58** bytes in a separate 64-byte OST, set up and stored by the parent object.
 
-The parent object stores an address for a separate object with this layout. This table shows the eight available subsprite entries; the object chooses how many it uses.
+For one to four links, the anchor is the group's main sprite. For five to eight links, the fifth link becomes the main sprite and the first child entry draws the anchor at the pivot. The renderer uses the main sprite's position for its screen bounds checks.
 
 |    | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **0x** | Render | Addr | Addr | Addr | Gfx | Gfx | Map | Map | Map | Map | XPos | XPos | XPos | XPos | YPos | YPos |
-| **1x** | YPos | YPos | ~ | ~ | MainFrame | ChildCount | MainHeight | MainWidth | Sub2X | Sub2X | Sub2Y | Sub2Y | Sub3X | Sub3X | Sub3Y | Sub3Y |
-| **2x** | Sub4X | Sub4X | Sub4Y | Sub4Y | Sub5X | Sub5X | Sub5Y | Sub5Y | Sub6X | Sub6X | Sub6Y | Sub6Y | Sub7X | Sub7X | Sub7Y | Sub7Y |
-| **3x** | Sub8X | Sub8X | Sub8Y | Sub8Y | Sub9X | Sub9X | Sub9Y | Sub9Y | Sub2Frame | Sub3Frame | Sub4Frame | Sub5Frame | Sub6Frame | Sub7Frame | Sub8Frame | Sub9Frame |
+| **0x** | `obRender` | `obAddr` | `obAddr` | `obAddr` | `obGfx` | `obGfx` | `obMap` | `obMap` | `obMap` | `obMap` | `obX` | `obX` | ~ | ~ | `obY` | `obY` |
+| **1x** | ~ | ~ | ~ | ~ | `mainspr_mapframe` | `mainspr_childsprites` | `mainspr_height` | `mainspr_width` | `sub2_x_pos` | `sub2_x_pos` | `sub2_y_pos` | `sub2_y_pos` | `sub3_x_pos` | `sub3_x_pos` | `sub3_y_pos` | `sub3_y_pos` |
+| **2x** | `sub4_x_pos` | `sub4_x_pos` | `sub4_y_pos` | `sub4_y_pos` | `sub5_x_pos` | `sub5_x_pos` | `sub5_y_pos` | `sub5_y_pos` | `sub6_x_pos` | `sub6_x_pos` | `sub6_y_pos` | `sub6_y_pos` | `sub7_x_pos` | `sub7_x_pos` | `sub7_y_pos` | `sub7_y_pos` |
+| **3x** | `sub8_x_pos` | `sub8_x_pos` | `sub8_y_pos` | `sub8_y_pos` | `sub9_x_pos` | `sub9_x_pos` | `sub9_y_pos` | `sub9_y_pos` | `sub2_mapframe` | `sub3_mapframe` | `sub4_mapframe` | `sub5_mapframe` | `sub6_mapframe` | `sub7_mapframe` | `sub8_mapframe` | `sub9_mapframe` |
 
 # Sprite Data
-...
-
-# Sprite Data
+This object's visual representation is an amalgamation of two different sprites: the Giant Ball, and the Swinging Platform (chain and anchor).
 
 ## Ball
 * **Art Tiles (Ball):** _[artnem/GHZ Giant Ball.nem](../blob/S1F-StockDriver/artnem/GHZ%20Giant%20Ball.nem)_ (38 tiles, Nemesis compressed)
