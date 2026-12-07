@@ -3,7 +3,10 @@
 
 <img width="320" height="240" alt="S1Fixed_004" src="https://github.com/user-attachments/assets/cfd24ec7-4b31-47eb-9ce6-1f5ae6eb6956" />
 
-The Wrecking Ball is an object in Sonic the Hedgehog, appearing in Green Hill Zone. It has an anchor, a chain, and an ball that hurts Sonic if collided with.
+The Wrecking Ball is an object in Sonic the Hedgehog, appearing in Green Hill Zone.
+
+# Overview
+The placement coordinates set the anchor position. The chain swings around that point using an oscillator. Links are spaced 16px apart, and the ball's center sits 8px beyond the last link.
 
 # Code
 **File:** _[_incObj/14 GHZ Swinging Ball.asm](../blob/S1F-StockDriver/_incObj/14%20GHZ%20Swinging%20Ball.asm)_
