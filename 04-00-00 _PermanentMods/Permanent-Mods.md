@@ -8,13 +8,17 @@ This page will contain a list of guides for you to apply any of the various perm
 * [MD Debugger & Error Handler](./MD-Debugger-&-Error-Handler)
 * [Extending Sprite Limits](./Extending-Sprite-Limits)
 * [Ultra DMA Queue](./Ultra-DMA-Queue)
-* [S2 BuildSprites](./S2-BuildSprites)
-* [S2 DPLCs](./S2-DPLCs)
+* [S3K BuildSprites](./S2-BuildSprites)
+* [S3K DPLCs](./S2-DPLCs)
 * [S3K+ Priority Manager](./S3K-Priority-Manager)
 * [S2/3K HUD Manager](./S2_3K-HUD-Manager)
 * S3K Rings Manager
 * S3K Object Manager
 * [S3K Object Collision](S3K-Object-Collision)
+* S3K Layout Manager
+* S3K Level Drawing
+* S3K Deformation
+* Optimized LZ Water Deformation
 * [Subsprites](./Subsprites)
 * Split Object Types into Unique Objects
 
@@ -27,7 +31,7 @@ This page will contain a list of guides for you to apply any of the various perm
 * [Reimplementing Unused Monitors](./Reimplementing-Unused-Monitors)
 * Improved Switch Triggers (See: S1 CoOp and Sonic Sudoku)
 * RAM-efficient Animation System
-* Dynamic Collision Hitboxes (To-Do)
+* Dynamic Collision Hitboxes
 
 # Optimizations
 * [Micro-Optimizations](./Micro-Optimizations)
