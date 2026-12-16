@@ -26,7 +26,7 @@ Rock_Solid:	; Routine 2
 The result is the exact same, AND it clears out the entire register when loading the value, which can be quite helpful. Do note that the moveq instruction only works on immediate number vales and data registers, hence why we didn't change the 4th instruction. Also, we are limited to a range of $00-$7F when using this instruction.
 
 # Quicker AND Instructions
-_Credit: TheBlad768_  
+_Credit: TheBlad768_   
 It is quite common that you will want to use an AND instruction to isolate specific bits of a value to test for certain conditions. This is most commonly done with the `obSubtype` and `obStatus` OST bytes. This often looks something like:  
 ```asm
 	move.b	obSubtype(a0),d0
