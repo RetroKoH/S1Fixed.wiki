@@ -167,7 +167,6 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Fireball](./Fireball) | Formerly Object $14. |
 | [GAME OVER](./GAME-OVER) | Formerly Object $39. This object has received minor improvements and a minor bugfix (Credit: RetroKoH) |
 | [Goggles](./Goggles) | In-progress restoration. Older versions of S1Fixed listed this as Object $8F. |
-| [Got Through Card](./Got-Through-Card) | Formerly Object $3A. This object has seen changes and add-ons to accomodate new Bonuses, and faster tallies. |
 | [Invincibility Stars](./Invinc-Stars) | Split from the Shield object, and given dynamic art loading AND subsprite functionality. Older versions of S1Fixed listed this as Object $21. |
 | [Item Explosion](./Item-Explosion) | Formerly Object $27. |
 | [Lava Tag](./Lava-Tag) | Formerly Object $54. Removed in favor of a hazard tile system. Code file remains in the disasembly. |
@@ -187,12 +186,10 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Sonic](./Sonic) | Formerly Object $01. |
 | [Special Stage Cursor](./Special-Stage-Cursor) | Older versions of S1Fixed listed this as Object $06. |
 | [Special Stage Entry Effect](./Special-Stage-Entry-Effect) | Formerly Object $4A. Unused in the final game. |
-| [Special Stage Results](./Special-Stage-Results) | Formerly Object $7E. |
 | [Special Stage Results Chaos Emeralds](./SS-Results-Chao-Emeralds) | Formerly Object $7F. Could this be subsprites of Obj7E? |
 | [Special Stage Sonic](./Special-Stage-Sonic) | Formerly Object $09. |
 | [Subsprite Test](./Subsprite-Test-Object) | Created by Devon to demonstrate the sub-sprites system. Older versions of S1Fixed listed this as Object $10. |
 | [Super Sonic Stars](./Super-Sonic-Stars) | Backported from Sonic 2. Older versions of S1Fixed listed this as Object $8D. |
-| [Title Cards](./Title-Cards) | Formerly Object $34. |
 | [Title Screen Objects](./PSBTM-Object) | Formerly Object $0F. |
 | [Title Screen Sonic](./Title-Screen-Sonic) | Formerly Object $0E. |
 | [Water Splash](./Water-Splash) | Formerly Object $08. |
