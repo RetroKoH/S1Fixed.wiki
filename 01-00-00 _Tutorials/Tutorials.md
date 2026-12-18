@@ -6,6 +6,7 @@ This page contains a list of tutorials and documents for beginners to learn how 
 * [S1Fixed Disassembly Structure](./Disassembly-Structure)
 * [S1Fixed RAM Structure](./RAM-Structure)
 * [Regular Expression (RegEx) Basics](./Reg-Ex-Basics)
+* [Common AS Assembler Errors](./Common-AS-Errors)
 
 # External References
 * [Motorola 68000 Opcodes (PDF)](http://goldencrystal.free.fr/M68kOpcodes-v2.3.pdf)
