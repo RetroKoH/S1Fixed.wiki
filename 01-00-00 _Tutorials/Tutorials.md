@@ -1,8 +1,19 @@
-This page contains a list of tutorials and documents for beginners to learn how to start working with M68K ASM to use the S1Fixed disassembly, or even start hacking vanilla Sonic 1, or other games in general. Basic computer science concepts will be covered here as well.
+This page contains a list of tutorials and documents for beginners to learn how to start working with M68K ASM to use the S1Fixed disassembly, or even start hacking vanilla Sonic 1, or other games in general. Basic concepts will be covered here as well.
 
+# Basics
+* [Fundamentals](./Fundamentals) -- **A must-read for new users.**
 * [Number Systems](./Number-Systems)
-* [Motorola 68000 Opcodes (PDF)](http://goldencrystal.free.fr/M68kOpcodes-v2.3.pdf)
+* [S1Fixed Disassembly Structure](./Disassembly-Structure)
+* [S1Fixed RAM Structure](./RAM-Structure)
 * [Regular Expression (RegEx) Basics](./Reg-Ex-Basics)
+
+# External References
+* [Motorola 68000 Opcodes (PDF)](http://goldencrystal.free.fr/M68kOpcodes-v2.3.pdf)
+* [MarkeyJester's 68k Tutorial](https://mrjester.hapisan.com/04_MC68/)
+* [Graham Bates' 68k ASM Profiler](https://68kcounter.grahambates.com/)
+* [PlutieDev's Homebrew Website](https://www.plutiedev.com/)
+
+# Project Editing
 * [Editing .ASMs](./Editing-ASMs)
 * [Editing Art](./Editing-Art)
 * [Editing Sprites](./Editing-Sprites)
