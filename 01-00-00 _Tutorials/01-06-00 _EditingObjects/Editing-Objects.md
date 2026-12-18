@@ -181,6 +181,7 @@ These objects do not have an index number, due to not being loaded in by the Obj
 | [Rings (Debug)](./Debug-Rings) | Formerly Object $25. Due to the Rings Manager, this object is Debug-exclusive. Users planning to remove Debug Mode can remove this object. |
 | [SBZ2 Eggman](./SBZ2-Eggman) | Formerly Object $82. Switch Button split into a separate sub object. |
 | [SBZ2 Eggman's Crumbling Floor](./SBZ2-Eggman's-Crumbling-Floor) | Formerly Object $83. |
+| [Screen Cards](./Screen-Cards) | Formerly Objects $34, $3A, and $7E. |
 | [Shield(s)](./Shield) | Formerly Object $38. |
 | [SLZ Pylon](./SLZ-Pylon) | Formerly Object $5C. |
 | [Sonic](./Sonic) | Formerly Object $01. |
